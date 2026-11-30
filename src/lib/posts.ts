@@ -18,6 +18,7 @@ export const blogRubrics: Record<BlogRubric, string> = {
 export type Post = {
   slug: string;
   title: string;
+  seoTitle?: string;
   description: string;
   date: string;
   updated?: string;
@@ -113,6 +114,7 @@ function parse(file: string): Post {
   return {
     slug: file.replace(/\.md$/, ""),
     title: typograf(meta.title),
+    seoTitle: meta.seoTitle ? typograf(meta.seoTitle) : undefined,
     description: typograf(meta.description),
     date: meta.date,
     updated: meta.updated,

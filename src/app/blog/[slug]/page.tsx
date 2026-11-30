@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const p = getPost((await params).slug);
   if (!p) return { robots: { index: false } };
   return {
-    title: { absolute: `${p.title} — ALYMP` },
+    title: { absolute: `${p.seoTitle ?? p.title} — ALYMP` },
     description: p.description,
     alternates: { canonical: `/blog/${p.slug}/` },
     openGraph: {

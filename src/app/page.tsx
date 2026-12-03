@@ -10,12 +10,22 @@ import { getPosts, formatDate } from "@/lib/posts";
 import { brandName } from "@/lib/brands";
 
 // Главная — витрина в духе apple.com (решение Ника 25.11.2026): белый первый экран, плитки на всю ширину
-// с зазором 12 px. Тексты «о магазине», 4 факта и FAQ живут на /about/.
+// с зазором 12 px. На главной — строго Топ-16 самых сильных флагманов (решение Ника 30.11.2026), все 24 модели в /catalog/.
 const FLAGSHIPS = ["roborock-saros-z70", "unitree-go2"];
-// KaringBee HCR011 — без фото на белом фоне: только в /catalog/ (решение Ника 26.11.2026)
-const HIDDEN = ["karingbee-hcr011"];
+const FEATURED = ["dreame-x50-ultra-complete", "aqara-hub-m3", "unitree-g1", "dreame-a2"];
+const REST_TOP = [
+  "ecovacs-deebot-x8-pro-omni",
+  "roborock-saros-10",
+  "dreame-l50-ultra",
+  "dreame-h15-pro",
+  "aqara-doorbell-camera-hub-g410",
+  "aqara-valve-controller-t1",
+  "aqara-smart-lock-u300",
+  "aqara-fp400",
+  "aqara-panel-hub-s1-plus",
+  "hobot-sp10",
+];
 const RUBRIC = { cleaning: "Уборка", "smart-home": "Умный дом", robots: "Роботы и ИИ", guides: "Гайд" } as const;
-const FEATURED = ["dreame-x50-ultra-complete", "aqara-hub-m3", "unitree-g1", "aqara-fp400"];
 
 export default function Home() {
   const products = getProducts();
@@ -26,7 +36,7 @@ export default function Home() {
   };
   const flagships = FLAGSHIPS.map((s) => item(s, true)).filter((x) => x !== null);
   const featured = FEATURED.map((s) => item(s)).filter((x) => x !== null);
-  const rest = products.filter((p) => ![...FLAGSHIPS, ...FEATURED, ...HIDDEN].includes(p.slug)).map((p) => toShowcaseItem(p, getLanding(p.slug)?.tagline));
+  const rest = REST_TOP.map((s) => item(s)).filter((x) => x !== null);
 
   const news = getNews().slice(0, 3);
   const posts = getPosts().slice(0, 3);
@@ -37,7 +47,7 @@ export default function Home() {
 
       <Container className="pb-8 pt-10 text-center sm:pt-14">
         <h1 className="mx-auto max-w-4xl text-[clamp(28px,3.4vw,44px)] font-semibold leading-tight tracking-[-0.03em] text-balance">
-          Дом, который работает сам. <span className="text-muted-foreground">17 флагманских роботов и систем умного дома с гарантией в России.</span>
+          Дом, который работает сам. <span className="text-muted-foreground">24 флагманских робота и систем умного дома с гарантией в России.</span>
         </h1>
       </Container>
 
@@ -53,7 +63,7 @@ export default function Home() {
 
       <Container className="py-14 text-center">
         <Link href="/catalog/" className="inline-flex min-h-11 items-center rounded-full border border-border-strong px-6 font-semibold transition-colors duration-200 hover:border-foreground">
-          Весь каталог
+          Весь каталог · {products.length} модели
         </Link>
         <p className="mt-4 text-sm text-muted-foreground">
           <Link href="/about/" className="underline underline-offset-4">О магазине</Link> · <Link href="/compare/" className="underline underline-offset-4">Сравнения</Link> · <Link href="/compatibility/" className="underline underline-offset-4">Совместимость</Link>

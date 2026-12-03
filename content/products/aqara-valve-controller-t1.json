@@ -1,0 +1,215 @@
+{
+  "slug": "aqara-valve-controller-t1",
+  "brand": "aqara",
+  "category": "smart-home",
+  "name": "Aqara Valve Controller T1",
+  "variants": [],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://www.aqara.com/en/product/valve-controller-t1/",
+      "title": "Aqara Valve Controller T1 — официальная страница (aqara.com)",
+      "checkedAt": "2026-12-03"
+    },
+    "s2": {
+      "url": "https://alice.yandex.ru/support/ru/smart-home/third-party/about",
+      "title": "Яндекс Справка — Умный дом с Алисой (интеграция сторонних производителей)",
+      "checkedAt": "2026-12-03"
+    },
+    "s3": {
+      "url": "https://www.home-assistant.io/integrations/zha/",
+      "title": "Home Assistant — официальная интеграция Zigbee / Matter",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  "facts": [
+    {
+      "text": "Ставится поверх существующего шарового крана без врезки в трубы — подходит для труб DN15, DN20 и DN25 (1/2, 3/4 и 1 дюйм).",
+      "src": "s1"
+    },
+    {
+      "text": "Совместим с рычажными рукоятками и ручками-бабочками; крутящий момент до 3,6 Н·м, расчётное давление крана 1,6 МПа.",
+      "src": "s1"
+    },
+    {
+      "text": "Время перекрытия или открытия крана — от 5 до 20 секунд.",
+      "src": "s1"
+    },
+    {
+      "text": "Работает по Zigbee 3.0 и пробрасывается в Apple Home, Home Assistant и другие платформы через Matter Bridge хаба Aqara.",
+      "src": "s1"
+    },
+    {
+      "text": "Питается от 4 батареек AA (6 В) без прокладки кабеля 220 В в сантехнический шкаф; ресурс до 2 лет при 1 цикле в день.",
+      "src": "s1"
+    },
+    {
+      "text": "Размеры корпуса 93 × 72 × 84 мм, рабочая температура от −10 до +50 °C, влажность до 95 % RH без конденсата.",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Общее",
+      "label": "Модель",
+      "value": "VC-X01D / VC-X01E",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Механика",
+      "label": "Совместимые трубы",
+      "value": "DN15, DN20, DN25 (1/2\", 3/4\", 1\")",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Механика",
+      "label": "Типы рукояток крана",
+      "value": "рычаг и бабочка",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Механика",
+      "label": "Крутящий момент",
+      "value": "до 3,6",
+      "unit": "Н·м",
+      "src": "s1"
+    },
+    {
+      "group": "Механика",
+      "label": "Время закрытия / открытия",
+      "value": "5–20",
+      "unit": "с",
+      "src": "s1"
+    },
+    {
+      "group": "Механика",
+      "label": "Давление крана",
+      "value": "1,6",
+      "unit": "МПа",
+      "src": "s1"
+    },
+    {
+      "group": "Связь",
+      "label": "Протокол",
+      "value": "Zigbee 3.0 (IEEE 802.15.4)",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Питание",
+      "label": "Батареи",
+      "value": "4 × AA (до 2 лет)",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Габариты",
+      "label": "Размеры (Д × Ш × В)",
+      "value": "93 × 72 × 84",
+      "unit": "мм",
+      "src": "s1"
+    },
+    {
+      "group": "Условия",
+      "label": "Температура и влажность",
+      "value": "−10…+50 °C / 0–95 % RH",
+      "unit": "",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "via-hub",
+      "src": "s2",
+      "note": "Через хаб Aqara (например, Hub M3) и привязку аккаунта Aqara Home."
+    },
+    "matter": {
+      "v": "via-hub",
+      "src": "s1",
+      "note": "Поддержка Matter over Bridge через совместимый хаб Aqara."
+    },
+    "thread": {
+      "v": "no",
+      "src": "s1",
+      "note": "Работает по Zigbee 3.0, без Thread."
+    },
+    "zigbee": {
+      "v": "yes",
+      "src": "s1",
+      "note": "Нативный Zigbee 3.0 (требуется хаб Zigbee)."
+    },
+    "homekit": {
+      "v": "via-hub",
+      "src": "s1",
+      "note": "Через хаб Aqara (HomeKit / Matter Bridge) в Apple Home."
+    },
+    "homeAssistant": {
+      "v": "via-hub",
+      "src": "s3",
+      "note": "Через Matter Bridge хаба Aqara или Zigbee-координатор (ZHA / Zigbee2MQTT)."
+    },
+    "wifi": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без прямого Wi-Fi."
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": 5990,
+  "priceSource": "aqara.ru / Яндекс Маркет (5 800–9 990 ₽)",
+  "priceDate": "2026-12-03",
+  "status": "in_stock",
+  "disputes": [],
+  "notes": "Официальные характеристики сверены с aqara.com и aqara.ru на 03.12.2026.",
+  "media": {
+    "hero": "/media/products/aqara-valve-controller-t1/hero.webp",
+    "card": "/media/products/aqara-valve-controller-t1/card.webp",
+    "width": 1200,
+    "height": 900,
+    "cardWidth": 640,
+    "cardHeight": 640,
+    "fit": "contain",
+    "hasAlpha": false,
+    "alt": "Умный привод перекрытия воды Aqara Valve Controller T1",
+    "credit": "Фото: Aqara",
+    "source": "https://www.aqara.com/en/product/valve-controller-t1/"
+  },
+  "inTheBox": [
+    {
+      "text": "Электропривод шарового крана Aqara Valve Controller T1",
+      "qty": 1,
+      "src": "https://www.aqara.com/en/product/valve-controller-t1/"
+    },
+    {
+      "text": "Крепёжный хомут и переходники для рукояток типа «рычаг» и «бабочка»",
+      "qty": 1,
+      "src": "https://www.aqara.com/en/product/valve-controller-t1/"
+    },
+    {
+      "text": "Батарейки AA × 4 и руководство пользователя",
+      "qty": 1,
+      "src": "https://www.aqara.com/en/product/valve-controller-t1/"
+    }
+  ],
+  "appInfo": {
+    "name": "Aqara Home",
+    "ruNotes": [
+      "Интерфейс и языки: Русский интерфейс в приложении Aqara Home",
+      "Платформы: iOS, Android",
+      "Подписка: Не требуется",
+      "Локальная работа: Сценарий «датчик протечки → перекрыть воду» исполняется локально на хабе Aqara без интернета",
+      "Работа в РФ: Официальная модель VC-X01D работает в регионе Россия"
+    ],
+    "src": "https://www.aqara.com/en/product/valve-controller-t1/"
+  },
+  "officialVideo": {
+    "youtubeId": "6yuAdH55eKU",
+    "title": "Aqara Valve Controller T1 — официальная инструкция установки",
+    "poster": "/media/products/aqara-valve-controller-t1/hero.webp",
+    "src": "https://www.youtube.com/watch?v=6yuAdH55eKU"
+  }
+}

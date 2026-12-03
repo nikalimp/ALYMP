@@ -1,0 +1,197 @@
+{
+  "slug": "aqara-ceiling-light-t1m",
+  "brand": "aqara",
+  "category": "smart-home",
+  "name": "Aqara Ceiling Light T1M",
+  "variants": [],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://www.aqara.com/en/product/ceiling-light-t1m/",
+      "title": "Aqara Ceiling Light T1M — официальная страница (aqara.com)",
+      "checkedAt": "2026-12-03"
+    },
+    "s2": {
+      "url": "https://alice.yandex.ru/support/ru/smart-home/third-party/about",
+      "title": "Яндекс Справка — Умный дом с Алисой (интеграция сторонних производителей)",
+      "checkedAt": "2026-12-03"
+    },
+    "s3": {
+      "url": "https://www.home-assistant.io/integrations/zha/",
+      "title": "Home Assistant — официальная интеграция Zigbee / Matter",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  "facts": [
+    {
+      "text": "Основной белый свет мощностью 40 Вт выдаёт до 3450 лм с регулировкой цветовой температуры от 2700 до 6500 К и индексом цветопередачи Ra > 90.",
+      "src": "s1"
+    },
+    {
+      "text": "Независимое боковое RGBIC-кольцо (16 млн цветов) поддерживает градиенты, динамические эффекты и визуальные уведомления умного дома.",
+      "src": "s1"
+    },
+    {
+      "text": "Работает по Zigbee 3.0 и выступает роутером (ретранслятором) mesh-сети для батарейных датчиков Aqara.",
+      "src": "s1"
+    },
+    {
+      "text": "Поддерживает Apple Home (включая адаптивное освещение), Matter через хаб-мост Aqara, Яндекс Алису и Home Assistant.",
+      "src": "s1"
+    },
+    {
+      "text": "Габариты корпуса: диаметр 495 мм, толщина 75 мм (модель CL-L02D).",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Общее",
+      "label": "Модель",
+      "value": "CL-L02D",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Свет",
+      "label": "Световой поток",
+      "value": "до 3450",
+      "unit": "лм",
+      "src": "s1"
+    },
+    {
+      "group": "Свет",
+      "label": "Цветовая температура",
+      "value": "2700–6500",
+      "unit": "К",
+      "src": "s1"
+    },
+    {
+      "group": "Свет",
+      "label": "Боковая подсветка",
+      "value": "RGBIC (16 млн цветов, градиенты)",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Свет",
+      "label": "Индекс цветопередачи (CRI)",
+      "value": "Ra > 90",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Питание",
+      "label": "Номинальная мощность",
+      "value": "40",
+      "unit": "Вт",
+      "src": "s1"
+    },
+    {
+      "group": "Связь",
+      "label": "Протокол",
+      "value": "Zigbee 3.0 (функция роутера mesh)",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Габариты",
+      "label": "Диаметр × высота",
+      "value": "⌀ 495 × 75",
+      "unit": "мм",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "via-hub",
+      "src": "s2",
+      "note": "Через хаб Aqara (например, Hub M3) и привязку аккаунта Aqara Home."
+    },
+    "matter": {
+      "v": "via-hub",
+      "src": "s1",
+      "note": "Через Matter Bridge совместимого хаба Aqara."
+    },
+    "thread": {
+      "v": "no",
+      "src": "s1",
+      "note": "Работает по Zigbee 3.0, без Thread."
+    },
+    "zigbee": {
+      "v": "yes",
+      "src": "s1",
+      "note": "Нативный Zigbee 3.0 + ретранслятор mesh-сети."
+    },
+    "homekit": {
+      "v": "via-hub",
+      "src": "s1",
+      "note": "Через хаб Aqara в Apple Home с поддержкой Adaptive Lighting."
+    },
+    "homeAssistant": {
+      "v": "via-hub",
+      "src": "s3",
+      "note": "Через Matter Bridge хаба Aqara или локальный Zigbee (ZHA / Zigbee2MQTT)."
+    },
+    "wifi": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без прямого Wi-Fi."
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": 14000,
+  "priceSource": "Яндекс Маркет (14 000–18 500 ₽)",
+  "priceDate": "2026-12-03",
+  "status": "in_stock",
+  "disputes": [],
+  "notes": "Официальные характеристики сверены с aqara.com на 03.12.2026.",
+  "media": {
+    "hero": "/media/products/aqara-ceiling-light-t1m/hero.webp",
+    "card": "/media/products/aqara-ceiling-light-t1m/card.webp",
+    "width": 1200,
+    "height": 900,
+    "cardWidth": 640,
+    "cardHeight": 640,
+    "fit": "contain",
+    "hasAlpha": false,
+    "alt": "Умный потолочный светильник Aqara Ceiling Light T1M с RGBIC-кольцом",
+    "credit": "Фото: Aqara",
+    "source": "https://www.aqara.com/en/product/ceiling-light-t1m/"
+  },
+  "inTheBox": [
+    {
+      "text": "Потолочный светильник Aqara Ceiling Light T1M (⌀ 495 мм)",
+      "qty": 1,
+      "src": "https://www.aqara.com/en/product/ceiling-light-t1m/"
+    },
+    {
+      "text": "Монтажная пластина, комплект дюбелей и саморезов",
+      "qty": 1,
+      "src": "https://www.aqara.com/en/product/ceiling-light-t1m/"
+    },
+    {
+      "text": "Руководство пользователя",
+      "qty": 1,
+      "src": "https://www.aqara.com/en/product/ceiling-light-t1m/"
+    }
+  ],
+  "appInfo": {
+    "name": "Aqara Home",
+    "ruNotes": [
+      "Интерфейс и языки: Русский интерфейс в приложении Aqara Home",
+      "Платформы: iOS, Android",
+      "Подписка: Не требуется",
+      "Локальная работа: Локальные сценарии освещения и уведомления RGBIC-кольцом через хаб Aqara без интернета",
+      "Работа в РФ: Для работы с Алисой и Apple Home требуется хаб Zigbee 3.0 (например, Aqara Hub M3)"
+    ],
+    "src": "https://www.aqara.com/en/product/ceiling-light-t1m/"
+  },
+  "officialVideo": {
+    "youtubeId": "pYfn2zJX4Vg",
+    "title": "Aqara Ceiling Light T1M — официальная презентация",
+    "poster": "/media/products/aqara-ceiling-light-t1m/hero.webp",
+    "src": "https://www.youtube.com/watch?v=pYfn2zJX4Vg"
+  }
+}

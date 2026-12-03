@@ -1,0 +1,183 @@
+{
+  "slug": "ecovacs-deebot-x8-pro-omni",
+  "brand": "ecovacs",
+  "category": "cleaning-robots",
+  "name": "Ecovacs DEEBOT X8 Pro Omni",
+  "variants": [],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://www.ecovacs.com/us/deebot-robotic-vacuum-cleaner/deebot-x8-pro-omni",
+      "title": "Ecovacs DEEBOT X8 Pro Omni — официальная страница (ecovacs.com)",
+      "checkedAt": "2026-12-03"
+    },
+    "s2": {
+      "url": "https://alice.yandex.ru/support/ru/smart-home/third-party/about",
+      "title": "Яндекс Справка — Умный дом с Алисой (интеграция сторонних производителей)",
+      "checkedAt": "2026-12-03"
+    },
+    "s3": {
+      "url": "https://www.home-assistant.io/integrations/ecovacs/",
+      "title": "Home Assistant — официальная интеграция Ecovacs",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  "facts": [
+    {
+      "text": "Роликовая швабра OZMO Roller вращается со скоростью 200 об/мин и непрерывно промывается чистой водой через 16 форсунок со сбором грязной воды скребком.",
+      "src": "s1"
+    },
+    {
+      "text": "Сила всасывания составляет 18 000 Па.",
+      "src": "s1"
+    },
+    {
+      "text": "Система TruEdge 2.0 с датчиком TruEdge 3D Edge динамически выдвигает роликовый модуль вдоль стен и в углы.",
+      "src": "s1"
+    },
+    {
+      "text": "Щётка ZeroTangle 2.0 с V-образным профилем под углом 45° и гребнем защищает вал от наматывания волос.",
+      "src": "s1"
+    },
+    {
+      "text": "Станция OMNI моет ролик горячей водой с регулируемой температурой 40–75 °C и сушит горячим воздухом при 63 °C.",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Уборка",
+      "label": "Сила всасывания",
+      "value": "18 000",
+      "unit": "Па",
+      "src": "s1"
+    },
+    {
+      "group": "Влажная уборка",
+      "label": "Система мытья пола",
+      "value": "OZMO Roller (200 об/мин, 16 форсунок)",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Влажная уборка",
+      "label": "Уборка вдоль стен",
+      "value": "TruEdge 2.0 + 3D Edge Sensor",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Уборка",
+      "label": "Защита от волос",
+      "value": "ZeroTangle 2.0 (45° V-профиль)",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Станция",
+      "label": "Стирка ролика",
+      "value": "40–75",
+      "unit": "°C",
+      "src": "s1"
+    },
+    {
+      "group": "Станция",
+      "label": "Сушка горячим воздухом",
+      "value": "63",
+      "unit": "°C",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "yes",
+      "src": "s2",
+      "note": "Привязка аккаунта ECOVACS HOME в «Умном доме с Алисой» (для глобальных версий)."
+    },
+    "matter": {
+      "v": "yes",
+      "src": "s1",
+      "note": "Поддержка Matter over Wi-Fi."
+    },
+    "thread": {
+      "v": "no",
+      "src": "s1",
+      "note": "Работает по Wi-Fi, без Thread."
+    },
+    "zigbee": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Zigbee."
+    },
+    "homekit": {
+      "v": "yes",
+      "src": "s1",
+      "note": "Добавление в Apple Home через Matter (iOS 18.4+)."
+    },
+    "homeAssistant": {
+      "v": "yes",
+      "src": "s3",
+      "note": "Официальная интеграция Ecovacs в Home Assistant и Matter."
+    },
+    "wifi": {
+      "v": "yes",
+      "src": "s1",
+      "note": "Wi-Fi 2,4 ГГц, приложение ECOVACS HOME."
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": 70000,
+  "priceSource": "Яндекс Маркет / DNS (70 000–100 000 ₽)",
+  "priceDate": "2026-12-03",
+  "status": "in_stock",
+  "disputes": [],
+  "notes": "Официальные характеристики сверены с ecovacs.com на 03.12.2026.",
+  "media": {
+    "hero": "/media/products/ecovacs-deebot-x8-pro-omni/hero.webp",
+    "card": "/media/products/ecovacs-deebot-x8-pro-omni/card.webp",
+    "width": 1200,
+    "height": 900,
+    "cardWidth": 640,
+    "cardHeight": 640,
+    "fit": "contain",
+    "hasAlpha": false,
+    "alt": "Робот-пылесос Ecovacs DEEBOT X8 Pro Omni со станцией OMNI",
+    "credit": "Фото: Ecovacs",
+    "source": "https://www.ecovacs.com/us/deebot-robotic-vacuum-cleaner/deebot-x8-pro-omni"
+  },
+  "inTheBox": [
+    {
+      "text": "Робот-пылесос Ecovacs DEEBOT X8 Pro Omni с роликовым модулем OZMO Roller",
+      "qty": 1,
+      "src": "https://www.ecovacs.com/us/deebot-robotic-vacuum-cleaner/deebot-x8-pro-omni"
+    },
+    {
+      "text": "Станция самоочистки OMNI с установленным мешком и баками воды",
+      "qty": 1,
+      "src": "https://www.ecovacs.com/us/deebot-robotic-vacuum-cleaner/deebot-x8-pro-omni"
+    },
+    {
+      "text": "Кабель питания, боковая щётка, фильтр и руководство пользователя",
+      "qty": 1,
+      "src": "https://www.ecovacs.com/us/deebot-robotic-vacuum-cleaner/deebot-x8-pro-omni"
+    }
+  ],
+  "appInfo": {
+    "name": "ECOVACS HOME",
+    "ruNotes": [
+      "Интерфейс и языки: Русский интерфейс в глобальной версии приложения ECOVACS HOME",
+      "Платформы: iOS, Android",
+      "Подписка: Не требуется — карты, зоны запрета и режимы мойки бесплатны",
+      "Локальная работа: Через Matter over Wi-Fi и официальную интеграцию Home Assistant",
+      "Работа в РФ: Выбирайте глобальную версию (Global / RU) для стабильной работы и привязки к Яндекс Алисе"
+    ],
+    "src": "https://www.ecovacs.com/us/deebot-robotic-vacuum-cleaner/deebot-x8-pro-omni"
+  },
+  "officialVideo": {
+    "youtubeId": "8NjHmwUqWVE",
+    "title": "Ecovacs DEEBOT X8 Pro Omni — официальная презентация",
+    "poster": "/media/products/ecovacs-deebot-x8-pro-omni/hero.webp",
+    "src": "https://www.youtube.com/watch?v=8NjHmwUqWVE"
+  }
+}

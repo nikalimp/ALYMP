@@ -8,8 +8,9 @@ import { useCart } from "./cart/cart-context";
 import { SearchModal, type CatalogItemSummary } from "./search-modal";
 
 const CATEGORY_META = [
-  { id: "cleaning-robots", label: "Автономная уборка", href: "/catalog/cleaning-robots/", desc: "Роботы-пылесосы и мойщики окон" },
-  { id: "smart-home", label: "Умный дом", href: "/catalog/smart-home/", desc: "Хабы, панели, замки и датчики Aqara" },
+  { id: "cleaning-robots", label: "Автономная уборка", href: "/catalog/cleaning-robots/", desc: "Роботы-пылесосы, мойщики окон и газонокосилка" },
+  { id: "smart-home", label: "Умный дом", href: "/catalog/smart-home/", desc: "Хабы, панели, замки, датчики и свет Aqara" },
+  { id: "pet-robots", label: "Роботы для питомцев", href: "/catalog/pet-robots/", desc: "AI-лоток, умная кормушка и сушка PETKIT" },
   { id: "robots", label: "Роботы Unitree", href: "/catalog/robots/", desc: "Бионические и гуманоидные роботы" },
 ] as const;
 

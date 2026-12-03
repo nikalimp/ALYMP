@@ -1,0 +1,187 @@
+{
+  "slug": "petkit-yumshare-dual-hopper",
+  "brand": "petkit",
+  "category": "pet-robots",
+  "name": "PETKIT YumShare Dual-Hopper",
+  "variants": [],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://petkit.com/products/yumshare-dual-hopper-with-camera",
+      "title": "PETKIT YumShare Dual-Hopper — официальная страница (petkit.com)",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  "facts": [
+    {
+      "text": "Общий объём бункера 5 л разделён на два независимых отсека (2 л и 3 л) для раздельной подачи двух видов сухого корма или сублимированных лакомств.",
+      "src": "s1"
+    },
+    {
+      "text": "Встроенная широкоугольная AI-камера с двусторонней аудиосвязью ведёт трансляцию в приложении и записывает кормления.",
+      "src": "s1"
+    },
+    {
+      "text": "Поддерживает гранулы сухого и сублимированного корма диаметром до 12 мм; съёмная миска выполнена из нержавеющей стали 304.",
+      "src": "s1"
+    },
+    {
+      "text": "Основное питание 6 В DC от адаптера, резервное — 4 щелочные батарейки типа D для сохранения выдачи корма по расписанию при отключении света.",
+      "src": "s1"
+    },
+    {
+      "text": "Габариты (Ш × Г × В): 247,5 × 293 × 362 мм, масса около 2,5 кг (модель P592).",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Общее",
+      "label": "Модель",
+      "value": "P592",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Кормление",
+      "label": "Объём бункеров",
+      "value": "5 (отсек 1: 2 л + отсек 2: 3 л)",
+      "unit": "л",
+      "src": "s1"
+    },
+    {
+      "group": "Кормление",
+      "label": "Размер гранул",
+      "value": "до 12 (сухой и сублимированный)",
+      "unit": "мм",
+      "src": "s1"
+    },
+    {
+      "group": "Кормление",
+      "label": "Материал миски",
+      "value": "нержавеющая сталь 304",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "ИИ и камера",
+      "label": "Камера и звук",
+      "value": "широкоугольная AI-камера + двусторонний звук",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Питание",
+      "label": "Основное / резервное",
+      "value": "6 В DC / 4 × D батарейки",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Габариты",
+      "label": "Размеры (Ш × Г × В)",
+      "value": "247,5 × 293 × 362",
+      "unit": "мм",
+      "src": "s1"
+    },
+    {
+      "group": "Габариты",
+      "label": "Масса",
+      "value": "2,5",
+      "unit": "кг",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "no",
+      "src": "s1",
+      "note": "Управляется через приложение PETKIT; официальной интеграции с Яндекс Алисой нет."
+    },
+    "matter": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Matter."
+    },
+    "thread": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Thread."
+    },
+    "zigbee": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Zigbee."
+    },
+    "homekit": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Apple HomeKit."
+    },
+    "homeAssistant": {
+      "v": "no",
+      "src": "s1",
+      "note": "Официальной интеграции в ядре Home Assistant нет."
+    },
+    "wifi": {
+      "v": "yes",
+      "src": "s1",
+      "note": "Wi-Fi 2,4 ГГц (в ревизии 2 также 5 ГГц), приложение PETKIT."
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": 16990,
+  "priceSource": "petkit.com.ru / Яндекс Маркет (16 990–19 900 ₽)",
+  "priceDate": "2026-12-03",
+  "status": "in_stock",
+  "disputes": [],
+  "notes": "Официальные характеристики сверены с petkit.com на 03.12.2026.",
+  "media": {
+    "hero": "/media/products/petkit-yumshare-dual-hopper/hero.webp",
+    "card": "/media/products/petkit-yumshare-dual-hopper/card.webp",
+    "width": 1200,
+    "height": 900,
+    "cardWidth": 640,
+    "cardHeight": 640,
+    "fit": "contain",
+    "hasAlpha": false,
+    "alt": "Умная двойная кормушка PETKIT YumShare Dual-Hopper с AI-камерой",
+    "credit": "Фото: PETKIT",
+    "source": "https://petkit.com/products/yumshare-dual-hopper-with-camera"
+  },
+  "inTheBox": [
+    {
+      "text": "Автокормушка PETKIT YumShare Dual-Hopper с двумя отсеками и AI-камерой",
+      "qty": 1,
+      "src": "https://petkit.com/products/yumshare-dual-hopper-with-camera"
+    },
+    {
+      "text": "Съёмная миска из нержавеющей стали 304",
+      "qty": 1,
+      "src": "https://petkit.com/products/yumshare-dual-hopper-with-camera"
+    },
+    {
+      "text": "Осушитель корма, адаптер питания 6 В и руководство пользователя",
+      "qty": 1,
+      "src": "https://petkit.com/products/yumshare-dual-hopper-with-camera"
+    }
+  ],
+  "appInfo": {
+    "name": "PETKIT",
+    "ruNotes": [
+      "Интерфейс и языки: Русский интерфейс в приложении PETKIT",
+      "Платформы: iOS, Android",
+      "Подписка: Расписание кормления, порции и просмотр камеры в реальном времени бесплатны; облачный архив роликов доступен по подписке PETKIT Care+",
+      "Локальная работа: Расписание выдачи корма хранится в памяти кормушки и срабатывает от резервных батареек 4×D при пропадании сети",
+      "Работа в РФ: Официальные версии для РФ и Global работают без VPN"
+    ],
+    "src": "https://petkit.com/products/yumshare-dual-hopper-with-camera"
+  },
+  "officialVideo": {
+    "youtubeId": "pvAFXew_Ktw",
+    "title": "PETKIT YumShare Dual-Hopper — официальный обзор и настройка",
+    "poster": "/media/products/petkit-yumshare-dual-hopper/hero.webp",
+    "src": "https://www.youtube.com/watch?v=pvAFXew_Ktw"
+  }
+}

@@ -44,4 +44,5 @@ export const categoryLabel: Record<Product["category"], string> = {
   "cleaning-robots": "Уборка",
   "smart-home": "Умный дом",
   robots: "Роботы",
+  "pet-robots": "Питомцы",
 };

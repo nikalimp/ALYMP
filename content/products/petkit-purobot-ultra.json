@@ -1,0 +1,194 @@
+{
+  "slug": "petkit-purobot-ultra",
+  "brand": "petkit",
+  "category": "pet-robots",
+  "name": "PETKIT Purobot Ultra",
+  "variants": [],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://petkit.com/products/purobot-ultra",
+      "title": "PETKIT Purobot Ultra — официальная страница (petkit.com)",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  "facts": [
+    {
+      "text": "Поворотная на 180° AI-камера 1080p с углом обзора 210° (защита IPX5) распознаёт морды и окрасы нескольких кошек, фиксирует визиты и отслеживает состояние стула.",
+      "src": "s1"
+    },
+    {
+      "text": "Автоматическая система упаковки сама запаивает заполненный пакет с отходами и загружает новый мешок без контакта руками.",
+      "src": "s1"
+    },
+    {
+      "text": "Объём барабана 70 л, объём контейнера для отходов 10 л — до 20 дней автономной работы для одной кошки.",
+      "src": "s1"
+    },
+    {
+      "text": "Рассчитан на кошек старше 6 месяцев и весом от 1,5 до 10 кг; высота входа 265 мм.",
+      "src": "s1"
+    },
+    {
+      "text": "Габариты лотка (Ш × Г × В): 532 × 818 × 612 мм, масса около 14,6 кг (модель P9903).",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Общее",
+      "label": "Модель",
+      "value": "P9903",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "ИИ и камера",
+      "label": "Камера",
+      "value": "1080p HD, обзор 210°, поворот 180°, IPX5",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "ИИ и камера",
+      "label": "Распознавание питомцев",
+      "value": "мульти-кошка по морде, окрасу и весу",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Объём",
+      "label": "Объём барабана",
+      "value": "70",
+      "unit": "л",
+      "src": "s1"
+    },
+    {
+      "group": "Объём",
+      "label": "Контейнер отходов",
+      "value": "10 (до 20 дней на 1 кошку)",
+      "unit": "л",
+      "src": "s1"
+    },
+    {
+      "group": "Обслуживание",
+      "label": "Упаковка отходов",
+      "value": "автоматическая запайка и смена пакета",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Питомцы",
+      "label": "Вес и возраст кошки",
+      "value": "1,5–10 кг, старше 6 мес.",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Габариты",
+      "label": "Размеры (Ш × Г × В)",
+      "value": "532 × 818 × 612",
+      "unit": "мм",
+      "src": "s1"
+    },
+    {
+      "group": "Габариты",
+      "label": "Высота входа / масса",
+      "value": "265 мм / 14,6 кг",
+      "unit": "",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "no",
+      "src": "s1",
+      "note": "Управляется через приложение PETKIT; официальной интеграции с Яндекс Алисой нет."
+    },
+    "matter": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Matter."
+    },
+    "thread": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Thread."
+    },
+    "zigbee": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Zigbee."
+    },
+    "homekit": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Apple HomeKit."
+    },
+    "homeAssistant": {
+      "v": "no",
+      "src": "s1",
+      "note": "Официальной интеграции в ядре Home Assistant нет."
+    },
+    "wifi": {
+      "v": "yes",
+      "src": "s1",
+      "note": "Wi-Fi и приложение PETKIT (iOS, Android)."
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": 69990,
+  "priceSource": "Яндекс Маркет / официальные ритейлеры РФ",
+  "priceDate": "2026-12-03",
+  "status": "in_stock",
+  "disputes": [],
+  "notes": "Официальные характеристики сверены с petkit.com на 03.12.2026.",
+  "media": {
+    "hero": "/media/products/petkit-purobot-ultra/hero.webp",
+    "card": "/media/products/petkit-purobot-ultra/card.webp",
+    "width": 1200,
+    "height": 900,
+    "cardWidth": 640,
+    "cardHeight": 640,
+    "fit": "contain",
+    "hasAlpha": false,
+    "alt": "Умный автоматический лоток PETKIT Purobot Ultra с AI-камерой",
+    "credit": "Фото: PETKIT",
+    "source": "https://petkit.com/products/purobot-ultra"
+  },
+  "inTheBox": [
+    {
+      "text": "Автоматический лоток PETKIT Purobot Ultra с поворотной AI-камерой",
+      "qty": 1,
+      "src": "https://petkit.com/products/purobot-ultra"
+    },
+    {
+      "text": "Сменное кольцо с пакетами для автоупаковки и дезодорирующий блок N60",
+      "qty": 1,
+      "src": "https://petkit.com/products/purobot-ultra"
+    },
+    {
+      "text": "Адаптер питания и руководство пользователя",
+      "qty": 1,
+      "src": "https://petkit.com/products/purobot-ultra"
+    }
+  ],
+  "appInfo": {
+    "name": "PETKIT",
+    "ruNotes": [
+      "Интерфейс и языки: Русский интерфейс в приложении PETKIT",
+      "Платформы: iOS, Android",
+      "Подписка: Базовая уборка, взвешивание, автоупаковка и онлайн-видео бесплатны; облачный видеоархив и расширенная AI-аналитика доступны по подписке PETKIT Care+",
+      "Локальная работа: Автоматическая уборка и упаковка срабатывают автономно по датчикам веса и присутствия",
+      "Работа в РФ: Официальные версии для РФ и Global работают в приложении PETKIT без VPN"
+    ],
+    "src": "https://petkit.com/products/purobot-ultra"
+  },
+  "officialVideo": {
+    "youtubeId": "dql6qhHWnqw",
+    "title": "PETKIT Purobot Ultra — распаковка и обзор работы",
+    "poster": "/media/products/petkit-purobot-ultra/hero.webp",
+    "src": "https://www.youtube.com/watch?v=dql6qhHWnqw"
+  }
+}

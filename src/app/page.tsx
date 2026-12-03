@@ -10,11 +10,12 @@ import { getPosts, formatDate } from "@/lib/posts";
 import { brandName } from "@/lib/brands";
 
 // Главная — витрина в духе apple.com (решение Ника 25.11.2026): белый первый экран, плитки на всю ширину
-// с зазором 12 px. На главной — строго Топ-16 самых сильных флагманов (решение Ника 30.11.2026), все 24 модели в /catalog/.
+// с зазором 12 px. На главной — строго Топ-16 самых сильных флагманов (решение Ника 30.11.2026), все 27 моделей в /catalog/.
 const FLAGSHIPS = ["roborock-saros-z70", "unitree-go2"];
 const FEATURED = ["dreame-x50-ultra-complete", "aqara-hub-m3", "unitree-g1", "dreame-a2"];
 const REST_TOP = [
   "ecovacs-deebot-x8-pro-omni",
+  "petkit-purobot-ultra",
   "roborock-saros-10",
   "dreame-l50-ultra",
   "dreame-h15-pro",
@@ -23,7 +24,6 @@ const REST_TOP = [
   "aqara-smart-lock-u300",
   "aqara-fp400",
   "aqara-panel-hub-s1-plus",
-  "hobot-sp10",
 ];
 const RUBRIC = { cleaning: "Уборка", "smart-home": "Умный дом", robots: "Роботы и ИИ", guides: "Гайд" } as const;
 
@@ -47,7 +47,7 @@ export default function Home() {
 
       <Container className="pb-8 pt-10 text-center sm:pt-14">
         <h1 className="mx-auto max-w-4xl text-[clamp(28px,3.4vw,44px)] font-semibold leading-tight tracking-[-0.03em] text-balance">
-          Дом, который работает сам. <span className="text-muted-foreground">24 флагманских робота и систем умного дома с гарантией в России.</span>
+          Дом, который работает сам. <span className="text-muted-foreground">27 флагманских роботов и систем умного дома с гарантией в России.</span>
         </h1>
       </Container>
 
@@ -63,7 +63,7 @@ export default function Home() {
 
       <Container className="py-14 text-center">
         <Link href="/catalog/" className="inline-flex min-h-11 items-center rounded-full border border-border-strong px-6 font-semibold transition-colors duration-200 hover:border-foreground">
-          Весь каталог · {products.length} модели
+          Весь каталог · {products.length} моделей
         </Link>
         <p className="mt-4 text-sm text-muted-foreground">
           <Link href="/about/" className="underline underline-offset-4">О магазине</Link> · <Link href="/compare/" className="underline underline-offset-4">Сравнения</Link> · <Link href="/compatibility/" className="underline underline-offset-4">Совместимость</Link>

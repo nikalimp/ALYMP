@@ -1,0 +1,175 @@
+{
+  "slug": "petkit-airsalon-max-pro",
+  "brand": "petkit",
+  "category": "pet-robots",
+  "name": "PETKIT AirSalon Max Pro",
+  "variants": [],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://petkit.com/products/petkit-airsalon-max-pro",
+      "title": "PETKIT AirSalon Max Pro — официальная страница (petkit.com)",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  "facts": [
+    {
+      "text": "Внутренний объём камеры 60 л подходит для 1–2 кошек или небольших собак массой до 15 кг.",
+      "src": "s1"
+    },
+    {
+      "text": "Тихий 3D-обдув на 360° с уровнем шума до 42 дБ и точным контролем безопасной температуры до 40 °C.",
+      "src": "s1"
+    },
+    {
+      "text": "Встроенный режим озоновой стерилизации версии Pro уничтожает до 99,99 % бактерий внутри пустой камеры за 15 минут.",
+      "src": "s1"
+    },
+    {
+      "text": "Ионизация шерсти отрицательными ионами снимает статическое электричество и облегчает расчёсывание.",
+      "src": "s1"
+    },
+    {
+      "text": "Внешние габариты 500 × 473 × 447 мм (внутренняя камера 370 × 470 × 350 мм), масса 9,7 кг.",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Камера",
+      "label": "Внутренний объём",
+      "value": "60 (до 15 кг, 1–2 питомца)",
+      "unit": "л",
+      "src": "s1"
+    },
+    {
+      "group": "Сушка",
+      "label": "Уровень шума",
+      "value": "≤ 42",
+      "unit": "дБ",
+      "src": "s1"
+    },
+    {
+      "group": "Сушка",
+      "label": "Циркуляция воздуха",
+      "value": "3D-обдув 360° + ионизация",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Гигиена",
+      "label": "Озоновая стерилизация (Pro)",
+      "value": "99,99 % бактерий за 15 мин (без питомца)",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Габариты",
+      "label": "Внешние размеры",
+      "value": "500 × 473 × 447",
+      "unit": "мм",
+      "src": "s1"
+    },
+    {
+      "group": "Габариты",
+      "label": "Внутренняя камера",
+      "value": "370 × 470 × 350",
+      "unit": "мм",
+      "src": "s1"
+    },
+    {
+      "group": "Габариты",
+      "label": "Масса",
+      "value": "9,7",
+      "unit": "кг",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "no",
+      "src": "s1",
+      "note": "Управляется с сенсорной панели и через приложение PETKIT по Bluetooth; интеграции с Алисой нет."
+    },
+    "matter": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Matter."
+    },
+    "thread": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Thread."
+    },
+    "zigbee": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Zigbee."
+    },
+    "homekit": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Apple HomeKit."
+    },
+    "homeAssistant": {
+      "v": "no",
+      "src": "s1",
+      "note": "Официальной интеграции в ядре Home Assistant нет."
+    },
+    "wifi": {
+      "v": "no",
+      "src": "s1",
+      "note": "Подключение к приложению PETKIT по Bluetooth и управление с сенсорной панели корпуса."
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": 36500,
+  "priceSource": "petkit.com.ru (36 500–43 800 ₽)",
+  "priceDate": "2026-12-03",
+  "status": "in_stock",
+  "disputes": [],
+  "notes": "Официальные характеристики сверены с petkit.com на 03.12.2026.",
+  "media": {
+    "hero": "/media/products/petkit-airsalon-max-pro/hero.webp",
+    "card": "/media/products/petkit-airsalon-max-pro/card.webp",
+    "width": 1200,
+    "height": 900,
+    "cardWidth": 640,
+    "cardHeight": 640,
+    "fit": "contain",
+    "hasAlpha": false,
+    "alt": "Интеллектуальный сушильный бокс PETKIT AirSalon Max Pro",
+    "credit": "Фото: PETKIT",
+    "source": "https://petkit.com/products/petkit-airsalon-max-pro"
+  },
+  "inTheBox": [
+    {
+      "text": "Сушильный бокс PETKIT AirSalon Max Pro (60 л)",
+      "qty": 1,
+      "src": "https://petkit.com/products/petkit-airsalon-max-pro"
+    },
+    {
+      "text": "Кабель питания и руководство пользователя",
+      "qty": 1,
+      "src": "https://petkit.com/products/petkit-airsalon-max-pro"
+    }
+  ],
+  "appInfo": {
+    "name": "PETKIT",
+    "ruNotes": [
+      "Интерфейс и языки: Русский интерфейс в приложении PETKIT",
+      "Платформы: iOS, Android (подключение по Bluetooth)",
+      "Подписка: Не требуется",
+      "Локальная работа: Полностью автономен — температура, скорость обдува и режим озонирования задаются с сенсорной панели корпуса или по Bluetooth",
+      "Работа в РФ: Официальная версия с вилкой РФ и сертификатом EAC работает без VPN"
+    ],
+    "src": "https://petkit.com/products/petkit-airsalon-max-pro"
+  },
+  "officialVideo": {
+    "youtubeId": "lkt5ib3suCc",
+    "title": "PETKIT AirSalon Max Pro — демонстрация работы",
+    "poster": "/media/products/petkit-airsalon-max-pro/hero.webp",
+    "src": "https://www.youtube.com/watch?v=lkt5ib3suCc"
+  }
+}

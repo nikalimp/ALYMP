@@ -1,0 +1,215 @@
+{
+  "slug": "dreame-a2",
+  "brand": "dreame",
+  "category": "cleaning-robots",
+  "name": "Dreame Roboticmower A2",
+  "variants": [],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://global.dreametech.com/products/dreame-roboticmower-a2",
+      "title": "Dreame Roboticmower A2 — официальная страница (global.dreametech.com)",
+      "checkedAt": "2026-12-03"
+    },
+    "s2": {
+      "url": "https://www.home-assistant.io/",
+      "title": "Home Assistant — экосистема умного дома",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  "facts": [
+    {
+      "text": "Система навигации OmniSense 2.0 объединяет 3D LiDAR с дальностью до 70 м (обзор 360° × 59°) и фронтальную ИИ-камеру 1080p HDR.",
+      "src": "s1"
+    },
+    {
+      "text": "Работает без периметрального провода и без внешней RTK-станции: автоматически определяет границы газона.",
+      "src": "s1"
+    },
+    {
+      "text": "Технология EdgeMaster выдвигает режущий диск к краю, сокращая расстояние до кромки газона до менее 5 см.",
+      "src": "s1"
+    },
+    {
+      "text": "Рассчитана на площадь участка до 3000 м² (в линейке A2 также встречаются модификации на 1200 и 2000 м²) и уклоны до 50 % (26,5°).",
+      "src": "s1"
+    },
+    {
+      "text": "Габариты газонокосилки: 666 × 444 × 273 мм, масса 16,3 кг.",
+      "src": "s1"
+    },
+    {
+      "text": "Поддерживает две независимые карты участка (Dual-Map) и мультизонное расписание в приложении Dreamehome.",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Навигация",
+      "label": "Система навигации",
+      "value": "OmniSense 2.0 (3D LiDAR + ИИ-камера 1080p HDR)",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Навигация",
+      "label": "Дальность 3D LiDAR",
+      "value": "до 70",
+      "unit": "м",
+      "src": "s1"
+    },
+    {
+      "group": "Навигация",
+      "label": "Поле обзора LiDAR",
+      "value": "360 × 59",
+      "unit": "°",
+      "src": "s1"
+    },
+    {
+      "group": "Навигация",
+      "label": "Периметральный кабель / RTK",
+      "value": "не требуются",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Кошение",
+      "label": "Максимальная площадь",
+      "value": "до 3000",
+      "unit": "м²",
+      "src": "s1"
+    },
+    {
+      "group": "Кошение",
+      "label": "Максимальный уклон",
+      "value": "50 (26,5°)",
+      "unit": "%",
+      "src": "s1"
+    },
+    {
+      "group": "Кошение",
+      "label": "Кошение кромки EdgeMaster",
+      "value": "< 5",
+      "unit": "см от края",
+      "src": "s1"
+    },
+    {
+      "group": "Габариты",
+      "label": "Размеры (Д × Ш × В)",
+      "value": "666 × 444 × 273",
+      "unit": "мм",
+      "src": "s1"
+    },
+    {
+      "group": "Габариты",
+      "label": "Масса",
+      "value": "16,3",
+      "unit": "кг",
+      "src": "s1"
+    },
+    {
+      "group": "Управление",
+      "label": "Карты и зоны",
+      "value": "Dual-Map + мультизональность",
+      "unit": "",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "no",
+      "src": "s1",
+      "note": "Управляется через приложение Dreamehome; официальной поддержки газонокосилки в Алисе нет."
+    },
+    "matter": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Matter."
+    },
+    "thread": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Thread."
+    },
+    "zigbee": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Zigbee."
+    },
+    "homekit": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Apple HomeKit."
+    },
+    "homeAssistant": {
+      "v": "no",
+      "src": "s2",
+      "note": "Официальной интеграции газонокосилки A2 в ядре Home Assistant нет."
+    },
+    "wifi": {
+      "v": "yes",
+      "src": "s1",
+      "note": "Wi-Fi, Bluetooth и опциональная сотовая связь для мониторинга в Dreamehome."
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": 260000,
+  "priceSource": "Профильные магазины робототехники РФ (260 000–330 000 ₽)",
+  "priceDate": "2026-12-03",
+  "status": "preorder",
+  "disputes": [],
+  "notes": "Официальные характеристики сверены с global.dreametech.com на 03.12.2026.",
+  "media": {
+    "hero": "/media/products/dreame-a2/hero.webp",
+    "card": "/media/products/dreame-a2/card.webp",
+    "width": 1200,
+    "height": 900,
+    "cardWidth": 640,
+    "cardHeight": 640,
+    "fit": "contain",
+    "hasAlpha": false,
+    "alt": "Робот-газонокосилка Dreame Roboticmower A2",
+    "credit": "Фото: Dreame",
+    "source": "https://global.dreametech.com/products/dreame-roboticmower-a2"
+  },
+  "inTheBox": [
+    {
+      "text": "Робот-газонокосилка Dreame Roboticmower A2",
+      "qty": 1,
+      "src": "https://global.dreametech.com/products/dreame-roboticmower-a2"
+    },
+    {
+      "text": "Зарядная станция с башней и адаптером питания",
+      "qty": 1,
+      "src": "https://global.dreametech.com/products/dreame-roboticmower-a2"
+    },
+    {
+      "text": "Комплект крепёжных винтов станции и шестигранный ключ",
+      "qty": 1,
+      "src": "https://global.dreametech.com/products/dreame-roboticmower-a2"
+    },
+    {
+      "text": "Набор сменных лезвий, щётка для очистки и руководство пользователя",
+      "qty": 1,
+      "src": "https://global.dreametech.com/products/dreame-roboticmower-a2"
+    }
+  ],
+  "appInfo": {
+    "name": "Dreamehome",
+    "ruNotes": [
+      "Интерфейс и языки: Русский интерфейс в приложении Dreamehome",
+      "Платформы: iOS, Android",
+      "Подписка: Не требуется для картирования, расписаний и зонирования",
+      "Локальная работа: Автономное кошение по расписанию на участке; настройка карт через Wi-Fi / Bluetooth",
+      "Работа в РФ: Для работы без региональных ограничений требуется глобальная или российская версия (Global / RU)"
+    ],
+    "src": "https://global.dreametech.com/products/dreame-roboticmower-a2"
+  },
+  "officialVideo": {
+    "youtubeId": "XOkO3qsY98c",
+    "title": "Dreame Roboticmower A2 — картирование участка",
+    "poster": "/media/products/dreame-a2/hero.webp",
+    "src": "https://www.youtube.com/watch?v=XOkO3qsY98c"
+  }
+}

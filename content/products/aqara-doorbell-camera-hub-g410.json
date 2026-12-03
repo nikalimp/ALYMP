@@ -1,0 +1,229 @@
+{
+  "slug": "aqara-doorbell-camera-hub-g410",
+  "brand": "aqara",
+  "category": "smart-home",
+  "name": "Aqara Doorbell Camera Hub G410",
+  "variants": [],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://www.aqara.com/en/product/doorbell-camera-hub-g410/",
+      "title": "Aqara Doorbell Camera Hub G410 — официальная страница (aqara.com)",
+      "checkedAt": "2026-12-03"
+    },
+    "s2": {
+      "url": "https://alice.yandex.ru/support/ru/smart-home/third-party/about",
+      "title": "Яндекс Справка — Умный дом с Алисой (интеграция сторонних производителей)",
+      "checkedAt": "2026-12-03"
+    },
+    "s3": {
+      "url": "https://www.home-assistant.io/integrations/matter/",
+      "title": "Home Assistant — официальная интеграция Matter и RTSP",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  "facts": [
+    {
+      "text": "Внутренний блок-звонок работает как полноценный мультипротокольный хаб: Matter Controller, Matter Bridge, Thread Border Router и Zigbee 3.0.",
+      "src": "s1"
+    },
+    {
+      "text": "Камера 2K (3 МП) с углом обзора 175°/176° и соотношением сторон 4:3 для обзора посетителя с головы до ног, плюс ИК-подсветка 940 нм.",
+      "src": "s1"
+    },
+    {
+      "text": "Встроенный mmWave-радар для точного обнаружения присутствия и локальное распознавание лиц на устройстве без обязательной облачной подписки.",
+      "src": "s1"
+    },
+    {
+      "text": "Двойное питание наружного блока: 6 батареек AA (до 5 месяцев) или проводное 12–24 В AC/DC; внутренний хаб питается по USB-C 5 В / 1 А.",
+      "src": "s1"
+    },
+    {
+      "text": "Поддержка Apple HomeKit Secure Video (до 1200p), RTSP для Home Assistant и локальной записи на карту microSD до 512 ГБ.",
+      "src": "s1"
+    },
+    {
+      "text": "Двухдиапазонный Wi-Fi 2,4 / 5 ГГц, размеры наружного блока 141,5 × 65 × 30,4 мм, рабочая температура от −18 до +50 °C.",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Видео",
+      "label": "Разрешение камеры",
+      "value": "2K (3 МП), формат 4:3",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Видео",
+      "label": "Угол обзора",
+      "value": "175–176",
+      "unit": "°",
+      "src": "s1"
+    },
+    {
+      "group": "Видео",
+      "label": "Ночное видение",
+      "value": "ИК 940 нм",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Датчики и ИИ",
+      "label": "Обнаружение присутствия",
+      "value": "встроенный mmWave-радар",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Датчики и ИИ",
+      "label": "Распознавание лиц",
+      "value": "локальное на устройстве",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Хаб и связь",
+      "label": "Протоколы хаба",
+      "value": "Matter Controller/Bridge, Thread Border Router, Zigbee 3.0",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Хаб и связь",
+      "label": "Wi-Fi и Bluetooth",
+      "value": "Wi-Fi 2,4 / 5 ГГц (a/b/g/n/ac) + Bluetooth",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Хранение",
+      "label": "Локальная запись",
+      "value": "microSD до 512 ГБ + RTSP + HomeKit Secure Video",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Питание",
+      "label": "Наружный блок",
+      "value": "6 × AA (до 5 мес.) или 12–24 В AC/DC",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Питание",
+      "label": "Внутренний блок-хаб",
+      "value": "USB-C 5 В / 1 А",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Габариты",
+      "label": "Наружный блок / звонок-хаб",
+      "value": "141,5 × 65 × 30,4 / 65,2 × 65 × 28,4",
+      "unit": "мм",
+      "src": "s1"
+    },
+    {
+      "group": "Условия",
+      "label": "Рабочая температура",
+      "value": "от −18 до +50 (наружный) / 0…+40 (внутренний)",
+      "unit": "°C",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "via-hub",
+      "src": "s2",
+      "note": "Подключённые к хабу G410 дочерние датчики Aqara пробрасываются в Алису через аккаунт Aqara Home; видеопоток в Алисе ограничен."
+    },
+    "matter": {
+      "v": "yes",
+      "src": "s1",
+      "note": "Matter Controller и Matter Bridge (включая расширенный проброс событий распознавания лиц)."
+    },
+    "thread": {
+      "v": "yes",
+      "src": "s1",
+      "note": "Встроенный Thread Border Router (IEEE 802.15.4)."
+    },
+    "zigbee": {
+      "v": "yes",
+      "src": "s1",
+      "note": "Встроенный хаб Zigbee 3.0."
+    },
+    "homekit": {
+      "v": "yes",
+      "src": "s1",
+      "note": "Нативная поддержка Apple Home и HomeKit Secure Video (до 1200p)."
+    },
+    "homeAssistant": {
+      "v": "yes",
+      "src": "s3",
+      "note": "Локальное видео по RTSP и интеграция устройств через Matter Bridge."
+    },
+    "wifi": {
+      "v": "yes",
+      "src": "s1",
+      "note": "Двухдиапазонный Wi-Fi 2,4 / 5 ГГц."
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": 8500,
+  "priceSource": "Яндекс Маркет (8 500–11 000 ₽)",
+  "priceDate": "2026-12-03",
+  "status": "in_stock",
+  "disputes": [],
+  "notes": "Официальные характеристики сверены с aqara.com на 03.12.2026.",
+  "media": {
+    "hero": "/media/products/aqara-doorbell-camera-hub-g410/hero.webp",
+    "card": "/media/products/aqara-doorbell-camera-hub-g410/card.webp",
+    "width": 1200,
+    "height": 900,
+    "cardWidth": 640,
+    "cardHeight": 640,
+    "fit": "contain",
+    "hasAlpha": false,
+    "alt": "Видеозвонок-хаб Aqara Doorbell Camera Hub G410",
+    "credit": "Фото: Aqara",
+    "source": "https://www.aqara.com/en/product/doorbell-camera-hub-g410/"
+  },
+  "inTheBox": [
+    {
+      "text": "Видеозвонок Aqara Doorbell Camera Hub G410 (наружный блок)",
+      "qty": 1,
+      "src": "https://www.aqara.com/en/product/doorbell-camera-hub-g410/"
+    },
+    {
+      "text": "Внутренний блок-звонок с функцией хаба Matter/Thread/Zigbee",
+      "qty": 1,
+      "src": "https://www.aqara.com/en/product/doorbell-camera-hub-g410/"
+    },
+    {
+      "text": "Батарейки AA × 6, кабель USB-C, угловой кронштейн 20° и комплект крепежа",
+      "qty": 1,
+      "src": "https://www.aqara.com/en/product/doorbell-camera-hub-g410/"
+    }
+  ],
+  "appInfo": {
+    "name": "Aqara Home",
+    "ruNotes": [
+      "Интерфейс и языки: Русский интерфейс в приложении Aqara Home",
+      "Платформы: iOS, Android",
+      "Подписка: Не обязательна — локальное распознавание лиц, запись на microSD до 512 ГБ и RTSP бесплатны",
+      "Локальная работа: Локальный хаб Zigbee/Thread/Matter и локальное видео по RTSP",
+      "Работа в РФ: Для работы в регионе Россия выбирайте глобальную версию (Global / EU)"
+    ],
+    "src": "https://www.aqara.com/en/product/doorbell-camera-hub-g410/"
+  },
+  "officialVideo": {
+    "youtubeId": "Sg-sgHj4qc8",
+    "title": "Aqara Doorbell Camera Hub G410 — официальный обзор",
+    "poster": "/media/products/aqara-doorbell-camera-hub-g410/hero.webp",
+    "src": "https://www.youtube.com/watch?v=Sg-sgHj4qc8"
+  }
+}

@@ -20,7 +20,7 @@ export const site = {
   // Тип организации в Schema.org — самый точный из подходящих: https://schema.org/LocalBusiness#subtypes
   orgType: "OnlineStore" as OrgType,
   title: "Роботы и умный дом: Roborock, Dreame, Aqara, Unitree — ALYMP", // 40–65 символов (spec §4.5)
-  description: "15 флагманских роботов и устройств умного дома 2025⁠–⁠2026: Roborock, Dreame, Aqara, Unitree. Официальная гарантия в России, честные сравнения моделей.",
+  description: "24 флагманских робота и устройства умного дома 2025⁠–⁠2026: Roborock, Dreame, Ecovacs, Aqara, Unitree. Официальная гарантия в России, честные сравнения.",
   // Одна фраза о компании для llms.txt и футера
   tagline: "Роботы и умный дом нового поколения",
   lang: "ru",

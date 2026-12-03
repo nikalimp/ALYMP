@@ -1,0 +1,200 @@
+{
+  "slug": "aqara-curtain-driver-e1",
+  "brand": "aqara",
+  "category": "smart-home",
+  "name": "Aqara Curtain Driver E1",
+  "variants": [
+    "Track Version (шина)",
+    "Rod Version (труба)"
+  ],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://www.aqara.com/en/product/curtain-driver-e1/",
+      "title": "Aqara Curtain Driver E1 — официальная страница (aqara.com)",
+      "checkedAt": "2026-12-03"
+    },
+    "s2": {
+      "url": "https://alice.yandex.ru/support/ru/smart-home/third-party/about",
+      "title": "Яндекс Справка — Умный дом с Алисой (интеграция сторонних производителей)",
+      "checkedAt": "2026-12-03"
+    },
+    "s3": {
+      "url": "https://www.home-assistant.io/integrations/zha/",
+      "title": "Home Assistant — официальная интеграция Zigbee Home Automation (ZHA)",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  "facts": [
+    {
+      "text": "Устанавливается на существующий карниз без ремонта и прокладки 220 В; выпускается в версиях Track (U/I-шина) и Rod (круглая штанга).",
+      "src": "s1"
+    },
+    {
+      "text": "Максимальная нагрузка мотора — до 12 кг, номинальный крутящий момент 0,2 Н·м, скорость движения 12 см/с.",
+      "src": "s1"
+    },
+    {
+      "text": "Встроенный литий-ионный аккумулятор 6000 мАч работает до 1 года на одном заряде (при стандартном цикле) и заряжается по USB-C.",
+      "src": "s1"
+    },
+    {
+      "text": "Работает по Zigbee 3.0; оснащён встроенным датчиком освещённости для автоматического закрытия и открытия по солнцу.",
+      "src": "s1"
+    },
+    {
+      "text": "Размеры Track Version (CM-M01) — 145,7 × 96 × 46 мм, номинальная мощность 7,5 Вт при входе 5 В / 1,5 А.",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Общее",
+      "label": "Модель",
+      "value": "CM-M01 (Track / Rod)",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Механика",
+      "label": "Максимальная нагрузка",
+      "value": "до 12",
+      "unit": "кг",
+      "src": "s1"
+    },
+    {
+      "group": "Механика",
+      "label": "Крутящий момент",
+      "value": "0,2",
+      "unit": "Н·м",
+      "src": "s1"
+    },
+    {
+      "group": "Механика",
+      "label": "Скорость движения",
+      "value": "12",
+      "unit": "см/с",
+      "src": "s1"
+    },
+    {
+      "group": "Связь",
+      "label": "Протокол",
+      "value": "Zigbee 3.0 (IEEE 802.15.4)",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Батарея",
+      "label": "Аккумулятор",
+      "value": "6000 мАч (до 1 года), USB-C",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Питание",
+      "label": "Вход зарядки",
+      "value": "5 В / 1,5 А (7,5 Вт)",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Габариты",
+      "label": "Размеры Track Version",
+      "value": "145,7 × 96 × 46",
+      "unit": "мм",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "via-hub",
+      "src": "s2",
+      "note": "Через хаб Aqara (например, Hub M3) и привязку аккаунта Aqara Home."
+    },
+    "matter": {
+      "v": "via-hub",
+      "src": "s1",
+      "note": "Пробрасывается в Matter через Matter Bridge хаба Aqara."
+    },
+    "thread": {
+      "v": "no",
+      "src": "s1",
+      "note": "Работает по Zigbee 3.0, без Thread."
+    },
+    "zigbee": {
+      "v": "yes",
+      "src": "s1",
+      "note": "Нативный Zigbee 3.0 (требуется хаб)."
+    },
+    "homekit": {
+      "v": "via-hub",
+      "src": "s1",
+      "note": "Через хаб Aqara (HomeKit / Matter Bridge) в Apple Home."
+    },
+    "homeAssistant": {
+      "v": "via-hub",
+      "src": "s3",
+      "note": "Через Matter Bridge хаба Aqara или локальный Zigbee (ZHA / Zigbee2MQTT)."
+    },
+    "wifi": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без прямого Wi-Fi."
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": 15000,
+  "priceSource": "Яндекс Маркет (15 000–28 000 ₽ в зависимости от версии)",
+  "priceDate": "2026-12-03",
+  "status": "in_stock",
+  "disputes": [],
+  "notes": "Официальные характеристики сверены с aqara.com на 03.12.2026.",
+  "media": {
+    "hero": "/media/products/aqara-curtain-driver-e1/hero.webp",
+    "card": "/media/products/aqara-curtain-driver-e1/card.webp",
+    "width": 1200,
+    "height": 900,
+    "cardWidth": 640,
+    "cardHeight": 640,
+    "fit": "contain",
+    "hasAlpha": false,
+    "alt": "Умный привод штор Aqara Curtain Driver E1",
+    "credit": "Фото: Aqara",
+    "source": "https://www.aqara.com/en/product/curtain-driver-e1/"
+  },
+  "inTheBox": [
+    {
+      "text": "Привод штор Aqara Curtain Driver E1 (Track или Rod Version)",
+      "qty": 1,
+      "src": "https://www.aqara.com/en/product/curtain-driver-e1/"
+    },
+    {
+      "text": "Кабель зарядки USB-C — USB-A",
+      "qty": 1,
+      "src": "https://www.aqara.com/en/product/curtain-driver-e1/"
+    },
+    {
+      "text": "Набор роликов и креплений для карниза и руководство пользователя",
+      "qty": 1,
+      "src": "https://www.aqara.com/en/product/curtain-driver-e1/"
+    }
+  ],
+  "appInfo": {
+    "name": "Aqara Home",
+    "ruNotes": [
+      "Интерфейс и языки: Русский интерфейс в приложении Aqara Home",
+      "Платформы: iOS, Android",
+      "Подписка: Не требуется",
+      "Локальная работа: Локальные расписания и сценарии на хабе Aqara без интернета",
+      "Работа в РФ: Для работы с Алисой и Apple Home требуется совместимый хаб Aqara (например, Hub M3)"
+    ],
+    "src": "https://www.aqara.com/en/product/curtain-driver-e1/"
+  },
+  "officialVideo": {
+    "youtubeId": "1YfHLNN2zt8",
+    "title": "Aqara Curtain Driver E1 — официальная демонстрация",
+    "poster": "/media/products/aqara-curtain-driver-e1/hero.webp",
+    "src": "https://www.youtube.com/watch?v=1YfHLNN2zt8"
+  }
+}

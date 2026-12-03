@@ -1,0 +1,228 @@
+{
+  "slug": "dreame-h15-pro",
+  "brand": "dreame",
+  "category": "cleaning-robots",
+  "name": "Dreame H15 Pro Heat",
+  "variants": [],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://global.dreametech.com/products/dreame-h15-pro-heat",
+      "title": "Dreame H15 Pro Heat — официальная страница (global.dreametech.com)",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  "facts": [
+    {
+      "text": "Сила всасывания вертикального моющего пылесоса — 22 000 Па, номинальная мощность 400 Вт.",
+      "src": "s1"
+    },
+    {
+      "text": "Моет пол горячей водой 85 °C для растворения жира и липких пятен.",
+      "src": "s1"
+    },
+    {
+      "text": "Механический скребок GapFree AI DescendReach убирает вплотную к плинтусам без зазора.",
+      "src": "s1"
+    },
+    {
+      "text": "Корпус раскладывается на 180° для уборки под низкой мебелью; гребень TangleCut защищает валик от наматывания волос.",
+      "src": "s1"
+    },
+    {
+      "text": "Станция ThermoTub промывает валик водой температурой 100 °C и сушит горячим воздухом при 90 °C.",
+      "src": "s1"
+    },
+    {
+      "text": "Аккумулятор 6 × 5000 мАч: до 72 минут в тихом режиме и около 20 минут при мойке горячей водой.",
+      "src": "s1"
+    },
+    {
+      "text": "Бак чистой воды 800 мл, бак грязной воды 650 мл (стоя) или 400 мл (в положении 180°).",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Уборка",
+      "label": "Сила всасывания",
+      "value": "22 000",
+      "unit": "Па",
+      "src": "s1"
+    },
+    {
+      "group": "Уборка",
+      "label": "Номинальная мощность",
+      "value": "400",
+      "unit": "Вт",
+      "src": "s1"
+    },
+    {
+      "group": "Уборка",
+      "label": "Температура мойки пола",
+      "value": "85",
+      "unit": "°C",
+      "src": "s1"
+    },
+    {
+      "group": "Уборка",
+      "label": "Уборка вдоль стен",
+      "value": "GapFree AI DescendReach",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Уборка",
+      "label": "Защита от волос",
+      "value": "TangleCut",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Уборка",
+      "label": "Раскладывание корпуса",
+      "value": "180",
+      "unit": "°",
+      "src": "s1"
+    },
+    {
+      "group": "Станция",
+      "label": "Самоочистка валика ThermoTub",
+      "value": "100",
+      "unit": "°C",
+      "src": "s1"
+    },
+    {
+      "group": "Станция",
+      "label": "Сушка валика",
+      "value": "90",
+      "unit": "°C",
+      "src": "s1"
+    },
+    {
+      "group": "Баки",
+      "label": "Бак чистой воды",
+      "value": "800",
+      "unit": "мл",
+      "src": "s1"
+    },
+    {
+      "group": "Баки",
+      "label": "Бак грязной воды",
+      "value": "650 (400 лёжа)",
+      "unit": "мл",
+      "src": "s1"
+    },
+    {
+      "group": "Батарея",
+      "label": "Ёмкость батареи",
+      "value": "6 × 5000",
+      "unit": "мАч",
+      "src": "s1"
+    },
+    {
+      "group": "Батарея",
+      "label": "Время работы",
+      "value": "до 72 (тихий) / ~20 (горячая вода)",
+      "unit": "мин",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "no",
+      "src": "s1",
+      "note": "Ручной вертикальный пылесос — не управляется голосом через Алису."
+    },
+    "matter": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Matter."
+    },
+    "thread": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Thread."
+    },
+    "zigbee": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Zigbee."
+    },
+    "homekit": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без Apple HomeKit."
+    },
+    "homeAssistant": {
+      "v": "no",
+      "src": "s1",
+      "note": "Без официальной интеграции Home Assistant."
+    },
+    "wifi": {
+      "v": "yes",
+      "src": "s1",
+      "note": "Wi-Fi 2,4 ГГц для настройки режимов и контроля расходников в Dreamehome."
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": 49900,
+  "priceSource": "DNS / М.Видео / Яндекс Маркет (40 000–64 990 ₽)",
+  "priceDate": "2026-12-03",
+  "status": "in_stock",
+  "disputes": [],
+  "notes": "Официальные характеристики Dreame H15 Pro Heat сверены с global.dreametech.com на 03.12.2026.",
+  "media": {
+    "hero": "/media/products/dreame-h15-pro/hero.webp",
+    "card": "/media/products/dreame-h15-pro/card.webp",
+    "width": 1200,
+    "height": 900,
+    "cardWidth": 640,
+    "cardHeight": 640,
+    "fit": "contain",
+    "hasAlpha": false,
+    "alt": "Вертикальный моющий пылесос Dreame H15 Pro Heat",
+    "credit": "Фото: Dreame",
+    "source": "https://global.dreametech.com/products/dreame-h15-pro-heat"
+  },
+  "inTheBox": [
+    {
+      "text": "Вертикальный моющий пылесос Dreame H15 Pro Heat со съёмной ручкой",
+      "qty": 1,
+      "src": "https://global.dreametech.com/products/dreame-h15-pro-heat"
+    },
+    {
+      "text": "Зарядная база самоочистки ThermoTub",
+      "qty": 1,
+      "src": "https://global.dreametech.com/products/dreame-h15-pro-heat"
+    },
+    {
+      "text": "Сменный роликовый валик и запасной фильтр",
+      "qty": 1,
+      "src": "https://global.dreametech.com/products/dreame-h15-pro-heat"
+    },
+    {
+      "text": "Щётка для очистки, фирменное моющее средство и руководство пользователя",
+      "qty": 1,
+      "src": "https://global.dreametech.com/products/dreame-h15-pro-heat"
+    }
+  ],
+  "appInfo": {
+    "name": "Dreamehome",
+    "ruNotes": [
+      "Интерфейс и языки: Русский интерфейс и голосовые подсказки в версиях RU / Global",
+      "Платформы: iOS, Android",
+      "Подписка: Не требуется",
+      "Локальная работа: Полностью автономен — все режимы, мойка 85 °C и самоочистка 100 °C включаются кнопками на ручке",
+      "Работа в РФ: Официальные версии RU и Global работают без VPN"
+    ],
+    "src": "https://global.dreametech.com/products/dreame-h15-pro-heat"
+  },
+  "officialVideo": {
+    "youtubeId": "lcgOmcIblfY",
+    "title": "Dreame H15 Pro Heat — официальная демонстрация работы",
+    "poster": "/media/products/dreame-h15-pro/hero.webp",
+    "src": "https://www.youtube.com/watch?v=lcgOmcIblfY"
+  }
+}

@@ -35,7 +35,7 @@ export function Header({ products }: { products: CatalogItemSummary[] }) {
   const [searchOpen, setSearchOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
 
-  // В меню — 6 главных флагманов (решение Ника 26.11.2026), остальные — по ссылке «Все 17 моделей»
+  // В меню — 6 главных флагманов (решение Ника 26.11.2026), остальные — по ссылке «Все 24 модели →»
   const FLAGSHIP_ORDER = ["roborock-saros-z70", "dreame-x50-ultra-complete", "unitree-go2", "unitree-g1", "aqara-hub-m3", "aqara-smart-lock-u300"];
   const flagships = FLAGSHIP_ORDER.map((slug) => products.find((p) => p.slug === slug)).filter((p): p is CatalogItemSummary => !!p);
 
@@ -136,7 +136,7 @@ export function Header({ products }: { products: CatalogItemSummary[] }) {
                         ))}
                       </ul>
                       <Link href="/catalog/" onClick={() => setDropdownOpen(false)} className="mt-3 block px-3 text-sm font-semibold text-foreground hover:underline underline-offset-4">
-                        Все {products.length} моделей →
+                        Все {products.length} {products.length % 10 >= 2 && products.length % 10 <= 4 && (products.length % 100 < 12 || products.length % 100 > 14) ? "модели" : "моделей"} →
                       </Link>
                     </div>
                   </div>

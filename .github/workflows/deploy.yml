@@ -10,13 +10,23 @@ on:
   push:
     branches: [main]
     paths-ignore: ["specs/**", "*.md", "content/factory/**"]
+  schedule:
+    - cron: "11 4 * * 1-5"   # очередь контент-завода: Пн–Пт 11:11 по Бангкоку
   workflow_dispatch: {}
 concurrency: { group: deploy, cancel-in-progress: false }
 jobs:
+  queue:
+    permissions: { contents: write }
+    uses: nikalimp/deploy-kit/.github/workflows/queue.yml@main
+    with:
+      config: content/factory/content.config.json
   prod:
+    needs: queue
+    if: github.event_name != 'schedule' || needs.queue.outputs.published == 'true'
     permissions: { contents: write }
     uses: nikalimp/deploy-kit/.github/workflows/site.yml@main
     with:
+      ref: main
       target: prod
       adapter: ssh-ftp
       site_dir: "."

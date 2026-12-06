@@ -1,6 +1,6 @@
 {
  "host": "gumanoids.ru",
- "date": "2026-11-25",
+ "date": "2026-12-05",
  "url": "https://gumanoids.ru/",
  "title": "Купить гуманоидного робота в России — цены на роботов-гуманоидов 2026 | ГУМАНОИД",
  "description": "Купить гуманоидного робота в России: 17 моделей от 349 000 ₽ — Unitree G1 и H2, UBTECH, AgiBot, Tesla Optimus, Noetix Bumi. Цены 2026, доставка, гарантия 1 год, сервис в Москве, рассрочка и лизинг.",
@@ -34,7 +34,7 @@
  "generator": "",
  "sitemap": true,
  "pagesCount": 113,
- "fresh90": 113,
+ "fresh90": 91,
  "sections": [
   [
    "/blog",

@@ -1,7 +1,7 @@
 ---
 title: "Dreame X50 Ultra или L50 Ultra: пороги, мебель и станция"
 description: "Сравниваем Dreame X50 Ultra Complete с L50 Ultra AE, CE и L50s Pro Ultra. Что проверить по высоте порогов, просвету под мебелью и набору расходников."
-date: "2026-12-07"
+date: 2026-12-07
 rubric: cleaning
 author: "Редакция ALYMP"
 ---

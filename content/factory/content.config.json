@@ -100,7 +100,7 @@
     "emoji": false,
     "first_person": false,
     "ai_images": false,
-    "glavred_min": 8.0
+    "glavred_min": 8
   },
   "publish": {
     "how": "Push в репозиторий nikalimp/ALYMP (ветка main): статья в content/blog/<slug>.md с frontmatter (title, description, date, updated, rubric, author) и разделом «## Частые вопросы» → коммит «статья: <заголовок>» → .github/workflows/deploy.yml (npm run check → выкладка на REG.RU alymp.ru).",
@@ -109,10 +109,11 @@
   },
   "channels": {
     "runner": "ci",
-    "telegram": null,
-    "telegram_public": null,
+    "telegram": "@alympru",
+    "telegram_public": "https://t.me/s/alympru",
     "max": null,
-    "enabled": false
+    "enabled": true,
+    "bot": "@nikalimpbot"
   },
   "notify": "telegram_bot",
   "analytics": {

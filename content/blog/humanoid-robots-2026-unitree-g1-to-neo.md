@@ -1,7 +1,7 @@
 ---
 title: "Гуманоидные роботы в 2026: Unitree G1, Atlas, Figure и NEO"
 description: "Сравниваем доступность Unitree G1, Atlas, Figure 03 и 1X NEO. Как отличить заказ робота в России от предзаказа, пилота компании и демонстрации."
-date: "2026-12-08"
+date: 2026-12-08
 rubric: robots
 author: "Редакция ALYMP"
 ---

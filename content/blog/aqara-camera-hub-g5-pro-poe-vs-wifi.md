@@ -1,7 +1,7 @@
 ---
 title: "Aqara G5 Pro PoE или Wi-Fi: какую камеру выбрать для улицы"
 description: "Сравните версии Aqara Camera Hub G5 Pro для уличного монтажа. Как подать питание, проверить локальную запись и связать камеру со светом."
-date: "2026-12-09"
+date: 2026-12-09
 rubric: smart-home
 author: "Редакция ALYMP"
 ---

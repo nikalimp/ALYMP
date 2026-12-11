@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { Container } from "@/components/container";
 import { JsonLd } from "@/components/json-ld";
+import { FaqList } from "@/components/faq";
 import { ShowcaseCard, toShowcaseItem } from "@/components/showcase";
 import { getProducts } from "@/lib/products";
 import { getLanding } from "@/lib/landings";
-import { graph, itemListSchema } from "@/lib/schema";
+import { faqSchema, graph, itemListSchema, orgId } from "@/lib/schema";
 import { getNews, formatNewsDate } from "@/lib/news";
 import { getPosts, formatDate } from "@/lib/posts";
 import { brandName } from "@/lib/brands";
@@ -27,6 +28,12 @@ const REST_TOP = [
 ];
 const RUBRIC = { cleaning: "Уборка", "smart-home": "Умный дом", robots: "Роботы и ИИ", guides: "Гайд" } as const;
 
+const homeFaq = [
+  { q: "Что можно выбрать в каталоге ALYMP?", a: "В каталоге собраны роботы-пылесосы, устройства для умного дома и роботы Unitree. На главной представлены флагманские модели." },
+  { q: "Где сравнить модели роботов?", a: "Откройте раздел «Сравнения». Там собраны подборки, которые помогают выбрать модель по характеристикам и сценарию использования." },
+  { q: "Как узнать, совместимы ли устройства для умного дома?", a: "Проверьте модели в разделе «Совместимость». Он помогает подобрать устройства и проверить, можно ли использовать их вместе." },
+];
+
 export default function Home() {
   const products = getProducts();
   const bySlug = new Map(products.map((p) => [p.slug, p]));
@@ -43,7 +50,7 @@ export default function Home() {
 
   return (
     <div className="bg-surface text-foreground">
-      <JsonLd data={graph(itemListSchema("Флагманы ALYMP", products.map((p) => ({ name: p.name, url: `/products/${p.slug}/` }))))} />
+      <JsonLd data={graph({ "@type": "WebPage", author: { "@id": orgId } }, faqSchema(homeFaq), itemListSchema("Флагманы ALYMP", products.map((p) => ({ name: p.name, url: `/products/${p.slug}/` }))))} />
 
       <Container className="pb-8 pt-10 text-center sm:pt-14">
         <h1 className="mx-auto max-w-4xl text-[clamp(28px,3.4vw,44px)] font-semibold leading-tight tracking-[-0.03em] text-balance">
@@ -68,6 +75,14 @@ export default function Home() {
         <p className="mt-4 text-sm text-muted-foreground">
           <Link href="/about/" className="underline underline-offset-4">О магазине</Link> · <Link href="/compare/" className="underline underline-offset-4">Сравнения</Link> · <Link href="/compatibility/" className="underline underline-offset-4">Совместимость</Link>
         </p>
+      </Container>
+
+      <Container className="mx-auto max-w-3xl pb-14">
+        <section aria-labelledby="home-faq">
+          <h2 id="home-faq" className="mb-5 text-2xl font-semibold">Вопросы о каталоге</h2>
+          <FaqList items={homeFaq} />
+          <p className="mt-4 text-sm text-muted-foreground">Ответы подготовила <Link href="/about/" className="underline underline-offset-4">команда ALYMP</Link>.</p>
+        </section>
       </Container>
 
       {/* Журнал: 3 последние новости и 3 статьи — плашки на светло-сером, внутри контейнера (решение Ника 26.11.2026) */}

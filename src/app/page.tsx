@@ -56,9 +56,13 @@ export default function Home() {
         <h1 className="mx-auto max-w-4xl text-[clamp(28px,3.4vw,44px)] font-semibold leading-tight tracking-[-0.03em] text-balance">
           Дом, который работает сам. <span className="text-muted-foreground">27 флагманских роботов и систем умного дома с гарантией в России.</span>
         </h1>
+        <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
+          ALYMP собирает технику для умного дома, уборки и работы с роботами. В каталоге можно сравнить флагманские модели, посмотреть их характеристики и подобрать устройства по совместимости. На технику действует гарантия в России.
+        </p>
       </Container>
 
       <div className="grid gap-3 bg-muted p-3">
+        <h2 className="px-4 py-3 text-center text-2xl font-semibold">Флагманские модели</h2>
         {flagships.map((f, i) => <ShowcaseCard key={f.slug} item={f} size="lg" priority={i === 0} />)}
         <div className="grid gap-3 md:grid-cols-2">
           {featured.map((f) => <ShowcaseCard key={f.slug} item={f} size="md" />)}
@@ -99,7 +103,7 @@ export default function Home() {
                   {news.map((n) => (
                     <li key={n.slug}>
                       <Link href={`/news/${n.slug}/`} className="block bg-muted p-6 transition-colors duration-200 hover:bg-border">
-                        <p className="font-mono text-xs uppercase tracking-[0.06em] text-muted-foreground">{brandName[n.brand] ?? n.brand} · {formatNewsDate(n.date)}</p>
+                        <p className="font-mono text-xs uppercase tracking-[0.06em] text-muted-foreground">{brandName[n.brand] ?? n.brand} · <time dateTime={n.date}>{formatNewsDate(n.date)}</time></p>
                         <h3 className="mt-2 text-lg font-semibold leading-snug tracking-[-0.01em]">{n.title}</h3>
                         <p className="mt-1.5 line-clamp-2 text-[15px] text-foreground-2">{n.description}</p>
                       </Link>
@@ -118,7 +122,7 @@ export default function Home() {
                   {posts.map((p) => (
                     <li key={p.slug}>
                       <Link href={`/blog/${p.slug}/`} className="block bg-muted p-6 transition-colors duration-200 hover:bg-border">
-                        <p className="font-mono text-xs uppercase tracking-[0.06em] text-muted-foreground">{RUBRIC[p.rubric]} · {formatDate(p.date)}</p>
+                        <p className="font-mono text-xs uppercase tracking-[0.06em] text-muted-foreground">{RUBRIC[p.rubric]} · <time dateTime={p.date}>{formatDate(p.date)}</time></p>
                         <h3 className="mt-2 text-lg font-semibold leading-snug tracking-[-0.01em]">{p.title}</h3>
                         <p className="mt-1.5 line-clamp-2 text-[15px] text-foreground-2">{p.description}</p>
                       </Link>

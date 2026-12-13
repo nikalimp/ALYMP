@@ -1,0 +1,710 @@
+{
+ "host": "alymp.ru",
+ "generated": "2026-12-13T04:43:08.335Z",
+ "period": [
+  "2026-11-15",
+  "2026-12-12"
+ ],
+ "webmaster": {
+  "host": "https://alymp.ru/",
+  "sitemapAdded": {
+   "url": "https://alymp.ru/sitemap.xml",
+   "status": 504,
+   "body": ""
+  },
+  "verified": true,
+  "candidates": [
+   "https://alymp.ru/ verified=true"
+  ],
+  "summary": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aalymp.ru%3A443/summary: {\"host_id\":null,\"error_message\":\"Host \\\"https:alymp.ru:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
+  },
+  "queries": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aalymp.ru%3A443/search-queries/popular: {\"host_id\":null,\"error_message\":\"Host \\\"https:alymp.ru:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
+  },
+  "history": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aalymp.ru%3A443/search-queries/all/history: {\"host_id\":null,\"error_message\":\"Host \\\"https:alymp.ru:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
+  },
+  "indexing": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aalymp.ru%3A443/indexing/history: {\"host_id\":null,\"error_message\":\"Host \\\"https:alymp.ru:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
+  },
+  "inSearch": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aalymp.ru%3A443/search-urls/in-search/history: {\"host_id\":null,\"error_message\":\"Host \\\"https:alymp.ru:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
+  },
+  "sitemaps": {
+   "sitemaps": []
+  },
+  "diagnostics": {
+   "problems": {
+    "DOCUMENTS_MISSING_TITLE": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NOT_IN_SPRAV": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DISALLOWED_IN_ROBOTS": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "DNS_ERROR": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "INSIGNIFICANT_CGI_PARAMETER": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NOT_MOBILE_FRIENDLY": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "MAIN_PAGE_ERROR": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NO_METRIKA_COUNTER_CRAWL_ENABLED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "BIG_FAVICON_ABSENT": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "SOFT_404": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "TOO_MANY_DOMAINS_ON_SEARCH": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "MAIN_MIRROR_IS_NOT_HTTPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DUPLICATE_PAGES": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "FAVICON_PROBLEM": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_SITEMAP_MODIFICATIONS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "THREATS": {
+     "severity": "FATAL",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "VIDEOHOST_OFFER_FAILED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_REGIONS": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DUPLICATE_CONTENT_ATTRS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "ERRORS_IN_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "URL_ALERT_4XX": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NO_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "URL_ALERT_5XX": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "DOCUMENTS_MISSING_DESCRIPTION": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "FAVICON_ERROR": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "VIDEOHOST_OFFER_NEED_PAPER": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "MAIN_PAGE_REDIRECTS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NO_METRIKA_COUNTER_BINDING": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "SLOW_AVG_RESPONSE_TIME": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "ERROR_IN_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "CONNECT_FAILED": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    }
+   }
+  }
+ },
+ "metrika": {
+  "counter": {
+   "id": 114661158,
+   "site": "alymp.ru",
+   "status": "Active"
+  },
+  "metrics": [
+   "ym:s:visits",
+   "ym:s:users",
+   "ym:s:bounceRate",
+   "ym:s:avgVisitDurationSeconds"
+  ],
+  "sources": {
+   "totals": [
+    99,
+    91,
+    65.65656566,
+    21.57575758
+   ],
+   "rows": [
+    {
+     "key": "Direct traffic",
+     "values": [
+      69,
+      63,
+      81.15942029,
+      25.85507246
+     ]
+    },
+    {
+     "key": "Search engine traffic",
+     "values": [
+      21,
+      19,
+      23.80952381,
+      12.33333333
+     ]
+    },
+    {
+     "key": "Social network traffic",
+     "values": [
+      5,
+      5,
+      60,
+      6.6
+     ]
+    },
+    {
+     "key": "Link traffic",
+     "values": [
+      4,
+      4,
+      25,
+      15
+     ]
+    }
+   ]
+  },
+  "referers": {
+   "totals": [
+    30,
+    28,
+    30,
+    11.73333333
+   ],
+   "rows": [
+    {
+     "key": "google.com",
+     "values": [
+      21,
+      19,
+      23.80952381,
+      12.33333333
+     ]
+    },
+    {
+     "key": "instagram.com",
+     "values": [
+      2,
+      2,
+      100,
+      1
+     ]
+    },
+    {
+     "key": "m.facebook.com",
+     "values": [
+      2,
+      2,
+      0,
+      15.5
+     ]
+    },
+    {
+     "key": "nikalimp.ru",
+     "values": [
+      2,
+      2,
+      0,
+      15.5
+     ]
+    },
+    {
+     "key": "dataindex.pro",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "facebook.com",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "gemini.google.com",
+     "values": [
+      1,
+      1,
+      0,
+      29
+     ]
+    }
+   ]
+  },
+  "ai": [
+   {
+    "key": "gemini.google.com",
+    "values": [
+     1,
+     1,
+     0,
+     29
+    ]
+   }
+  ],
+  "landing": {
+   "totals": [
+    99,
+    91,
+    65.65656566,
+    21.57575758
+   ],
+   "rows": [
+    {
+     "key": "/",
+     "values": [
+      75,
+      69,
+      77.33333333,
+      24.62666667
+     ]
+    },
+    {
+     "key": "/products/aqara-fp400/",
+     "values": [
+      14,
+      12,
+      35.71428571,
+      10.92857143
+     ]
+    },
+    {
+     "key": "/blog/how-to-choose-robot-vacuum-2026-pets/",
+     "values": [
+      2,
+      2,
+      0,
+      22
+     ]
+    },
+    {
+     "key": "/glossary/gyroscope-navigation/",
+     "values": [
+      2,
+      2,
+      50,
+      7.5
+     ]
+    },
+    {
+     "key": "/compare/aqara-u200-vs-u300/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/glossary/mmwave/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/glossary/pir-sensor/",
+     "values": [
+      1,
+      1,
+      0,
+      16
+     ]
+    },
+    {
+     "key": "/glossary/room-map/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/glossary/wall-control-panel/",
+     "values": [
+      1,
+      1,
+      0,
+      16
+     ]
+    },
+    {
+     "key": "/products/smart-sunrise-kit/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    }
+   ]
+  },
+  "landing90": {
+   "totals": [
+    99,
+    91,
+    65.65656566,
+    21.57575758
+   ],
+   "rows": [
+    {
+     "key": "/",
+     "values": [
+      75,
+      69,
+      77.33333333,
+      24.62666667
+     ]
+    },
+    {
+     "key": "/products/aqara-fp400/",
+     "values": [
+      14,
+      12,
+      35.71428571,
+      10.92857143
+     ]
+    },
+    {
+     "key": "/blog/how-to-choose-robot-vacuum-2026-pets/",
+     "values": [
+      2,
+      2,
+      0,
+      22
+     ]
+    },
+    {
+     "key": "/glossary/gyroscope-navigation/",
+     "values": [
+      2,
+      2,
+      50,
+      7.5
+     ]
+    },
+    {
+     "key": "/compare/aqara-u200-vs-u300/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/glossary/mmwave/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/glossary/pir-sensor/",
+     "values": [
+      1,
+      1,
+      0,
+      16
+     ]
+    },
+    {
+     "key": "/glossary/room-map/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/glossary/wall-control-panel/",
+     "values": [
+      1,
+      1,
+      0,
+      16
+     ]
+    },
+    {
+     "key": "/products/smart-sunrise-kit/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    }
+   ]
+  },
+  "daily": {
+   "totals": [
+    99,
+    91
+   ],
+   "rows": [
+    {
+     "key": "2026-11-25",
+     "values": [
+      21,
+      16
+     ]
+    },
+    {
+     "key": "2026-11-26",
+     "values": [
+      18,
+      17
+     ]
+    },
+    {
+     "key": "2026-11-27",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-11-28",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-11-29",
+     "values": [
+      2,
+      2
+     ]
+    },
+    {
+     "key": "2026-11-30",
+     "values": [
+      3,
+      3
+     ]
+    },
+    {
+     "key": "2026-12-02",
+     "values": [
+      7,
+      7
+     ]
+    },
+    {
+     "key": "2026-12-03",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-04",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-05",
+     "values": [
+      2,
+      2
+     ]
+    },
+    {
+     "key": "2026-12-06",
+     "values": [
+      2,
+      2
+     ]
+    },
+    {
+     "key": "2026-12-07",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-12-08",
+     "values": [
+      2,
+      2
+     ]
+    },
+    {
+     "key": "2026-12-09",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-10",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-11",
+     "values": [
+      3,
+      3
+     ]
+    },
+    {
+     "key": "2026-12-12",
+     "values": [
+      11,
+      10
+     ]
+    }
+   ]
+  },
+  "goalsAny": {
+   "totals": [
+    0
+   ],
+   "rows": []
+  },
+  "leads": {
+   "goals": [
+    {
+     "id": 697571991,
+     "name": "Автоцель: отправка формы"
+    }
+   ],
+   "bySource": {
+    "totals": [
+     0
+    ],
+    "rows": []
+   },
+   "byLanding": {
+    "totals": [
+     0
+    ],
+    "rows": []
+   },
+   "daily": {
+    "totals": [
+     0
+    ],
+    "rows": []
+   },
+   "byLanding90": {
+    "totals": [
+     0
+    ],
+    "rows": []
+   }
+  }
+ }
+}

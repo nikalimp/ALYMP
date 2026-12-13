@@ -8,7 +8,7 @@ import { Footer } from "@/components/footer";
 import { CookieBanner } from "@/components/cookie-banner";
 import { JsonLd } from "@/components/json-ld";
 import { CartProvider } from "@/components/cart/cart-context";
-import { CartDrawer } from "@/components/cart/cart-drawer";
+import { LazyCartDrawer } from "@/components/cart/lazy-cart-drawer";
 import { graph, orgSchema, personSchema, websiteSchema } from "@/lib/schema";
 import { getProducts } from "@/lib/products";
 import { categoryLabel, getLandings } from "@/lib/landings";
@@ -25,9 +25,35 @@ export const metadata: Metadata = {
   verification: { yandex: "ad72c0627040b5d9" },
 };
 
-// Метрика грузится после события load (+1,5 с): не мешает первой отрисовке (LCP). Счётчик и цели работают как прежде.
-const metrikaScript = (id: number) =>
-  `window.addEventListener('load',function(){setTimeout(function(){(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=${id}','ym');ym(${id},'init',{ssr:true,webvisor:true,clickmap:true,referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});},1500)});`;
+// Команды Метрики сразу попадают в очередь. Сетевой скрипт загружается после первого кадра.
+const metrikaScript = (id: number) => `
+  (function () {
+    const ym = window.ym = window.ym || function () {
+      (ym.a = ym.a || []).push(arguments);
+    };
+    ym.l = Date.now();
+    ym(${id}, "init", {
+      ssr: true, webvisor: true, clickmap: true, referrer: document.referrer,
+      url: location.href, accurateTrackBounce: true, trackLinks: true
+    });
+    const src = "https://mc.yandex.ru/metrika/tag.js?id=${id}";
+    function load() {
+      if (Array.from(document.scripts).some((script) => script.src === src)) return;
+      const script = document.createElement("script");
+      script.async = true;
+      script.src = src;
+      document.head.appendChild(script);
+    }
+    function afterLoad() {
+      if (window.requestIdleCallback) window.requestIdleCallback(load, { timeout: 1500 });
+      else setTimeout(load, 0);
+    }
+    if (document.readyState === "complete") afterLoad();
+    else window.addEventListener("load", afterLoad, { once: true });
+    window.addEventListener("pointerdown", load, { once: true, passive: true });
+    window.addEventListener("keydown", load, { once: true });
+  })();
+`;
 
 const themeScript = `(function(){try{var t=localStorage.getItem('theme');var d=t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches;if(d)document.documentElement.classList.add('dark')}catch(e){}})()`;
 
@@ -64,7 +90,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Header products={catalogSummary} />
           <main id="main" className="flex-1">{children}</main>
           <Footer />
-          <CartDrawer catalog={catalogSummary} />
+          <LazyCartDrawer catalog={catalogSummary} />
           <CookieBanner />
         </CartProvider>
       </body>

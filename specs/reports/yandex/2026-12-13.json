@@ -1,6 +1,6 @@
 {
  "host": "alymp.ru",
- "generated": "2026-12-13T04:53:17.677Z",
+ "generated": "2026-12-13T05:33:49.615Z",
  "period": [
   "2026-11-15",
   "2026-12-12"
@@ -36,67 +36,7 @@
   },
   "diagnostics": {
    "problems": {
-    "URL_ALERT_4XX": {
-     "severity": "RECOMMENDATION",
-     "state": "NOT_APPLICABLE",
-     "last_state_update": null
-    },
-    "TOO_MANY_DOMAINS_ON_SEARCH": {
-     "severity": "POSSIBLE_PROBLEM",
-     "state": "ABSENT",
-     "last_state_update": null
-    },
-    "ERRORS_IN_SITEMAPS": {
-     "severity": "POSSIBLE_PROBLEM",
-     "state": "ABSENT",
-     "last_state_update": null
-    },
-    "URL_ALERT_5XX": {
-     "severity": "CRITICAL",
-     "state": "NOT_APPLICABLE",
-     "last_state_update": null
-    },
-    "VIDEOHOST_OFFER_FAILED": {
-     "severity": "POSSIBLE_PROBLEM",
-     "state": "ABSENT",
-     "last_state_update": null
-    },
-    "NO_SITEMAPS": {
-     "severity": "POSSIBLE_PROBLEM",
-     "state": "ABSENT",
-     "last_state_update": null
-    },
-    "MAIN_MIRROR_IS_NOT_HTTPS": {
-     "severity": "POSSIBLE_PROBLEM",
-     "state": "ABSENT",
-     "last_state_update": null
-    },
-    "THREATS": {
-     "severity": "FATAL",
-     "state": "ABSENT",
-     "last_state_update": null
-    },
-    "INSIGNIFICANT_CGI_PARAMETER": {
-     "severity": "RECOMMENDATION",
-     "state": "NOT_APPLICABLE",
-     "last_state_update": null
-    },
-    "MAIN_PAGE_REDIRECTS": {
-     "severity": "POSSIBLE_PROBLEM",
-     "state": "NOT_APPLICABLE",
-     "last_state_update": null
-    },
-    "FAVICON_PROBLEM": {
-     "severity": "RECOMMENDATION",
-     "state": "ABSENT",
-     "last_state_update": null
-    },
-    "SOFT_404": {
-     "severity": "POSSIBLE_PROBLEM",
-     "state": "ABSENT",
-     "last_state_update": null
-    },
-    "DOCUMENTS_MISSING_DESCRIPTION": {
+    "DOCUMENTS_MISSING_TITLE": {
      "severity": "POSSIBLE_PROBLEM",
      "state": "ABSENT",
      "last_state_update": null
@@ -106,39 +46,19 @@
      "state": "ABSENT",
      "last_state_update": null
     },
-    "BIG_FAVICON_ABSENT": {
-     "severity": "RECOMMENDATION",
-     "state": "ABSENT",
-     "last_state_update": null
-    },
-    "ERROR_IN_ROBOTS_TXT": {
-     "severity": "POSSIBLE_PROBLEM",
-     "state": "ABSENT",
-     "last_state_update": null
-    },
-    "NO_METRIKA_COUNTER_BINDING": {
-     "severity": "POSSIBLE_PROBLEM",
-     "state": "ABSENT",
-     "last_state_update": null
-    },
-    "CONNECT_FAILED": {
+    "DISALLOWED_IN_ROBOTS": {
      "severity": "FATAL",
      "state": "NOT_APPLICABLE",
      "last_state_update": null
     },
-    "NO_ROBOTS_TXT": {
-     "severity": "POSSIBLE_PROBLEM",
+    "DNS_ERROR": {
+     "severity": "FATAL",
      "state": "NOT_APPLICABLE",
      "last_state_update": null
     },
-    "DOCUMENTS_MISSING_TITLE": {
-     "severity": "POSSIBLE_PROBLEM",
-     "state": "ABSENT",
-     "last_state_update": null
-    },
-    "FAVICON_ERROR": {
-     "severity": "POSSIBLE_PROBLEM",
-     "state": "ABSENT",
+    "INSIGNIFICANT_CGI_PARAMETER": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
      "last_state_update": null
     },
     "NOT_MOBILE_FRIENDLY": {
@@ -146,14 +66,64 @@
      "state": "NOT_APPLICABLE",
      "last_state_update": null
     },
-    "SLOW_AVG_RESPONSE_TIME": {
-     "severity": "CRITICAL",
+    "MAIN_PAGE_ERROR": {
+     "severity": "FATAL",
      "state": "NOT_APPLICABLE",
      "last_state_update": null
     },
-    "DISALLOWED_IN_ROBOTS": {
-     "severity": "FATAL",
+    "NO_METRIKA_COUNTER_CRAWL_ENABLED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "BIG_FAVICON_ABSENT": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "SOFT_404": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
      "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "TOO_MANY_DOMAINS_ON_SEARCH": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "MAIN_MIRROR_IS_NOT_HTTPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DUPLICATE_PAGES": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "FAVICON_PROBLEM": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_SITEMAP_MODIFICATIONS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "THREATS": {
+     "severity": "FATAL",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "VIDEOHOST_OFFER_FAILED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
      "last_state_update": null
     },
     "NO_REGIONS": {
@@ -166,12 +136,32 @@
      "state": "ABSENT",
      "last_state_update": null
     },
-    "DNS_ERROR": {
-     "severity": "FATAL",
+    "ERRORS_IN_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "URL_ALERT_4XX": {
+     "severity": "RECOMMENDATION",
      "state": "NOT_APPLICABLE",
      "last_state_update": null
     },
-    "NO_METRIKA_COUNTER_CRAWL_ENABLED": {
+    "NO_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "URL_ALERT_5XX": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "DOCUMENTS_MISSING_DESCRIPTION": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "FAVICON_ERROR": {
      "severity": "POSSIBLE_PROBLEM",
      "state": "ABSENT",
      "last_state_update": null
@@ -181,19 +171,29 @@
      "state": "ABSENT",
      "last_state_update": null
     },
-    "MAIN_PAGE_ERROR": {
-     "severity": "FATAL",
+    "MAIN_PAGE_REDIRECTS": {
+     "severity": "POSSIBLE_PROBLEM",
      "state": "NOT_APPLICABLE",
      "last_state_update": null
     },
-    "DUPLICATE_PAGES": {
+    "NO_METRIKA_COUNTER_BINDING": {
      "severity": "POSSIBLE_PROBLEM",
      "state": "ABSENT",
      "last_state_update": null
     },
-    "NO_SITEMAP_MODIFICATIONS": {
+    "SLOW_AVG_RESPONSE_TIME": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "ERROR_IN_ROBOTS_TXT": {
      "severity": "POSSIBLE_PROBLEM",
      "state": "ABSENT",
+     "last_state_update": null
+    },
+    "CONNECT_FAILED": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
      "last_state_update": null
     }
    }
@@ -679,28 +679,36 @@
     {
      "id": 697571991,
      "name": "Автоцель: отправка формы"
+    },
+    {
+     "id": 732905115,
+     "name": "Заявка отправлена (lead)"
     }
    ],
    "bySource": {
     "totals": [
+     0,
      0
     ],
     "rows": []
    },
    "byLanding": {
     "totals": [
+     0,
      0
     ],
     "rows": []
    },
    "daily": {
     "totals": [
+     0,
      0
     ],
     "rows": []
    },
    "byLanding90": {
     "totals": [
+     0,
      0
     ],
     "rows": []

@@ -1,6 +1,6 @@
 {
  "site": "sc-domain:alymp.ru",
- "generated": "2026-12-13T04:53:14.808Z",
+ "generated": "2026-12-13T05:33:40.227Z",
  "period": {
   "current": [
    "2026-11-13",
@@ -6144,8 +6144,8 @@
  "coverage": {
   "Страница отправлена и проиндексирована": 31,
   "Страница просканирована, но пока не проиндексирована": 1,
-  "Обнаружена, не проиндексирована": 23,
-  "URL неизвестен Google": 5
+  "URL неизвестен Google": 10,
+  "Обнаружена, не проиндексирована": 18
  },
  "inspections": [
   {
@@ -6567,11 +6567,10 @@
    "url": "https://alymp.ru/catalog/pet-robots/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "Обнаружена, не проиндексирована",
+   "coverageState": "URL неизвестен Google",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   },
   {
@@ -6625,10 +6624,11 @@
    "url": "https://alymp.ru/selector/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "URL неизвестен Google",
+   "coverageState": "Обнаружена, не проиндексирована",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   },
   {
@@ -6649,11 +6649,10 @@
    "url": "https://alymp.ru/blog/smart-home-without-internet-local-scenarios/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "Обнаружена, не проиндексирована",
+   "coverageState": "URL неизвестен Google",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   },
   {
@@ -6696,11 +6695,10 @@
    "url": "https://alymp.ru/glossary/self-emptying-station/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "Обнаружена, не проиндексирована",
+   "coverageState": "URL неизвестен Google",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   },
   {
@@ -6724,11 +6722,10 @@
    "url": "https://alymp.ru/blog/robot-vacuum-plumbing-connection-guide/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "Обнаружена, не проиндексирована",
+   "coverageState": "URL неизвестен Google",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   },
   {
@@ -6752,11 +6749,10 @@
    "url": "https://alymp.ru/products/aqara-doorbell-camera-hub-g410/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "Обнаружена, не проиндексирована",
+   "coverageState": "URL неизвестен Google",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   },
   {
@@ -6834,10 +6830,11 @@
    "url": "https://alymp.ru/brands/karingbee/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "URL неизвестен Google",
+   "coverageState": "Обнаружена, не проиндексирована",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   },
   {
@@ -6872,11 +6869,10 @@
    "url": "https://alymp.ru/products/aqara-valve-controller-t1/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "Обнаружена, не проиндексирована",
+   "coverageState": "URL неизвестен Google",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   },
   {
@@ -6894,10 +6890,11 @@
    "url": "https://alymp.ru/blog/dreame-x50-ultra-vs-l50-ultra-guide/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "URL неизвестен Google",
+   "coverageState": "Обнаружена, не проиндексирована",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   },
   {
@@ -6926,17 +6923,6 @@
    "url": "https://alymp.ru/blog/smart-curtains-alice-and-sunrise-setup/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "Обнаружена, не проиндексирована",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
-   "richResults": []
-  },
-  {
-   "url": "https://alymp.ru/products/dreame-h15-pro/",
-   "hasImpressions": false,
-   "verdict": "NEUTRAL",
    "coverageState": "URL неизвестен Google",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -6944,7 +6930,7 @@
    "richResults": []
   },
   {
-   "url": "https://alymp.ru/brands/boston-dynamics/",
+   "url": "https://alymp.ru/products/dreame-h15-pro/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
    "coverageState": "Обнаружена, не проиндексирована",
@@ -6952,6 +6938,16 @@
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/brands/boston-dynamics/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "richResults": []
   },
   {
@@ -6969,11 +6965,10 @@
    "url": "https://alymp.ru/products/dreame-l50-ultra/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "Обнаружена, не проиндексирована",
+   "coverageState": "URL неизвестен Google",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   }
  ]

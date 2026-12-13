@@ -5,7 +5,10 @@ import { ChevronDown, Menu, Search, ShoppingBag, X } from "lucide-react";
 import { Container } from "./container";
 import { Logo } from "./logo";
 import { useCart } from "./cart/cart-context";
-import { SearchModal, type CatalogItemSummary } from "./search-modal";
+import dynamic from "next/dynamic";
+import type { CatalogItemSummary } from "./search-modal";
+
+const SearchModal = dynamic(() => import("./search-modal").then((module) => module.SearchModal));
 
 const CATEGORY_META = [
   { id: "cleaning-robots", label: "Автономная уборка", href: "/catalog/cleaning-robots/", desc: "Роботы-пылесосы, мойщики окон и газонокосилка" },
@@ -34,6 +37,11 @@ export function Header({ products }: { products: CatalogItemSummary[] }) {
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [searchLoaded, setSearchLoaded] = useState(false);
+  function openSearch() {
+    setSearchLoaded(true);
+    setSearchOpen(true);
+  }
   const dropdownRef = useRef<HTMLDivElement>(null);
 
   // В меню — 6 главных флагманов (решение Ника 26.11.2026), остальные — по ссылке «Все 24 модели →»
@@ -155,7 +163,7 @@ export function Header({ products }: { products: CatalogItemSummary[] }) {
           <div className="flex items-center justify-end gap-1">
             <button
               type="button"
-              onClick={() => setSearchOpen(true)}
+              onClick={() => openSearch()}
               aria-label="Поиск по каталогу"
               className="inline-flex size-11 cursor-pointer items-center justify-center rounded-full text-foreground transition-colors duration-200 hover:bg-accent"
             >
@@ -209,7 +217,7 @@ export function Header({ products }: { products: CatalogItemSummary[] }) {
         )}
       </header>
 
-      <SearchModal open={searchOpen} onClose={() => setSearchOpen(false)} products={products} />
+      {searchLoaded && <SearchModal open={searchOpen} onClose={() => setSearchOpen(false)} products={products} />}
     </>
   );
 }

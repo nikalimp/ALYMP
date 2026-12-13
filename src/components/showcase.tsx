@@ -38,6 +38,7 @@ export function ShowcaseCard({ item, size = "md", priority = false }: { item: Sh
             height={item.height}
             loading={priority ? "eager" : "lazy"}
             fetchPriority={priority ? "high" : undefined}
+            decoding="async"
             className="size-full object-contain"
           />
         ) : (

@@ -15,7 +15,10 @@
     "voice": [
       "content/factory/voice.md"
     ],
-    "facts": "specs/decisions.md",
+    "facts": [
+      "specs/decisions.md",
+      "content/factory/facts.md"
+    ],
     "brand": "content/factory/brand.json",
     "journal": "content/factory/plan.md",
     "reports": "content/factory/reports/{date}-weekly.md",

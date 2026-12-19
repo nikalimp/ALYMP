@@ -1,0 +1,1121 @@
+{
+ "host": "alymp.ru",
+ "generated": "2026-12-19T10:01:03.694Z",
+ "period": [
+  "2026-11-21",
+  "2026-12-18"
+ ],
+ "webmaster": {
+  "host": "https://alymp.ru/",
+  "sitemapAdded": {
+   "url": "https://alymp.ru/sitemap.xml",
+   "status": 504,
+   "body": ""
+  },
+  "verified": true,
+  "candidates": [
+   "https://alymp.ru/ verified=true"
+  ],
+  "summary": {
+   "sqi": 0,
+   "excluded_pages_count": 0,
+   "searchable_pages_count": 0,
+   "site_problems": {}
+  },
+  "queries": {
+   "count": 0,
+   "queries": [],
+   "date_from": "2026-11-21",
+   "date_to": "2026-12-15"
+  },
+  "history": {
+   "indicators": {
+    "TOTAL_SHOWS": [
+     {
+      "date": "2026-11-21T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-22T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-23T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-24T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-25T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-26T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-27T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-28T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-29T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-30T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-01T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-02T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-03T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-04T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-05T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-06T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-07T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-08T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-09T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-10T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-11T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-12T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-13T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-14T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-15T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-16T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-17T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-18T00:00:00.000+03:00",
+      "value": 0
+     }
+    ],
+    "TOTAL_CLICKS": [
+     {
+      "date": "2026-11-21T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-22T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-23T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-24T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-25T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-26T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-27T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-28T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-29T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-30T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-01T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-02T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-03T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-04T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-05T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-06T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-07T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-08T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-09T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-10T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-11T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-12T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-13T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-14T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-15T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-16T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-17T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-18T00:00:00.000+03:00",
+      "value": 0
+     }
+    ]
+   }
+  },
+  "indexing": {
+   "indicators": {
+    "HTTP_2XX": [
+     {
+      "date": "2026-11-29T22:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-11-30T22:00:00.000+03:00",
+      "value": 19
+     },
+     {
+      "date": "2026-12-01T21:00:00.000+03:00",
+      "value": 9
+     },
+     {
+      "date": "2026-12-03T11:00:00.000+03:00",
+      "value": 38
+     },
+     {
+      "date": "2026-12-04T17:00:00.000+03:00",
+      "value": 8
+     },
+     {
+      "date": "2026-12-06T21:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-12-07T14:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-12-09T21:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-12-10T23:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-12-11T22:00:00.000+03:00",
+      "value": 3
+     },
+     {
+      "date": "2026-12-12T20:00:00.000+03:00",
+      "value": 12
+     },
+     {
+      "date": "2026-12-13T13:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-12-14T23:00:00.000+03:00",
+      "value": 14
+     },
+     {
+      "date": "2026-12-15T11:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-12-16T22:00:00.000+03:00",
+      "value": 12
+     },
+     {
+      "date": "2026-12-17T14:00:00.000+03:00",
+      "value": 13
+     }
+    ]
+   }
+  },
+  "inSearch": {
+   "history": [
+    {
+     "date": "2026-12-14T17:30:01.923+03:00",
+     "value": 0
+    }
+   ]
+  },
+  "sitemaps": {
+   "sitemaps": []
+  },
+  "diagnostics": {
+   "problems": {
+    "MAIN_PAGE_ERROR": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "FAVICON_ERROR": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_REGIONS": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "FAVICON_PROBLEM": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DOCUMENTS_MISSING_DESCRIPTION": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_METRIKA_COUNTER_CRAWL_ENABLED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "CONNECT_FAILED": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NOT_MOBILE_FRIENDLY": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NO_METRIKA_COUNTER_BINDING": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DISALLOWED_IN_ROBOTS": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "ERRORS_IN_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "URL_ALERT_4XX": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "VIDEOHOST_OFFER_FAILED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DOCUMENTS_MISSING_TITLE": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "ERROR_IN_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "BIG_FAVICON_ABSENT": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "URL_ALERT_5XX": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "DUPLICATE_PAGES": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "MAIN_PAGE_REDIRECTS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "TOO_MANY_DOMAINS_ON_SEARCH": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DUPLICATE_CONTENT_ATTRS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "VIDEOHOST_OFFER_NEED_PAPER": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "INSIGNIFICANT_CGI_PARAMETER": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "MAIN_MIRROR_IS_NOT_HTTPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "SLOW_AVG_RESPONSE_TIME": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NOT_IN_SPRAV": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DNS_ERROR": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "SOFT_404": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_SITEMAP_MODIFICATIONS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "THREATS": {
+     "severity": "FATAL",
+     "state": "ABSENT",
+     "last_state_update": null
+    }
+   }
+  }
+ },
+ "metrika": {
+  "counter": {
+   "id": 114661158,
+   "site": "alymp.ru",
+   "status": "Active"
+  },
+  "metrics": [
+   "ym:s:visits",
+   "ym:s:users",
+   "ym:s:bounceRate",
+   "ym:s:avgVisitDurationSeconds"
+  ],
+  "sources": {
+   "totals": [
+    119,
+    111,
+    66.38655462,
+    30.51260504
+   ],
+   "rows": [
+    {
+     "key": "Direct traffic",
+     "values": [
+      81,
+      75,
+      82.71604938,
+      39.28395062
+     ]
+    },
+    {
+     "key": "Search engine traffic",
+     "values": [
+      28,
+      26,
+      28.57142857,
+      12.17857143
+     ]
+    },
+    {
+     "key": "Social network traffic",
+     "values": [
+      6,
+      6,
+      50,
+      8
+     ]
+    },
+    {
+     "key": "Link traffic",
+     "values": [
+      4,
+      4,
+      25,
+      15
+     ]
+    }
+   ]
+  },
+  "referers": {
+   "totals": [
+    38,
+    36,
+    31.57894737,
+    11.81578947
+   ],
+   "rows": [
+    {
+     "key": "google.com",
+     "values": [
+      28,
+      26,
+      28.57142857,
+      12.17857143
+     ]
+    },
+    {
+     "key": "m.facebook.com",
+     "values": [
+      3,
+      3,
+      0,
+      15.33333333
+     ]
+    },
+    {
+     "key": "instagram.com",
+     "values": [
+      2,
+      2,
+      100,
+      1
+     ]
+    },
+    {
+     "key": "nikalimp.ru",
+     "values": [
+      2,
+      2,
+      0,
+      15.5
+     ]
+    },
+    {
+     "key": "dataindex.pro",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "facebook.com",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "gemini.google.com",
+     "values": [
+      1,
+      1,
+      0,
+      29
+     ]
+    }
+   ]
+  },
+  "ai": [
+   {
+    "key": "gemini.google.com",
+    "values": [
+     1,
+     1,
+     0,
+     29
+    ]
+   }
+  ],
+  "landing": {
+   "totals": [
+    119,
+    111,
+    66.38655462,
+    30.51260504
+   ],
+   "rows": [
+    {
+     "key": "/",
+     "values": [
+      88,
+      82,
+      78.40909091,
+      37.04545455
+     ]
+    },
+    {
+     "key": "/products/aqara-fp400/",
+     "values": [
+      18,
+      16,
+      33.33333333,
+      12.22222222
+     ]
+    },
+    {
+     "key": "/blog/how-to-choose-robot-vacuum-2026-pets/",
+     "values": [
+      2,
+      2,
+      0,
+      22
+     ]
+    },
+    {
+     "key": "/glossary/gyroscope-navigation/",
+     "values": [
+      2,
+      2,
+      50,
+      7.5
+     ]
+    },
+    {
+     "key": "/compare/aqara-u200-vs-u300/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/compare/roborock-qrevo-curv-2-flow-vs-dreame-l50-ultra/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/glossary/apple-home-key/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/mmwave/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/glossary/pir-sensor/",
+     "values": [
+      1,
+      1,
+      0,
+      16
+     ]
+    },
+    {
+     "key": "/glossary/room-map/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/glossary/wall-control-panel/",
+     "values": [
+      1,
+      1,
+      0,
+      16
+     ]
+    },
+    {
+     "key": "/news/dreame-x50-ultra-proleap-6cm/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/products/smart-sunrise-kit/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    }
+   ]
+  },
+  "landing90": {
+   "totals": [
+    119,
+    111,
+    66.38655462,
+    30.51260504
+   ],
+   "rows": [
+    {
+     "key": "/",
+     "values": [
+      88,
+      82,
+      78.40909091,
+      37.04545455
+     ]
+    },
+    {
+     "key": "/products/aqara-fp400/",
+     "values": [
+      18,
+      16,
+      33.33333333,
+      12.22222222
+     ]
+    },
+    {
+     "key": "/blog/how-to-choose-robot-vacuum-2026-pets/",
+     "values": [
+      2,
+      2,
+      0,
+      22
+     ]
+    },
+    {
+     "key": "/glossary/gyroscope-navigation/",
+     "values": [
+      2,
+      2,
+      50,
+      7.5
+     ]
+    },
+    {
+     "key": "/compare/aqara-u200-vs-u300/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/compare/roborock-qrevo-curv-2-flow-vs-dreame-l50-ultra/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/glossary/apple-home-key/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/mmwave/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/glossary/pir-sensor/",
+     "values": [
+      1,
+      1,
+      0,
+      16
+     ]
+    },
+    {
+     "key": "/glossary/room-map/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/glossary/wall-control-panel/",
+     "values": [
+      1,
+      1,
+      0,
+      16
+     ]
+    },
+    {
+     "key": "/news/dreame-x50-ultra-proleap-6cm/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/products/smart-sunrise-kit/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    }
+   ]
+  },
+  "daily": {
+   "totals": [
+    119,
+    111
+   ],
+   "rows": [
+    {
+     "key": "2026-11-25",
+     "values": [
+      21,
+      16
+     ]
+    },
+    {
+     "key": "2026-11-26",
+     "values": [
+      18,
+      17
+     ]
+    },
+    {
+     "key": "2026-11-27",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-11-28",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-11-29",
+     "values": [
+      2,
+      2
+     ]
+    },
+    {
+     "key": "2026-11-30",
+     "values": [
+      3,
+      3
+     ]
+    },
+    {
+     "key": "2026-12-02",
+     "values": [
+      7,
+      7
+     ]
+    },
+    {
+     "key": "2026-12-03",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-04",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-05",
+     "values": [
+      2,
+      2
+     ]
+    },
+    {
+     "key": "2026-12-06",
+     "values": [
+      2,
+      2
+     ]
+    },
+    {
+     "key": "2026-12-07",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-12-08",
+     "values": [
+      2,
+      2
+     ]
+    },
+    {
+     "key": "2026-12-09",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-10",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-11",
+     "values": [
+      3,
+      3
+     ]
+    },
+    {
+     "key": "2026-12-12",
+     "values": [
+      11,
+      10
+     ]
+    },
+    {
+     "key": "2026-12-13",
+     "values": [
+      9,
+      9
+     ]
+    },
+    {
+     "key": "2026-12-14",
+     "values": [
+      2,
+      2
+     ]
+    },
+    {
+     "key": "2026-12-15",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-12-16",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-12-17",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-12-18",
+     "values": [
+      6,
+      6
+     ]
+    }
+   ]
+  },
+  "goalsAny": {
+   "totals": [
+    0
+   ],
+   "rows": []
+  },
+  "leads": {
+   "goals": [
+    {
+     "id": 697571991,
+     "name": "Автоцель: отправка формы"
+    },
+    {
+     "id": 732905115,
+     "name": "Заявка отправлена (lead)"
+    }
+   ],
+   "bySource": {
+    "totals": [
+     0,
+     0
+    ],
+    "rows": []
+   },
+   "byLanding": {
+    "totals": [
+     0,
+     0
+    ],
+    "rows": []
+   },
+   "daily": {
+    "totals": [
+     0,
+     0
+    ],
+    "rows": []
+   },
+   "byLanding90": {
+    "totals": [
+     0,
+     0
+    ],
+    "rows": []
+   }
+  }
+ }
+}

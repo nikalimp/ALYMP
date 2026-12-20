@@ -11,7 +11,7 @@
   },
   "url": "https://alymp.ru",
   "adapter": "ssh-ftp",
-  "mode": "auto",
+  "mode": "pr",
   "content_dir": "content",
   "factory": "content/factory/content.config.json",
   "schedule": {

@@ -20,7 +20,7 @@ export const site = {
   // Тип организации в Schema.org — самый точный из подходящих: https://schema.org/LocalBusiness#subtypes
   orgType: "OnlineStore" as OrgType,
   title: "Роботы и умный дом: Roborock, Dreame, Aqara, Unitree — ALYMP", // 40–65 символов (spec §4.5)
-  description: "27 флагманских роботов и устройств умного дома 2025⁠–⁠2026: Roborock, Dreame, Ecovacs, Aqara, PETKIT, Unitree. Официальная гарантия в России.",
+  description: "41 устройство 2025⁠–⁠2026: роботы, умный дом, AR/VR и мониторы. Roborock, Dreame, Aqara, PETKIT, Unitree. Гарантия в России — на роботов и умный дом.",
   // Одна фраза о компании для llms.txt и футера
   tagline: "Роботы и умный дом нового поколения",
   lang: "ru",
@@ -63,7 +63,7 @@ export const site = {
   // Профили бренда на внешних площадках: одинаковые название, адрес и телефон везде
   sameAs: ["https://t.me/nikalimp"] as string[],
   socials: [] as { label: string; href: string }[], // Instagram и Facebook — с «*» в label
-  metaNote: "", // «*Meta Platforms Inc. признана экстремистской и запрещена в РФ» — если есть ссылки на Instagram/Facebook
+  metaNote: "* Meta Platforms Inc. признана экстремистской организацией, её деятельность запрещена на территории РФ", // «*Meta Platforms Inc. признана экстремистской и запрещена в РФ» — если есть ссылки на Instagram/Facebook
 
   // Лицо компании — основатель или эксперт. null, если не нужен
   person: null as null | { name: string; jobTitle: string; description: string; sameAs: string[] },
@@ -91,6 +91,8 @@ export const nav = [
     { href: "/catalog/cleaning-robots/", label: "Уборка" },
     { href: "/catalog/smart-home/", label: "Умный дом" },
     { href: "/catalog/pet-robots/", label: "Питомцы" },
+    { href: "/catalog/ar-vr/", label: "AR/VR" },
+    { href: "/catalog/monitors/", label: "Мониторы" },
     { href: "/catalog/robots/", label: "Роботы" },
     { href: "/compatibility/", label: "Совместимость" },
     { href: "/brands/", label: "Бренды" },

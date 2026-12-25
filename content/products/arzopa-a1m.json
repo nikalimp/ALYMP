@@ -1,0 +1,108 @@
+{
+  "slug": "arzopa-a1m",
+  "brand": "arzopa",
+  "category": "monitors",
+  "name": "ARZOPA A1M",
+  "variants": [],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://www.arzopa.com/products/a1m-17-3-1080p-fhd-ips-portable-monitor",
+      "title": "ARZOPA A1M — официальная страница ARZOPA (arzopa.com)",
+      "checkedAt": "2026-12-25"
+    }
+  },
+  "facts": [
+    {
+      "text": "Диагональ экрана 17,3″.",
+      "src": "s1"
+    },
+    {
+      "text": "Разрешение Full HD, 1080p.",
+      "src": "s1"
+    },
+    {
+      "text": "Матрица IPS.",
+      "src": "s1"
+    },
+    {
+      "text": "Охват цветового пространства sRGB — 103 %.",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Экран",
+      "label": "Диагональ",
+      "value": "17,3",
+      "unit": "″",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Разрешение",
+      "value": "Full HD (1080p)",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Тип матрицы",
+      "value": "IPS",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Цвет",
+      "label": "Охват sRGB",
+      "value": "103",
+      "unit": "%",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "matter": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "thread": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "zigbee": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homekit": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homeAssistant": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "wifi": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": null,
+  "priceSource": null,
+  "priceDate": null,
+  "status": "preorder",
+  "disputes": [],
+  "notes": "Сверено с официальной страницей производителя на 25.12.2026. Яркость, контрастность, порты, вес, комплектацию и объём подсветки не проверили: на доступной части официальной страницы их нет. Частоту обновления тоже не нашли. Цена по запросу: условий закупки у поставщика нет. Розничные цены чужого магазина в каталог не переносим. Официальной поставки и гарантии в России не подтверждено."
+}

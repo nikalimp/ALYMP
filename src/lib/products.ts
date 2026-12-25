@@ -20,8 +20,8 @@ export type ProductMedia = {
 };
 export type Product = {
   slug: string;
-  brand: "roborock" | "dreame" | "aqara" | "unitree" | "karingbee" | "hobot" | "ecovacs" | "petkit";
-  category: "cleaning-robots" | "smart-home" | "robots" | "pet-robots";
+  brand: "roborock" | "dreame" | "aqara" | "unitree" | "karingbee" | "hobot" | "ecovacs" | "petkit" | "pico" | "meta" | "arzopa";
+  category: "cleaning-robots" | "smart-home" | "robots" | "pet-robots" | "ar-vr" | "monitors";
   name: string;
   variants: string[];
   announced?: string;

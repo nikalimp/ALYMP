@@ -28,7 +28,7 @@ export function Footer() {
     <footer className="border-t bg-muted/60 py-12 text-center text-sm text-foreground-2">
       <Container className="flex flex-col items-center gap-6">
         <Logo className="h-3.5 w-auto text-foreground" />
-        <p>{site.tagline}. Официальная гарантия в России.</p>
+        <p>{site.tagline}. Официальная гарантия в России — на роботов и умный дом. Для AR/VR и мониторов условия уточняем до оплаты.</p>
         <nav aria-label="Разделы сайта" className="flex flex-wrap justify-center gap-x-6 gap-y-2">
           {links.map((n) => <Link key={n.href} href={n.href} className="hover:text-foreground">{n.label}</Link>)}
         </nav>

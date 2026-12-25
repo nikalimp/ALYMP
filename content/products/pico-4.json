@@ -1,0 +1,129 @@
+{
+  "slug": "pico-4",
+  "brand": "pico",
+  "category": "ar-vr",
+  "name": "PICO 4",
+  "variants": [
+    "128 ГБ",
+    "256 ГБ"
+  ],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://www.picoxr.com/global/products/pico4",
+      "title": "PICO 4 — официальная страница (picoxr.com)",
+      "checkedAt": "2026-12-25"
+    }
+  },
+  "facts": [
+    {
+      "text": "Два экрана Fast-LCD по 2,56″.",
+      "src": "s1"
+    },
+    {
+      "text": "Разрешение выше 2K на каждый глаз, плотность до 1200 PPI, 20,6 PPD.",
+      "src": "s1"
+    },
+    {
+      "text": "Частота обновления до 90 Гц.",
+      "src": "s1"
+    },
+    {
+      "text": "Поле зрения 105°.",
+      "src": "s1"
+    },
+    {
+      "text": "Аккумулятор 5300 мА·ч расположен сзади и выравнивает вес.",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Экран",
+      "label": "Тип и размер",
+      "value": "два экрана Fast-LCD, 2,56″",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Разрешение на глаз",
+      "value": "выше 2K",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Плотность пикселей",
+      "value": "до 1200 PPI, 20,6 PPD",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Частота обновления",
+      "value": "до 90",
+      "unit": "Гц",
+      "src": "s1"
+    },
+    {
+      "group": "Оптика",
+      "label": "Поле зрения",
+      "value": "105",
+      "unit": "°",
+      "src": "s1"
+    },
+    {
+      "group": "Питание",
+      "label": "Ёмкость аккумулятора",
+      "value": "5300",
+      "unit": "мА·ч",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "matter": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "thread": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "zigbee": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homekit": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homeAssistant": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "wifi": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": null,
+  "priceSource": null,
+  "priceDate": null,
+  "status": "preorder",
+  "disputes": [],
+  "notes": "Сверено с официальной страницей производителя на 25.12.2026. Процессор, память, вес, Wi-Fi и комплектацию не проверили: на официальной странице их нет. Версии на 128 и 256 ГБ указаны по ассортименту поставщика, их подтверждает менеджер. Цена по запросу: условий закупки у поставщика нет. Розничные цены чужого магазина в каталог не переносим. Официальной поставки и гарантии в России не подтверждено."
+}

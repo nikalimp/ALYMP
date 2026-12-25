@@ -109,7 +109,7 @@ export default function HowToOrderPage() {
               Вопросы о заказе
             </h2>
             <p className="mt-4 text-sm text-foreground-2">
-              Короткие ответы про оплату, подтверждение цены, доставку и официальную гарантию в России.
+              Короткие ответы про оплату, подтверждение цены, доставку и гарантию.
             </p>
           </div>
           <FaqList items={howToOrder.faq} />

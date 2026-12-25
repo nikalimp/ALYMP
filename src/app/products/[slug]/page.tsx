@@ -117,7 +117,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         <a href="#order" className="inline-flex min-h-11 items-center rounded-full bg-primary px-6 font-semibold text-primary-foreground transition-opacity duration-200 hover:opacity-85">Заказать</a>
         <AddToCartButton item={{ slug: p.slug, name: p.name, brand, priceEstimate: p.priceEstimate, hasLanding: true }} />
       </div>
-      <TrustLine status={p.status} className="mt-4" />
+      <TrustLine status={p.status} official={!["ar-vr", "monitors"].includes(p.category)} className="mt-4" />
       {l.keyNumbers.length > 0 && (
         <dl className="mt-10 flex gap-10 border-t pt-6">
           {l.keyNumbers.slice(0, 2).map((k) => (
@@ -315,7 +315,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             <p className="mt-6 font-mono text-xl font-medium tabular">
               {p.priceEstimate ? `от ${fmt(p.priceEstimate)} ₽` : "Цена по запросу"}
             </p>
-            <TrustLine status={p.status} className="mt-4 flex-col" />
+            <TrustLine status={p.status} official={!["ar-vr", "monitors"].includes(p.category)} className="mt-4 flex-col" />
             <ul className="mt-6 space-y-3 text-[15px] text-foreground-2">
               <li className="flex gap-3"><Clock className="mt-0.5 size-5 shrink-0" strokeWidth={1.5} aria-hidden="true" />Менеджер подтвердит цену, наличие и срок поставки</li>
               <li className="flex gap-3"><Wallet className="mt-0.5 size-5 shrink-0" strokeWidth={1.5} aria-hidden="true" />Оплата — только после подтверждения заказа</li>

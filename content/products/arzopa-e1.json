@@ -1,0 +1,123 @@
+{
+  "slug": "arzopa-e1",
+  "brand": "arzopa",
+  "category": "monitors",
+  "name": "ARZOPA E1",
+  "variants": [],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://www.arzopa.com/products/arzopa-e1-foldable-dual-screen-portable-monitor",
+      "title": "ARZOPA E1 — официальная страница ARZOPA (arzopa.com)",
+      "checkedAt": "2026-12-25"
+    }
+  },
+  "facts": [
+    {
+      "text": "Два экрана по 15,6″ в одном устройстве.",
+      "src": "s1"
+    },
+    {
+      "text": "Разрешение каждого экрана Full HD (1080p).",
+      "src": "s1"
+    },
+    {
+      "text": "Экраны расположены один над другим.",
+      "src": "s1"
+    },
+    {
+      "text": "Встроенная подставка с регулировкой угла.",
+      "src": "s1"
+    },
+    {
+      "text": "Подключение по USB-C и HDMI.",
+      "src": "s1"
+    },
+    {
+      "text": "Корпус складывается для переноски.",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Экран",
+      "label": "Диагональ каждого экрана",
+      "value": "15,6",
+      "unit": "″",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Количество экранов",
+      "value": "2",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Разрешение каждого экрана",
+      "value": "Full HD (1080p)",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Подключение",
+      "label": "Интерфейсы",
+      "value": "USB-C, HDMI",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Корпус",
+      "label": "Подставка",
+      "value": "встроенная, с регулировкой угла",
+      "unit": "",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "matter": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "thread": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "zigbee": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homekit": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homeAssistant": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "wifi": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": null,
+  "priceSource": null,
+  "priceDate": null,
+  "status": "preorder",
+  "disputes": [],
+  "notes": "Сверено с официальной страницей производителя на 25.12.2026. Яркость, вес, охват цвета и точный размер в сложенном виде не проверили: на доступной части официальной страницы их нет. Охват sRGB 100 % указан на странице, но без уточнения, к какому экрану он относится, поэтому мы его не публикуем. Цена по запросу: условий закупки у поставщика нет. Розничные цены чужого магазина в каталог не переносим. Официальной поставки и гарантии в России не подтверждено."
+}

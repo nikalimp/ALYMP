@@ -2,7 +2,7 @@ import type { Product } from "@/lib/products";
 import type { Faq } from "./types";
 
 export type BrandProfile = {
-  slug: "roborock" | "dreame" | "aqara" | "unitree" | "karingbee" | "petkit" | "tesla" | "boston-dynamics" | "figure-ai" | "1x";
+  slug: "roborock" | "dreame" | "aqara" | "unitree" | "karingbee" | "petkit" | "pico" | "tesla" | "boston-dynamics" | "figure-ai" | "1x";
   name: string;
   officialUrl: string;
   country: string;
@@ -196,6 +196,34 @@ export const brandProfiles: Record<BrandProfile["slug"], BrandProfile> = {
       { q: "Доступны ли расходники для Purobot Ultra в России?", a: "Да, сменные кольца с пакетами и дезодорирующие блоки N60 широко продаются в России." },
     ],
     sources: [{ url: "https://petkit.com/", title: "PETKIT — официальный сайт производителя", checkedAt: "2026-12-03" }],
+  },
+  pico: {
+    slug: "pico",
+    name: "PICO",
+    officialUrl: "https://www.picoxr.com/",
+    country: "Сингапур (PICO Immersive Pte. Ltd.)",
+    founded: "нет данных",
+    metaTitle: "PICO — VR-шлемы смешанной реальности в ALYMP",
+    metaDescription: "PICO в каталоге ALYMP: автономный шлем PICO 4 Ultra на Snapdragon XR2 Gen 2 с цветным сквозным видео и Wi-Fi 7. Ориентир цены и условия поставки.",
+    short: "Автономные VR-шлемы со смешанной реальностью, которым не нужен компьютер.",
+    answer:
+      "PICO — производитель автономных шлемов виртуальной и смешанной реальности; сайт picoxr.com указывает компанию PICO Immersive Pte. Ltd. В каталоге ALYMP пока одна модель — PICO 4 Ultra на платформе Qualcomm Snapdragon XR2 Gen 2 с 12 ГБ памяти и экранами 2160 × 2160 на каждый глаз. Официальной поставки и гарантии PICO в России мы не подтвердили, поэтому условия менеджер называет до оплаты.",
+    story: [
+      "PICO выпускает шлемы, которые работают без компьютера: процессор, память и аккумулятор находятся в самом устройстве. К ПК шлем подключается только для игр с компьютера.",
+      "PICO 4 Ultra — модель со смешанной реальностью. Две цветные камеры сквозного видео по 32 Мп показывают комнату внутри шлема, а камера глубины iToF помогает определить стены и мебель.",
+      "Мы отбираем модели по официальным данным производителя. Если параметра нет на официальной странице, например объёма встроенной памяти, мы так и пишем и уточняем его у поставщика.",
+    ],
+    technologies: [
+      { name: "Смешанная реальность", text: "Две цветные камеры по 32 Мп и камера глубины iToF показывают реальную комнату и привязывают к ней виртуальные объекты." },
+      { name: "Wi-Fi 7", text: "Скорость передачи до 3,0 Гбит/с нужна для беспроводной игры с компьютера." },
+    ],
+    compatibilityNote: "PICO 4 Ultra — самостоятельное устройство. Производитель не заявляет интеграции с Яндекс Алисой, Matter и Apple Home.",
+    availabilityRu: "Официальной поставки и гарантии PICO в России мы не подтвердили. Менеджер ALYMP называет условия до оплаты.",
+    faq: [
+      { q: "Какие устройства PICO есть в каталоге ALYMP?", a: "Пока одно — автономный шлем PICO 4 Ultra. Другие модели появятся после проверки по официальным источникам." },
+      { q: "Нужен ли компьютер для шлемов PICO?", a: "Нет. Шлем работает автономно. Компьютер нужен только для игр с ПК." },
+    ],
+    sources: [{ url: "https://www.picoxr.com/global/products/pico4-ultra", title: "PICO 4 Ultra — официальная страница", checkedAt: "2026-12-25" }],
   },
   tesla: {
     slug: "tesla",

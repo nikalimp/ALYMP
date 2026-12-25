@@ -1,0 +1,97 @@
+{
+  "slug": "arzopa-a1s",
+  "brand": "arzopa",
+  "category": "monitors",
+  "name": "ARZOPA A1S",
+  "variants": [],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://www.arzopa.com/products/a1s-14-fhd-portable-monitor",
+      "title": "ARZOPA A1S — официальная страница ARZOPA (arzopa.com)",
+      "checkedAt": "2026-12-25"
+    }
+  },
+  "facts": [
+    {
+      "text": "Диагональ экрана 14″.",
+      "src": "s1"
+    },
+    {
+      "text": "Разрешение Full HD, 1080p.",
+      "src": "s1"
+    },
+    {
+      "text": "Вес 1,32 фунта (около 0,6 кг).",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Экран",
+      "label": "Диагональ",
+      "value": "14",
+      "unit": "″",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Разрешение",
+      "value": "Full HD (1080p)",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Корпус",
+      "label": "Вес",
+      "value": "около 0,6 (1,32 фунта)",
+      "unit": "кг",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "matter": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "thread": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "zigbee": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homekit": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homeAssistant": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "wifi": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": null,
+  "priceSource": null,
+  "priceDate": null,
+  "status": "preorder",
+  "disputes": [],
+  "notes": "Сверено с официальной страницей производителя на 25.12.2026. Яркость, контрастность, порты, вес, комплектацию и объём подсветки не проверили: на доступной части официальной страницы их нет. Частоту обновления и охват цвета тоже не нашли. Цена по запросу: условий закупки у поставщика нет. Розничные цены чужого магазина в каталог не переносим. Официальной поставки и гарантии в России не подтверждено."
+}

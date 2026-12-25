@@ -1,0 +1,108 @@
+{
+  "slug": "meta-quest-3",
+  "brand": "meta",
+  "category": "ar-vr",
+  "name": "Meta* Quest 3",
+  "variants": [],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://www.meta.com/quest/quest-3/",
+      "title": "Meta* Quest 3 — официальная страница (meta.com)",
+      "checkedAt": "2026-12-25"
+    }
+  },
+  "facts": [
+    {
+      "text": "Платформа Qualcomm Snapdragon XR2 Gen 2.",
+      "src": "s1"
+    },
+    {
+      "text": "Разрешение экранов 2064 × 2208 пикселей на каждый глаз.",
+      "src": "s1"
+    },
+    {
+      "text": "Частоты обновления 72, 90 и 120 Гц.",
+      "src": "s1"
+    },
+    {
+      "text": "Две цветные камеры для сквозного видео (пассфлу).",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Платформа",
+      "label": "Процессор",
+      "value": "Qualcomm Snapdragon XR2 Gen 2",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Разрешение на глаз",
+      "value": "2064 × 2208",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Частоты обновления",
+      "value": "72, 90, 120",
+      "unit": "Гц",
+      "src": "s1"
+    },
+    {
+      "group": "Камеры",
+      "label": "Сквозное видео",
+      "value": "две цветные камеры",
+      "unit": "",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "matter": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "thread": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "zigbee": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homekit": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homeAssistant": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "wifi": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": null,
+  "priceSource": null,
+  "priceDate": null,
+  "status": "preorder",
+  "disputes": [],
+  "notes": "Сверено с официальной страницей производителя на 25.12.2026. Объём памяти версии, вес, поле зрения и комплектацию не проверили: на доступной части официальной страницы их нет. Версию по памяти уточняет менеджер. Цена по запросу: условий закупки у поставщика нет. Розничные цены чужого магазина в каталог не переносим. Официальной поставки и гарантии в России не подтверждено."
+}

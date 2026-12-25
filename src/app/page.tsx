@@ -9,6 +9,7 @@ import { faqSchema, graph, itemListSchema, orgId } from "@/lib/schema";
 import { getNews, formatNewsDate } from "@/lib/news";
 import { getPosts, formatDate } from "@/lib/posts";
 import { brandName } from "@/lib/brands";
+import { categories } from "@/content/catalog";
 
 // Главная — витрина в духе apple.com (решение Ника 25.11.2026): белый первый экран, плитки на всю ширину
 // с зазором 12 px. На главной — строго Топ-16 самых сильных флагманов (решение Ника 30.11.2026), все 41 моделей в /catalog/.
@@ -73,11 +74,32 @@ export default function Home() {
       </div>
 
       <Container className="py-14 text-center">
+        <div className="mb-8 flex flex-wrap justify-center gap-2">
+          {Object.values(categories).map((c) => {
+            const count = products.filter((p) => p.category === c.slug).length;
+            return (
+              <Link
+                key={c.slug}
+                href={`/catalog/${c.slug}/`}
+                className="inline-flex min-h-10 items-center gap-2 rounded-full border bg-muted/60 px-4 text-sm font-medium text-foreground transition-colors duration-200 hover:border-foreground"
+              >
+                <span>{c.title}</span>
+                <span className="font-mono text-xs text-muted-foreground tabular">{count}</span>
+              </Link>
+            );
+          })}
+        </div>
         <Link href="/catalog/" className="inline-flex min-h-11 items-center rounded-full border border-border-strong px-6 font-semibold transition-colors duration-200 hover:border-foreground">
           Весь каталог · {products.length} моделей
         </Link>
-        <p className="mt-4 text-sm text-muted-foreground">
-          <Link href="/about/" className="underline underline-offset-4">О магазине</Link> · <Link href="/compare/" className="underline underline-offset-4">Сравнения</Link> · <Link href="/compatibility/" className="underline underline-offset-4">Совместимость</Link>
+        <p className="mt-4 flex flex-wrap justify-center gap-x-3 gap-y-1 text-sm text-muted-foreground">
+          <Link href="/brands/" className="underline underline-offset-4">Бренды</Link> ·{" "}
+          <Link href="/compare/" className="underline underline-offset-4">Сравнения</Link> ·{" "}
+          <Link href="/compatibility/" className="underline underline-offset-4">Совместимость</Link> ·{" "}
+          <Link href="/scenarios/" className="underline underline-offset-4">Сценарии</Link> ·{" "}
+          <Link href="/selector/" className="underline underline-offset-4">Подбор комплекта</Link> ·{" "}
+          <Link href="/glossary/" className="underline underline-offset-4">Глоссарий</Link> ·{" "}
+          <Link href="/about/" className="underline underline-offset-4">О магазине</Link>
         </p>
       </Container>
 

@@ -25,8 +25,8 @@ const BRANDS_FAQ: Faq[] = [
 ];
 
 export const metadata: Metadata = {
-  title: "Бренды ALYMP: Roborock, Dreame, Aqara, Unitree",
-  description: "5 производителей каталога ALYMP (Roborock, Dreame, Aqara, Unitree, KaringBee) и 4 мировых лидера робототехники (Tesla, Boston Dynamics, Figure AI, 1X).",
+  title: "Бренды ALYMP: Roborock, Dreame, Aqara, ARZOPA, PICO",
+  description: "11 производителей каталога ALYMP (Roborock, Dreame, Aqara, Ecovacs, HOBOT, PETKIT, PICO, Meta*, ARZOPA, Unitree, KaringBee) и 4 мировых лидера робототехники.",
   alternates: { canonical: "/brands/" },
 };
 
@@ -46,7 +46,7 @@ export default function BrandsPage() {
           <Eyebrow>Производители · {catalogBrandSlugs.length} в каталоге и {mediaBrandSlugs.length} мировых лидера</Eyebrow>
           <h1 className="mt-3 text-[clamp(40px,6vw,84px)] font-bold leading-[0.94] tracking-[-0.04em]">Бренды ALYMP</h1>
           <p className="mt-6 max-w-4xl text-xl leading-relaxed text-foreground-2">
-            В каталоге ALYMP представлены производители, которые задают стандарты в домашней робототехнике и умном доме: Roborock, Dreame, Aqara, Unitree Robotics и KaringBee (а также флагманские мойщики окон Ecovacs и HOBOT). Отдельно мы ведём профили мировых лидеров робототехники, которые пока не продаются в России, но определяют будущее отрасли.
+            В каталоге ALYMP представлены 11 производителей: роботы-пылесосы и мойщики окон Roborock, Dreame, Ecovacs, HOBOT и KaringBee, умный дом Aqara, AI-техника для питомцев PETKIT, VR-шлемы PICO и Meta*, портативные мониторы ARZOPA и робототехника Unitree Robotics. Отдельно мы ведём профили мировых лидеров гуманоидной робототехники, которые пока не продаются в России.
           </p>
         </Container>
       </Section>
@@ -128,7 +128,7 @@ export default function BrandsPage() {
             Все характеристики устройств на страницах ALYMP сверяются с глобальными и региональными сайтами производителей. Если официальные данные отсутствуют или противоречат друг другу, мы прямо указываем это в карточке товара и не копируем неподтверждённые цифры из сторонних обзоров.
           </p>
           <p className="mt-3 text-foreground-2">
-            В дополнение к пяти основным профилям в разделе автономной уборки доступны два флагманских мойщика окон — Ecovacs WINBOT W3 OMNI и HOBOT SP10, которые также участвуют в общей матрице совместимости и доступны к заказу через корзину.
+            У каждого бренда в каталоге есть отдельная страница со списком моделей, ключевыми технологиями, примечанием по совместимости и ссылкой на официальные источники.
           </p>
         </Container>
       </Section>

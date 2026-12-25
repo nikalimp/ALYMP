@@ -40,7 +40,23 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function PostPage({ params }: { params: Promise<{ slug: string }> }) {
   const p = getPost((await params).slug);
   if (!p) notFound();
-  const others = getPosts().filter((x) => x.slug !== p.slug).slice(0, 3);
+  const allPosts = getPosts();
+  const idx = allPosts.findIndex((x) => x.slug === p.slug);
+  const sameRubric = allPosts.filter((x) => x.rubric === p.rubric);
+  const rIdx = sameRubric.findIndex((x) => x.slug === p.slug);
+  const picked = new Map<string, (typeof allPosts)[number]>();
+  const add = (item?: (typeof allPosts)[number]) => {
+    if (item && item.slug !== p.slug && !picked.has(item.slug)) picked.set(item.slug, item);
+  };
+  if (sameRubric.length > 1 && rIdx >= 0) {
+    add(sameRubric[(rIdx + 1) % sameRubric.length]);
+    add(sameRubric[(rIdx + 2) % sameRubric.length]);
+  }
+  if (allPosts.length > 1 && idx >= 0) {
+    add(allPosts[(idx + 1) % allPosts.length]);
+    add(allPosts[(idx - 1 + allPosts.length) % allPosts.length]);
+  }
+  const others = [...picked.values()].slice(0, 4);
 
   return (
     <>

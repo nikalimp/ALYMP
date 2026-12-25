@@ -60,11 +60,11 @@ export const categories: Record<Product["category"], CategoryMeta> = {
     slug: "cleaning-robots",
     title: "Автономная уборка",
     metaTitle: "Роботы-пылесосы и мойщики окон 2025⁠–⁠2026",
-    metaDescription: "8 флагманов автономной уборки: Roborock Saros Z70, Saros 10, Qrevo Curv 2 Flow, Dreame X50 и L50 Ultra, Ecovacs WINBOT W3 OMNI, HOBOT SP10, KaringBee.",
+    metaDescription: "11 моделей автономной уборки: Roborock Saros Z70, Saros 10, Qrevo Curv 2 Flow, Dreame X50, L50, H15 Pro, A2, Ecovacs X8 и WINBOT, HOBOT SP10, KaringBee.",
     h1: "Автономная уборка",
-    eyebrow: "Категория 01 · 8 моделей",
+    eyebrow: "Категория 01 · 11 моделей",
     answer:
-      "В разделе собраны 5 флагманских роботов-пылесосов со станциями самоочистки (Roborock Saros Z70, Saros 10/10R, Qrevo Curv 2 Flow, Dreame X50 Ultra Complete и Dreame L50 Ultra) и 3 робота-мойщика окон (Ecovacs WINBOT W3 OMNI, HOBOT SP10 и KaringBee HCR011). Все характеристики сверены с официальными сайтами производителей.",
+      "В разделе собраны 11 моделей автономной уборки: 6 роботов-пылесосов со станциями самоочистки (Roborock Saros Z70, Saros 10/10R, Qrevo Curv 2 Flow, Dreame X50 Ultra Complete, Dreame L50 Ultra, Ecovacs DEEBOT X8 Pro Omni), 3 робота-мойщика окон (Ecovacs WINBOT W3 OMNI, HOBOT SP10 и KaringBee HCR011), моющий пылесос Dreame H15 Pro и робот-газонокосилка Dreame A2. Все характеристики сверены с официальными сайтами производителей.",
     howToChooseTitle: "Как выбрать робота для уборки",
     howToChoose: [
       {
@@ -103,11 +103,11 @@ export const categories: Record<Product["category"], CategoryMeta> = {
     slug: "smart-home",
     title: "Умный дом Aqara",
     metaTitle: "Умный дом Aqara на Matter, Thread и Zigbee",
-    metaDescription: "7 устройств экосистемы Aqara: Hub M3, Panel Hub S1 Plus, замки U200 и U300, датчик присутствия FP400, камера G5 Pro и комплект штор «Умный рассвет».",
+    metaDescription: "11 устройств экосистемы Aqara: Hub M3, Panel Hub S1 Plus, замки U200 и U300, радар FP400, камера G5 Pro, звонок G410, шторы, свет и клапан T1.",
     h1: "Умный дом Aqara",
-    eyebrow: "Категория 02 · 7 устройств",
+    eyebrow: "Категория 02 · 11 устройств",
     answer:
-      "Экосистема Aqara в каталоге ALYMP закрывает все базовые сценарии квартиры и дома: центральный контроллер Hub M3, настенную сенсорную панель Panel Hub S1 Plus, умные замки U200 и U300 с Matter over Thread, радар присутствия FP400, камеру-хаб G5 Pro и комплект штор со светом «Умный рассвет». Устройства объединяются локально без конфликтов протоколов.",
+      "Экосистема Aqara в каталоге ALYMP объединяет 11 устройств для квартиры и дома: контроллер Hub M3, настенную панель Panel Hub S1 Plus, замки U200 и U300 с Matter over Thread, радар присутствия FP400, камеру-хаб G5 Pro, видеозвонок G410, потолочный светильник T1M, привод штор E1, контроллер крана Valve Controller T1 и комплект «Умный рассвет». Устройства работают локально без конфликтов протоколов.",
     howToChooseTitle: "С чего начать сборку умного дома",
     howToChoose: [
       {

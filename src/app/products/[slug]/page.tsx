@@ -4,6 +4,10 @@ import { preload } from "react-dom";
 import { getLanding, getLandings, categoryLabel } from "@/lib/landings";
 import { getProduct } from "@/lib/products";
 import { brandName } from "@/lib/brands";
+import { brandProfiles } from "@/content/brands";
+import { comparisons } from "@/content/comparisons";
+import { getScenarios } from "@/lib/scenarios";
+import { getPosts } from "@/lib/posts";
 import { linkTerms } from "@/lib/link-terms";
 import { breadcrumbs, faqSchema, graph, productSchema } from "@/lib/schema";
 import { Container, Eyebrow, Section } from "@/components/container";
@@ -54,6 +58,12 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   if (l.hero.image) preload(l.hero.image, { as: "image", fetchPriority: "high" });
   const p = l.product;
   const brand = brandName[p.brand] ?? p.brand;
+  const hasBrandPage = p.brand in brandProfiles;
+  const relatedComparisons = comparisons.filter((c) => c.productA.slug === p.slug || c.productB.slug === p.slug);
+  const relatedScenarios = getScenarios().filter((s) => s.productSlugs.includes(p.slug));
+  const relatedPosts = getPosts()
+    .filter((post) => post.body.includes(`/products/${p.slug}/`))
+    .slice(0, 3);
   const crumbs = [
     { name: "Каталог", path: "/catalog/" },
     { name: categoryLabel[p.category], path: `/catalog/${p.category}/` },
@@ -97,7 +107,14 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
       </nav>
       <p className="mt-8 inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-foreground-2">
         <i aria-hidden="true" className={cn("size-1.5 rounded-full", p.status === "in_stock" ? "bg-ok" : "bg-warn")} />
-        {statusLabel[p.status]} · {brand}
+        {statusLabel[p.status]} ·{" "}
+        {hasBrandPage ? (
+          <a href={`/brands/${p.brand}/`} className="underline underline-offset-4 hover:text-foreground">
+            {brand}
+          </a>
+        ) : (
+          brand
+        )}
       </p>
       <h1 className="mt-3 text-[clamp(44px,6.4vw,96px)] font-bold leading-[0.92] tracking-[-0.045em]">{l.h1}</h1>
       <p className="mt-5 max-w-xl text-[clamp(18px,2vw,22px)] text-foreground-2">{l.tagline}</p>
@@ -326,6 +343,69 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           </div>
         </Container>
       </Section>
+
+      {/* Перелинковка: бренд, сравнения, сценарии и статьи блога */}
+      {(hasBrandPage || relatedComparisons.length > 0 || relatedScenarios.length > 0 || relatedPosts.length > 0) && (
+        <Section className="border-t py-12">
+          <Container>
+            <h2 className="text-[clamp(24px,3vw,34px)] font-bold leading-tight tracking-[-0.03em]">Материалы по {p.name}</h2>
+            <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {hasBrandPage && (
+                <div className="border bg-card p-6">
+                  <p className="font-mono text-xs uppercase tracking-[0.08em] text-muted-foreground">Производитель</p>
+                  <p className="mt-2 font-semibold">
+                    <a href={`/brands/${p.brand}/`} className="underline underline-offset-4 hover:opacity-75">
+                      Все устройства {brand} в каталоге ALYMP
+                    </a>
+                  </p>
+                </div>
+              )}
+              {relatedComparisons.length > 0 && (
+                <div className="border bg-card p-6">
+                  <p className="font-mono text-xs uppercase tracking-[0.08em] text-muted-foreground">Сравнения</p>
+                  <ul className="mt-2 space-y-2 text-sm">
+                    {relatedComparisons.map((c) => (
+                      <li key={c.slug}>
+                        <a href={`/compare/${c.slug}/`} className="font-medium underline underline-offset-4 hover:opacity-75">
+                          {c.h1}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {relatedScenarios.length > 0 && (
+                <div className="border bg-card p-6">
+                  <p className="font-mono text-xs uppercase tracking-[0.08em] text-muted-foreground">Сценарии</p>
+                  <ul className="mt-2 space-y-2 text-sm">
+                    {relatedScenarios.map((s) => (
+                      <li key={s.slug}>
+                        <a href={`/scenarios/${s.slug}/`} className="font-medium underline underline-offset-4 hover:opacity-75">
+                          {s.title}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {relatedPosts.length > 0 && (
+                <div className="border bg-card p-6">
+                  <p className="font-mono text-xs uppercase tracking-[0.08em] text-muted-foreground">Статьи и гайды</p>
+                  <ul className="mt-2 space-y-2 text-sm">
+                    {relatedPosts.map((post) => (
+                      <li key={post.slug}>
+                        <a href={`/blog/${post.slug}/`} className="font-medium underline underline-offset-4 hover:opacity-75">
+                          {post.title}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
+          </Container>
+        </Section>
+      )}
 
       {/* Источники фактов */}
       {usedSources.length > 0 && (

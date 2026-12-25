@@ -10,8 +10,8 @@ import { brandName } from "@/lib/brands";
 import { CompareTool, type CompareProduct } from "@/components/compare/compare-tool";
 
 export const metadata: Metadata = {
-  title: "Сравнения роботов и умного дома — ALYMP",
-  description: "6 инженерных сравнений флагманов 2025⁠–⁠2026 по официальным данным: Roborock Saros Z70 vs Dreame X50 Ultra, L50 vs X50, Aqara U200 vs U300, FP400 vs FP2.",
+  title: "Сравнения роботов, VR и умного дома — ALYMP",
+  description: "Инженерные сравнения моделей 2025⁠–⁠2026 по официальным данным: Roborock vs Dreame, Aqara U200 vs U300, FP400 vs FP2, PICO 4 Ultra vs Meta* Quest 3, ARZOPA.",
   alternates: { canonical: "/compare/" },
 };
 
@@ -35,7 +35,7 @@ export default function CompareHubPage() {
 
       <Section className="border-b pb-12 pt-14">
         <Container>
-          <Eyebrow>Честные сравнения · 6 ключевых пар</Eyebrow>
+          <Eyebrow>Честные сравнения · {comparisons.length} ключевых пар</Eyebrow>
           <h1 className="mt-3 text-[clamp(40px,6vw,84px)] font-bold leading-[0.94] tracking-[-0.04em]">
             Сравнения. <span className="text-muted-foreground">Без маркетинга.</span>
           </h1>
@@ -48,7 +48,7 @@ export default function CompareHubPage() {
       <Section id="compare-tool" className="border-b">
         <Container>
           <h2 className="text-[clamp(32px,4vw,52px)] font-bold leading-none tracking-[-0.03em]">Сравните любые модели</h2>
-          <p className="mt-4 max-w-2xl text-lg text-foreground-2">Выберите две или три модели из 17 — характеристики, совместимость и ориентир цены по официальным данным.</p>
+          <p className="mt-4 max-w-2xl text-lg text-foreground-2">Выберите две или три модели из {toolProducts.length} — характеристики, совместимость и ориентир цены по официальным данным.</p>
           <div className="mt-10">
             <CompareTool products={toolProducts} initial={["roborock-saros-z70", "dreame-x50-ultra-complete"]} />
           </div>

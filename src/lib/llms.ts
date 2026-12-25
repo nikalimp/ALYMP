@@ -6,6 +6,8 @@ import { getLandings } from "./landings";
 import { getGlossaryTerms } from "./glossary";
 import { getNews } from "./news";
 import { getScenarios } from "./scenarios";
+import { comparisons } from "@/content/comparisons";
+import { brandProfiles, catalogBrandSlugs, mediaBrandSlugs } from "@/content/brands";
 
 // Простой текст для нейросетей: неразрывные пробелы типографа заменяем обычными
 const plain = (s: string) => s.replace(/ /g, " ").replace(/⁠/g, "");
@@ -35,8 +37,8 @@ export function llmsTxt() {
 ## Каталог и разделы
 - [Каталог (${getLandings().length} устройств)](${site.url}/catalog/): [Автономная уборка](${site.url}/catalog/cleaning-robots/), [Умный дом Aqara](${site.url}/catalog/smart-home/), [Роботы для питомцев](${site.url}/catalog/pet-robots/), [AR/VR](${site.url}/catalog/ar-vr/), [Портативные мониторы](${site.url}/catalog/monitors/), [Роботы Unitree](${site.url}/catalog/robots/)
 - [Матрица совместимости](${site.url}/compatibility/): Алиса, Matter, Thread, Zigbee, Apple HomeKit, Home Assistant, Wi-Fi
-- [Сравнения моделей](${site.url}/compare/): 6 прямых пар флагманов по официальным данным
-- [Бренды ALYMP](${site.url}/brands/): Roborock, Dreame, Aqara, PETKIT, Unitree Robotics, KaringBee + обзоры мировых лидеров робототехники ([Tesla Optimus](${site.url}/brands/tesla/), [Boston Dynamics](${site.url}/brands/boston-dynamics/), [Figure AI](${site.url}/brands/figure-ai/), [1X Technologies](${site.url}/brands/1x/))
+- [Сравнения моделей](${site.url}/compare/): ${comparisons.length} прямых пар по официальным данным
+- [Бренды ALYMP](${site.url}/brands/): ${catalogBrandSlugs.map((s) => `[${brandProfiles[s].name}](${site.url}/brands/${s}/)`).join(", ")} + обзоры мировых лидеров робототехники (${mediaBrandSlugs.map((s) => `[${brandProfiles[s].name}](${site.url}/brands/${s}/)`).join(", ")})
 - [Глоссарий технологий (${getGlossaryTerms().length} терминов)](${site.url}/glossary/): Matter, Thread, Zigbee, LiDAR, mmWave, SLAM, DoF, станции самоочистки
 ${p.length ? `- [Блог и гайды (${p.length} статей)](${site.url}/blog/): выбор роботов-пылесосов, мойщиков окон, умных замков и хабов\n` : ""}${n.length ? `- [Новости индустрии (${n.length} заметок)](${site.url}/news/): релизы брендов и разбор для покупателей в России\n` : ""}${home.categories.map((x) => `- ${x.title}: ${x.items.join(", ")}. ${x.text}`).join("\n")}
 

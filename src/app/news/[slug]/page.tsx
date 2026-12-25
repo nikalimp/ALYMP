@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { ArrowRight, ExternalLink } from "lucide-react";
 import { formatNewsDate, getNews, getNewsItem } from "@/lib/news";
 import { getProduct } from "@/lib/products";
+import { brandProfiles } from "@/content/brands";
+import { brandName } from "@/lib/brands";
 import { linkTerms } from "@/lib/link-terms";
 import { site } from "@/content/site";
 import { Container, Eyebrow, Section } from "@/components/container";
@@ -43,6 +45,15 @@ export default async function NewsItemPage({ params }: { params: Promise<{ slug:
 
   const used = new Set<string>();
   const related = (n.relatedProducts ?? []).map((s) => getProduct(s)).filter((x): x is NonNullable<typeof x> => Boolean(x));
+  const brandSlug = n.brand.toLowerCase();
+  const hasBrandPage = brandSlug in brandProfiles;
+  const allNews = getNews();
+  const nIdx = allNews.findIndex((x) => x.slug === n.slug);
+  const moreNews = allNews.length > 1 && nIdx >= 0
+    ? [1, 2, allNews.length - 1]
+        .map((offset) => allNews[(nIdx + offset) % allNews.length])
+        .filter((x, i, a) => x.slug !== n.slug && a.findIndex((y) => y.slug === x.slug) === i)
+    : [];
 
   return (
     <>
@@ -61,7 +72,15 @@ export default async function NewsItemPage({ params }: { params: Promise<{ slug:
         <Container className="max-w-3xl">
           <Crumbs items={[{ name: "Главная", path: "/" }, { name: "Новости", path: "/news/" }, { name: n.title }]} />
           <div className="mt-4">
-            <Eyebrow>{n.brand}</Eyebrow>
+            <Eyebrow>
+              {hasBrandPage ? (
+                <Link href={`/brands/${brandSlug}/`} className="underline underline-offset-4 hover:text-foreground">
+                  {brandName[brandSlug] ?? n.brand}
+                </Link>
+              ) : (
+                brandName[brandSlug] ?? n.brand
+              )}
+            </Eyebrow>
           </div>
           <h1 className="mt-2 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">{n.title}</h1>
           <p className="mt-4 text-sm text-muted-foreground">
@@ -121,6 +140,20 @@ export default async function NewsItemPage({ params }: { params: Promise<{ slug:
                   </Link>
                 ))}
               </div>
+            </div>
+          )}
+          {moreNews.length > 0 && (
+            <div className="mt-12 border-t pt-8">
+              <p className="font-mono text-xs uppercase tracking-[0.08em] text-muted-foreground">Другие новости</p>
+              <ul className="mt-4 space-y-3">
+                {moreNews.map((item) => (
+                  <li key={item.slug}>
+                    <Link href={`/news/${item.slug}/`} className="font-medium text-foreground underline underline-offset-4 hover:opacity-75">
+                      {item.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </div>
           )}
         </Container>

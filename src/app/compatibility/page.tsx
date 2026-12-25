@@ -12,7 +12,7 @@ import type { Faq } from "@/content/types";
 
 export const metadata: Metadata = {
   title: "Совместимость с Алисой, Matter, Thread и HomeKit",
-  description: "Таблица совместимости всех 27 устройств ALYMP с Яндекс Алисой, Matter, Thread, Zigbee, Apple HomeKit, Home Assistant и Wi-Fi. Проверено по официальным данным.",
+  description: "Таблица совместимости всех 28 устройств ALYMP с Яндекс Алисой, Matter, Thread, Zigbee, Apple HomeKit, Home Assistant и Wi-Fi. Проверено по официальным данным.",
   alternates: { canonical: "/compatibility/" },
 };
 
@@ -84,7 +84,7 @@ export default function CompatibilityPage() {
   const datasetSchema = {
     "@type": "Dataset",
     name: "Матрица совместимости устройств ALYMP с Алисой, Matter, Thread, Zigbee, HomeKit и Home Assistant",
-    description: "Проверенные по официальным источникам данные о поддержке протоколов умного дома для 27 устройств каталога ALYMP.",
+    description: "Проверенные по официальным источникам данные о поддержке протоколов умного дома для 28 устройств каталога ALYMP.",
     url: `${site.url}/compatibility/`,
     dateModified: "2026-11-25",
     creator: { "@id": `${site.url}/#org` },
@@ -101,7 +101,7 @@ export default function CompatibilityPage() {
             Совместимость. <span className="text-muted-foreground">Алиса, Matter, Thread, HomeKit.</span>
           </h1>
           <p className="mt-6 max-w-4xl text-xl leading-relaxed text-foreground-2">
-            Таблица показывает, с какими экосистемами и протоколами работает каждое из 27 устройств каталога ALYMP. Каждое «Да», «Через хаб» и «Нет» подкреплено ссылкой на официальную страницу производителя, справку Яндекса или документацию Home Assistant.
+            Таблица показывает, с какими экосистемами и протоколами работает каждое из 28 устройств каталога ALYMP. Каждое «Да», «Через хаб» и «Нет» подкреплено ссылкой на официальную страницу производителя, справку Яндекса или документацию Home Assistant.
           </p>
         </Container>
       </Section>

@@ -33,7 +33,7 @@ export function llmsTxt() {
 > ${home.answer}
 
 ## Каталог и разделы
-- [Каталог (${getLandings().length} устройств)](${site.url}/catalog/): [Автономная уборка](${site.url}/catalog/cleaning-robots/), [Умный дом Aqara](${site.url}/catalog/smart-home/), [Роботы для питомцев](${site.url}/catalog/pet-robots/), [Роботы Unitree](${site.url}/catalog/robots/)
+- [Каталог (${getLandings().length} устройств)](${site.url}/catalog/): [Автономная уборка](${site.url}/catalog/cleaning-robots/), [Умный дом Aqara](${site.url}/catalog/smart-home/), [Роботы для питомцев](${site.url}/catalog/pet-robots/), [AR/VR](${site.url}/catalog/ar-vr/), [Роботы Unitree](${site.url}/catalog/robots/)
 - [Матрица совместимости](${site.url}/compatibility/): Алиса, Matter, Thread, Zigbee, Apple HomeKit, Home Assistant, Wi-Fi
 - [Сравнения моделей](${site.url}/compare/): 6 прямых пар флагманов по официальным данным
 - [Бренды ALYMP](${site.url}/brands/): Roborock, Dreame, Aqara, PETKIT, Unitree Robotics, KaringBee + обзоры мировых лидеров робототехники ([Tesla Optimus](${site.url}/brands/tesla/), [Boston Dynamics](${site.url}/brands/boston-dynamics/), [Figure AI](${site.url}/brands/figure-ai/), [1X Technologies](${site.url}/brands/1x/))

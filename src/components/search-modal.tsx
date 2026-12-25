@@ -9,7 +9,7 @@ export type CatalogItemSummary = {
   name: string;
   brand: string;
   brandLabel: string;
-  category: "cleaning-robots" | "smart-home" | "robots" | "pet-robots";
+  category: "cleaning-robots" | "smart-home" | "robots" | "pet-robots" | "ar-vr";
   categoryLabel: string;
   priceEstimate: number | null;
   status: "in_stock" | "preorder" | "unknown";

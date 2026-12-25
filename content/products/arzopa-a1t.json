@@ -1,0 +1,119 @@
+{
+  "slug": "arzopa-a1t",
+  "brand": "arzopa",
+  "category": "monitors",
+  "name": "ARZOPA A1T",
+  "variants": [],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://www.arzopa.com/products/arzopa-a1t-touch-portable-monitor",
+      "title": "ARZOPA A1T — официальная страница ARZOPA (arzopa.com)",
+      "checkedAt": "2026-12-25"
+    }
+  },
+  "facts": [
+    {
+      "text": "Диагональ экрана 15,6″.",
+      "src": "s1"
+    },
+    {
+      "text": "Разрешение Full HD.",
+      "src": "s1"
+    },
+    {
+      "text": "Матрица IPS.",
+      "src": "s1"
+    },
+    {
+      "text": "Охват цветового пространства sRGB — 100 %.",
+      "src": "s1"
+    },
+    {
+      "text": "Сенсорный экран.",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Экран",
+      "label": "Диагональ",
+      "value": "15,6",
+      "unit": "″",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Разрешение",
+      "value": "Full HD (1080p)",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Тип матрицы",
+      "value": "IPS",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Сенсорное управление",
+      "value": "есть",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Цвет",
+      "label": "Охват sRGB",
+      "value": "100",
+      "unit": "%",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "matter": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "thread": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "zigbee": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homekit": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homeAssistant": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "wifi": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": null,
+  "priceSource": null,
+  "priceDate": null,
+  "status": "preorder",
+  "disputes": [],
+  "notes": "Сверено с официальной страницей производителя на 25.12.2026. Яркость, контрастность, порты, вес, комплектацию и объём подсветки не проверили: на доступной части официальной страницы их нет. Частоту обновления тоже не нашли. Цена по запросу: условий закупки у поставщика нет. Розничные цены чужого магазина в каталог не переносим. Официальной поставки и гарантии в России не подтверждено."
+}

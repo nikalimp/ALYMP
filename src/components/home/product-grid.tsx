@@ -9,7 +9,7 @@ export type GridProduct = {
   slug: string;
   name: string;
   brandLabel: string;
-  category: "cleaning-robots" | "smart-home" | "robots" | "pet-robots" | "ar-vr";
+  category: "cleaning-robots" | "smart-home" | "robots" | "pet-robots" | "ar-vr" | "monitors";
   categoryLabel: string;
   status: "in_stock" | "preorder" | "unknown";
   priceEstimate: number | null;

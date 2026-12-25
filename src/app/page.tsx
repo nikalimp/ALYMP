@@ -11,7 +11,7 @@ import { getPosts, formatDate } from "@/lib/posts";
 import { brandName } from "@/lib/brands";
 
 // Главная — витрина в духе apple.com (решение Ника 25.11.2026): белый первый экран, плитки на всю ширину
-// с зазором 12 px. На главной — строго Топ-16 самых сильных флагманов (решение Ника 30.11.2026), все 28 моделей в /catalog/.
+// с зазором 12 px. На главной — строго Топ-16 самых сильных флагманов (решение Ника 30.11.2026), все 41 моделей в /catalog/.
 const FLAGSHIPS = ["roborock-saros-z70", "unitree-go2"];
 const FEATURED = ["dreame-x50-ultra-complete", "aqara-hub-m3", "unitree-g1", "dreame-a2"];
 const REST_TOP = [
@@ -54,10 +54,10 @@ export default function Home() {
 
       <Container className="pb-8 pt-10 text-center sm:pt-14">
         <h1 className="mx-auto max-w-4xl text-[clamp(28px,3.4vw,44px)] font-semibold leading-tight tracking-[-0.03em] text-balance">
-          Дом, который работает сам. <span className="text-muted-foreground">28 флагманских роботов и систем умного дома с гарантией в России.</span>
+          Дом, который работает сам. <span className="text-muted-foreground">41 устройство: роботы и умный дом с гарантией в России, AR/VR и мониторы под заказ.</span>
         </h1>
         <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-          ALYMP собирает технику для умного дома, уборки и работы с роботами. В каталоге можно сравнить флагманские модели, посмотреть их характеристики и подобрать устройства по совместимости. На технику действует гарантия в России.
+          ALYMP собирает технику для умного дома, уборки и работы с роботами. В каталоге можно сравнить флагманские модели, посмотреть их характеристики и подобрать устройства по совместимости. На роботов и умный дом действует гарантия в России. Для AR/VR и мониторов условия гарантии менеджер называет до оплаты.
         </p>
       </Container>
 

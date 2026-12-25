@@ -1,0 +1,133 @@
+{
+  "slug": "meta-quest-3s",
+  "brand": "meta",
+  "category": "ar-vr",
+  "name": "Meta* Quest 3S",
+  "variants": [],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://www.meta.com/quest/quest-3s/",
+      "title": "Meta* Quest 3S — официальная страница (meta.com)",
+      "checkedAt": "2026-12-25"
+    }
+  },
+  "facts": [
+    {
+      "text": "Платформа Qualcomm Snapdragon XR2 Gen 2, 8 ГБ оперативной памяти.",
+      "src": "s1"
+    },
+    {
+      "text": "Разрешение экранов 1832 × 1920 пикселей на каждый глаз, 20 PPD.",
+      "src": "s1"
+    },
+    {
+      "text": "Линзы Френеля с тремя положениями межзрачкового расстояния.",
+      "src": "s1"
+    },
+    {
+      "text": "Частоты обновления 72, 90 и 120 Гц.",
+      "src": "s1"
+    },
+    {
+      "text": "Поле зрения 96° по горизонтали и 90° по вертикали.",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Платформа",
+      "label": "Процессор",
+      "value": "Qualcomm Snapdragon XR2 Gen 2",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Платформа",
+      "label": "Оперативная память",
+      "value": "8",
+      "unit": "ГБ",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Разрешение на глаз",
+      "value": "1832 × 1920",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Плотность",
+      "value": "20 PPD",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Частоты обновления",
+      "value": "72, 90, 120",
+      "unit": "Гц",
+      "src": "s1"
+    },
+    {
+      "group": "Оптика",
+      "label": "Линзы",
+      "value": "линзы Френеля, 3 положения межзрачкового расстояния",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Оптика",
+      "label": "Поле зрения",
+      "value": "96° по горизонтали, 90° по вертикали",
+      "unit": "",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "matter": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "thread": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "zigbee": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homekit": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homeAssistant": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "wifi": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": null,
+  "priceSource": null,
+  "priceDate": null,
+  "status": "preorder",
+  "disputes": [],
+  "notes": "Сверено с официальной страницей производителя на 25.12.2026. Объём встроенной памяти версии, вес и комплектацию не проверили: на доступной части официальной страницы их нет. Версию по памяти уточняет менеджер. Цена по запросу: условий закупки у поставщика нет. Розничные цены чужого магазина в каталог не переносим. Официальной поставки и гарантии в России не подтверждено."
+}

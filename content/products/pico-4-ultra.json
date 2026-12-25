@@ -10,11 +10,6 @@
       "url": "https://www.picoxr.com/global/products/pico4-ultra",
       "title": "PICO 4 Ultra — официальная страница (picoxr.com)",
       "checkedAt": "2026-12-25"
-    },
-    "s2": {
-      "url": "https://portal-shop.com/catalog/vr_ochki/vr_shlemy/3346/",
-      "title": "Portal Shop — карточка Pico 4 Ultra (розничная цена, статус «Под заказ»)",
-      "checkedAt": "2026-12-25"
     }
   },
   "facts": [
@@ -44,36 +39,114 @@
     }
   ],
   "specs": [
-    { "group": "Платформа", "label": "Процессор", "value": "Qualcomm Snapdragon XR2 Gen 2", "unit": "", "src": "s1" },
-    { "group": "Платформа", "label": "Оперативная память", "value": "12", "unit": "ГБ", "src": "s1" },
-    { "group": "Экран", "label": "Разрешение на глаз", "value": "2160 × 2160", "unit": "", "src": "s1" },
-    { "group": "Экран", "label": "Частота обновления", "value": "до 90", "unit": "Гц", "src": "s1" },
-    { "group": "Камеры", "label": "Сквозное видео (цветные камеры)", "value": "2 × 32", "unit": "Мп", "src": "s1" },
-    { "group": "Камеры", "label": "Слежение", "value": "4 камеры окружения и камера глубины iToF", "unit": "", "src": "s1" },
-    { "group": "Связь", "label": "Wi-Fi", "value": "Wi-Fi 7, до 3,0 Гбит/с", "unit": "", "src": "s1" },
-    { "group": "Корпус", "label": "Вес", "value": "около 580", "unit": "г", "src": "s1" }
+    {
+      "group": "Платформа",
+      "label": "Процессор",
+      "value": "Qualcomm Snapdragon XR2 Gen 2",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Платформа",
+      "label": "Оперативная память",
+      "value": "12",
+      "unit": "ГБ",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Разрешение на глаз",
+      "value": "2160 × 2160",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Частота обновления",
+      "value": "до 90",
+      "unit": "Гц",
+      "src": "s1"
+    },
+    {
+      "group": "Камеры",
+      "label": "Сквозное видео (цветные камеры)",
+      "value": "2 × 32",
+      "unit": "Мп",
+      "src": "s1"
+    },
+    {
+      "group": "Камеры",
+      "label": "Слежение",
+      "value": "4 камеры окружения и камера глубины iToF",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Связь",
+      "label": "Wi-Fi",
+      "value": "Wi-Fi 7, до 3,0 Гбит/с",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Корпус",
+      "label": "Вес",
+      "value": "около 580",
+      "unit": "г",
+      "src": "s1"
+    }
   ],
   "compatibility": {
-    "alice": { "v": "unknown", "src": null, "note": "" },
-    "matter": { "v": "unknown", "src": null, "note": "" },
-    "thread": { "v": "unknown", "src": null, "note": "" },
-    "zigbee": { "v": "unknown", "src": null, "note": "" },
-    "homekit": { "v": "unknown", "src": null, "note": "" },
-    "homeAssistant": { "v": "unknown", "src": null, "note": "" },
-    "wifi": { "v": "yes", "src": "s1", "note": "Wi-Fi 7" }
+    "alice": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "matter": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "thread": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "zigbee": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homekit": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homeAssistant": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "wifi": {
+      "v": "yes",
+      "src": "s1",
+      "note": "Wi-Fi 7"
+    }
   },
   "inBox": [],
   "price": null,
-  "priceEstimate": 59990,
-  "priceSource": "Portal Shop (розница, статус «Под заказ»)",
-  "priceDate": "2026-12-25",
+  "priceEstimate": null,
+  "priceSource": null,
+  "priceDate": null,
   "status": "preorder",
   "disputes": [
     {
       "label": "Объём встроенной памяти",
-      "values": ["на официальной странице picoxr.com не указан"],
+      "values": [
+        "на официальной странице picoxr.com не указан"
+      ],
       "comment": "Версию 256 ГБ или 512 ГБ уточняет менеджер у поставщика."
     }
   ],
-  "notes": "Сверено с picoxr.com на 25.12.2026. Ориентир цены 59 990 ₽ — розница одного магазина, estimate: нужны условия закупки у поставщика. Официальной поставки и гарантии PICO в России подтверждения нет. Не нашли на официальной странице: память, комплектацию, поле зрения, ёмкость батареи."
+  "notes": "Сверено с picoxr.com на 25.12.2026. Цена по запросу: условий закупки у поставщика нет, розничные цены чужого магазина не переносим. Официальной поставки и гарантии PICO в России не подтверждено. Не нашли на официальной странице: память, комплектацию, поле зрения, ёмкость батареи."
 }

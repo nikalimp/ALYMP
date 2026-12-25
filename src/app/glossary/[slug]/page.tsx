@@ -108,7 +108,7 @@ export default async function GlossaryTermPage({ params }: { params: Promise<{ s
                 href="/compatibility/"
                 className="mt-5 inline-flex items-center gap-1.5 text-xs font-medium text-brand hover:underline underline-offset-4"
               >
-                <span>Таблица совместимости всех 28 моделей</span>
+                <span>Таблица совместимости всех 41 моделей</span>
                 <ArrowRight className="size-3.5" strokeWidth={1.75} aria-hidden="true" />
               </Link>
             </aside>

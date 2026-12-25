@@ -1,0 +1,119 @@
+{
+  "slug": "arzopa-z3fc",
+  "brand": "arzopa",
+  "category": "monitors",
+  "name": "ARZOPA Z3FC",
+  "variants": [],
+  "announced": null,
+  "sources": {
+    "s1": {
+      "url": "https://www.arzopa.com/products/arzopa-z3fc-16-1-180hz-2560x1440-qhd-portable-gaming-monitor",
+      "title": "ARZOPA Z3FC — официальная страница ARZOPA (arzopa.com)",
+      "checkedAt": "2026-12-25"
+    }
+  },
+  "facts": [
+    {
+      "text": "Диагональ экрана 16,1″.",
+      "src": "s1"
+    },
+    {
+      "text": "Разрешение 2,5K: 2560 × 1440 пикселей (QHD).",
+      "src": "s1"
+    },
+    {
+      "text": "Частота обновления 180 Гц.",
+      "src": "s1"
+    },
+    {
+      "text": "Поддержка адаптивной синхронизации FreeSync.",
+      "src": "s1"
+    },
+    {
+      "text": "Производитель указывает совместимость с PS5 и Steam Deck.",
+      "src": "s1"
+    }
+  ],
+  "specs": [
+    {
+      "group": "Экран",
+      "label": "Диагональ",
+      "value": "16,1",
+      "unit": "″",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Разрешение",
+      "value": "2560 × 1440 (QHD, 2,5K)",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Частота обновления",
+      "value": "180",
+      "unit": "Гц",
+      "src": "s1"
+    },
+    {
+      "group": "Экран",
+      "label": "Адаптивная синхронизация",
+      "value": "FreeSync",
+      "unit": "",
+      "src": "s1"
+    },
+    {
+      "group": "Совместимость",
+      "label": "Заявленные устройства",
+      "value": "PS5, Steam Deck",
+      "unit": "",
+      "src": "s1"
+    }
+  ],
+  "compatibility": {
+    "alice": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "matter": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "thread": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "zigbee": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homekit": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "homeAssistant": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    },
+    "wifi": {
+      "v": "unknown",
+      "src": null,
+      "note": ""
+    }
+  },
+  "inBox": [],
+  "price": null,
+  "priceEstimate": null,
+  "priceSource": null,
+  "priceDate": null,
+  "status": "preorder",
+  "disputes": [],
+  "notes": "Сверено с официальной страницей производителя на 25.12.2026. Яркость, контрастность, порты, вес, комплектацию и объём подсветки не проверили: на доступной части официальной страницы их нет. Цена по запросу: условий закупки у поставщика нет. Розничные цены чужого магазина в каталог не переносим. Официальной поставки и гарантии в России не подтверждено."
+}

@@ -9,6 +9,8 @@ export const brandName: Record<string, string> = {
   ecovacs: "Ecovacs",
   petkit: "PETKIT",
   pico: "PICO",
+  meta: "Meta*",
+  arzopa: "ARZOPA",
   tesla: "Tesla Optimus",
   "boston-dynamics": "Boston Dynamics",
   "figure-ai": "Figure AI",

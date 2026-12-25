@@ -88,7 +88,7 @@ export default function CompareHubPage() {
             В таблицы попадают только характеристики с официальных сайтов Roborock, Dreame и Aqara и актуальные ориентиры цен в РФ. Если производитель указывает параметр со сноской — например, 60 мм для двух ступеней против 42 мм для одиночного порога у Dreame X50 Ultra — мы выносим эту оговорку прямо в строку таблицы.
           </p>
           <p className="mt-3 text-foreground-2">
-            Отдельно можно сверить поддержку Яндекс Алисы, Matter, Thread, Apple Home и Home Assistant сразу по всем 28 устройствам на странице{" "}
+            Отдельно можно сверить поддержку Яндекс Алисы, Matter, Thread, Apple Home и Home Assistant сразу по всем 41 устройствам на странице{" "}
             <Link href="/compatibility/" className="text-brand underline underline-offset-4">матрицы совместимости</Link>.
           </p>
         </Container>

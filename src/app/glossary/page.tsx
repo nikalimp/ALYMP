@@ -88,7 +88,7 @@ export default function GlossaryHubPage() {
               href="/catalog/"
               className="inline-flex min-h-11 items-center rounded-full border border-border-strong bg-background px-6 text-sm font-semibold hover:border-foreground"
             >
-              Каталог 28 флагманов
+              Каталог: 41 устройство
             </Link>
           </div>
         </Container>

@@ -15,6 +15,7 @@ const CATEGORY_META = [
   { id: "smart-home", label: "Умный дом", href: "/catalog/smart-home/", desc: "Хабы, панели, замки, датчики и свет Aqara" },
   { id: "pet-robots", label: "Роботы для питомцев", href: "/catalog/pet-robots/", desc: "AI-лоток, умная кормушка и сушка PETKIT" },
   { id: "ar-vr", label: "AR/VR", href: "/catalog/ar-vr/", desc: "Шлемы виртуальной и смешанной реальности" },
+  { id: "monitors", label: "Мониторы", href: "/catalog/monitors/", desc: "Портативные мониторы ARZOPA" },
   { id: "robots", label: "Роботы Unitree", href: "/catalog/robots/", desc: "Бионические и гуманоидные роботы" },
 ] as const;
 

@@ -6,8 +6,14 @@
   "tagline": "Автономный шлем на платформе Qualcomm Snapdragon XR2 Gen 2 с 8 ГБ оперативной памяти, экранами 1832 × 1920 на глаз, линзами Френеля и частотами до 120 Гц.",
   "answer": "Meta* Quest 3S — автономный VR-шлем смешанной реальности. Автономный шлем на платформе Qualcomm Snapdragon XR2 Gen 2 с 8 ГБ оперативной памяти, экранами 1832 × 1920 на глаз, линзами Френеля и частотами до 120 Гц. Цена по запросу, поставка под заказ. Официальной поставки и гарантии производителя в России мы не подтвердили, поэтому условия менеджер называет до оплаты.",
   "hero": {
-    "alt": "Meta* Quest 3S",
-    "dark": false
+    "alt": "Meta* Quest 3S: VR-шлем спереди, белый корпус с двумя блоками камер",
+    "dark": false,
+    "image": "/media/products/meta-quest-3s/hero.webp",
+    "width": 800,
+    "height": 600,
+    "fit": "contain",
+    "credit": "Фото: Meta*",
+    "source": "https://about.fb.com/news/2024/09/meta-quest-3s-our-most-affordable-mixed-reality-headset/"
   },
   "keyNumbers": [
     {

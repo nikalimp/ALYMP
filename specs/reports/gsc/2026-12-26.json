@@ -1,0 +1,8510 @@
+{
+ "site": "sc-domain:alymp.ru",
+ "generated": "2026-12-26T10:57:27.159Z",
+ "period": {
+  "current": [
+   "2026-11-26",
+   "2026-12-23"
+  ],
+  "previous": [
+   "2026-10-29",
+   "2026-11-25"
+  ]
+ },
+ "totals": {
+  "current": {
+   "clicks": 40,
+   "impressions": 2978,
+   "ctr": 1.34,
+   "position": 15.1
+  },
+  "previous": {
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  }
+ },
+ "daily": [
+  {
+   "date": "2026-11-26",
+   "clicks": 0,
+   "impressions": 20,
+   "ctr": 0,
+   "position": 16.5
+  },
+  {
+   "date": "2026-11-27",
+   "clicks": 1,
+   "impressions": 80,
+   "ctr": 1.25,
+   "position": 16.2
+  },
+  {
+   "date": "2026-11-28",
+   "clicks": 2,
+   "impressions": 120,
+   "ctr": 1.67,
+   "position": 13.8
+  },
+  {
+   "date": "2026-11-29",
+   "clicks": 1,
+   "impressions": 133,
+   "ctr": 0.75,
+   "position": 13.8
+  },
+  {
+   "date": "2026-11-30",
+   "clicks": 2,
+   "impressions": 121,
+   "ctr": 1.65,
+   "position": 13.2
+  },
+  {
+   "date": "2026-12-01",
+   "clicks": 2,
+   "impressions": 156,
+   "ctr": 1.28,
+   "position": 16.7
+  },
+  {
+   "date": "2026-12-02",
+   "clicks": 5,
+   "impressions": 176,
+   "ctr": 2.84,
+   "position": 18.3
+  },
+  {
+   "date": "2026-12-03",
+   "clicks": 1,
+   "impressions": 133,
+   "ctr": 0.75,
+   "position": 18.1
+  },
+  {
+   "date": "2026-12-04",
+   "clicks": 1,
+   "impressions": 91,
+   "ctr": 1.1,
+   "position": 13.1
+  },
+  {
+   "date": "2026-12-05",
+   "clicks": 1,
+   "impressions": 73,
+   "ctr": 1.37,
+   "position": 19
+  },
+  {
+   "date": "2026-12-06",
+   "clicks": 1,
+   "impressions": 119,
+   "ctr": 0.84,
+   "position": 17.2
+  },
+  {
+   "date": "2026-12-07",
+   "clicks": 2,
+   "impressions": 94,
+   "ctr": 2.13,
+   "position": 15.5
+  },
+  {
+   "date": "2026-12-08",
+   "clicks": 1,
+   "impressions": 90,
+   "ctr": 1.11,
+   "position": 17.9
+  },
+  {
+   "date": "2026-12-09",
+   "clicks": 0,
+   "impressions": 87,
+   "ctr": 0,
+   "position": 24.8
+  },
+  {
+   "date": "2026-12-10",
+   "clicks": 0,
+   "impressions": 59,
+   "ctr": 0,
+   "position": 21.5
+  },
+  {
+   "date": "2026-12-11",
+   "clicks": 6,
+   "impressions": 103,
+   "ctr": 5.83,
+   "position": 16
+  },
+  {
+   "date": "2026-12-12",
+   "clicks": 5,
+   "impressions": 111,
+   "ctr": 4.5,
+   "position": 9.9
+  },
+  {
+   "date": "2026-12-13",
+   "clicks": 4,
+   "impressions": 119,
+   "ctr": 3.36,
+   "position": 16.3
+  },
+  {
+   "date": "2026-12-14",
+   "clicks": 0,
+   "impressions": 25,
+   "ctr": 0,
+   "position": 15
+  },
+  {
+   "date": "2026-12-15",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "date": "2026-12-16",
+   "clicks": 1,
+   "impressions": 57,
+   "ctr": 1.75,
+   "position": 14.8
+  },
+  {
+   "date": "2026-12-17",
+   "clicks": 1,
+   "impressions": 106,
+   "ctr": 0.94,
+   "position": 16.4
+  },
+  {
+   "date": "2026-12-18",
+   "clicks": 1,
+   "impressions": 83,
+   "ctr": 1.2,
+   "position": 14.7
+  },
+  {
+   "date": "2026-12-19",
+   "clicks": 1,
+   "impressions": 422,
+   "ctr": 0.24,
+   "position": 8.5
+  },
+  {
+   "date": "2026-12-20",
+   "clicks": 0,
+   "impressions": 86,
+   "ctr": 0,
+   "position": 12.9
+  },
+  {
+   "date": "2026-12-21",
+   "clicks": 0,
+   "impressions": 116,
+   "ctr": 0,
+   "position": 17.9
+  },
+  {
+   "date": "2026-12-22",
+   "clicks": 1,
+   "impressions": 92,
+   "ctr": 1.09,
+   "position": 18.7
+  },
+  {
+   "date": "2026-12-23",
+   "clicks": 0,
+   "impressions": 104,
+   "ctr": 0,
+   "position": 16
+  }
+ ],
+ "pages": [
+  {
+   "key": "https://alymp.ru/products/aqara-fp400/",
+   "clicks": 19,
+   "impressions": 209,
+   "ctr": 9.09,
+   "position": 5.4,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/compatibility/",
+   "clicks": 3,
+   "impressions": 115,
+   "ctr": 2.61,
+   "position": 7.5,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/gyroscope-navigation/",
+   "clicks": 2,
+   "impressions": 45,
+   "ctr": 4.44,
+   "position": 8.8,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/products/smart-sunrise-kit/",
+   "clicks": 2,
+   "impressions": 5,
+   "ctr": 40,
+   "position": 5.4,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/blog/how-to-choose-robot-vacuum-2026-pets/",
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 20,
+   "position": 10.4,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/catalog/",
+   "clicks": 1,
+   "impressions": 3,
+   "ctr": 33.33,
+   "position": 5.3,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/compare/aqara-fp400-vs-fp2/",
+   "clicks": 1,
+   "impressions": 12,
+   "ctr": 8.33,
+   "position": 15.4,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/compare/aqara-u200-vs-u300/",
+   "clicks": 1,
+   "impressions": 7,
+   "ctr": 14.29,
+   "position": 6.7,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/compare/roborock-qrevo-curv-2-flow-vs-dreame-l50-ultra/",
+   "clicks": 1,
+   "impressions": 44,
+   "ctr": 2.27,
+   "position": 5.7,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/apple-home-key/",
+   "clicks": 1,
+   "impressions": 65,
+   "ctr": 1.54,
+   "position": 14,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/home-assistant/",
+   "clicks": 1,
+   "impressions": 254,
+   "ctr": 0.39,
+   "position": 40.3,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/ip-rating/",
+   "clicks": 1,
+   "impressions": 381,
+   "ctr": 0.26,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/mmwave/",
+   "clicks": 1,
+   "impressions": 92,
+   "ctr": 1.09,
+   "position": 6.9,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/pir-sensor/",
+   "clicks": 1,
+   "impressions": 72,
+   "ctr": 1.39,
+   "position": 17.6,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/presence-sensor/",
+   "clicks": 1,
+   "impressions": 53,
+   "ctr": 1.89,
+   "position": 16.1,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/room-map/",
+   "clicks": 1,
+   "impressions": 43,
+   "ctr": 2.33,
+   "position": 9.5,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/wall-control-panel/",
+   "clicks": 1,
+   "impressions": 34,
+   "ctr": 2.94,
+   "position": 12.6,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/news/dreame-x50-ultra-proleap-6cm/",
+   "clicks": 1,
+   "impressions": 20,
+   "ctr": 5,
+   "position": 10.4,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/about/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 3.7,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/blog/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 16.3,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/blog/how-to-choose-smart-door-lock/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 15,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/blog/how-to-choose-window-cleaning-robot-2026/",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 30.8,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/blog/mmwave-presence-sensor-vs-pir/",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 5.3,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/blog/robot-vacuum-with-self-emptying-station/",
+   "clicks": 0,
+   "impressions": 27,
+   "ctr": 0,
+   "position": 22.8,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/blog/smart-home-alice-zigbee-matter-hub/",
+   "clicks": 0,
+   "impressions": 50,
+   "ctr": 0,
+   "position": 14.8,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/blog/smart-home-from-scratch-first-devices/",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 25.6,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/brands/dreame/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 41.8,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/brands/figure-ai/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/brands/unitree/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 40.6,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/catalog/cleaning-robots/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 15,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/catalog/robots/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 31.3,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/catalog/smart-home/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 19.5,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/compare/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 5.3,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/compare/dreame-l50-ultra-vs-x50-ultra/",
+   "clicks": 0,
+   "impressions": 144,
+   "ctr": 0,
+   "position": 6.2,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/compare/roborock-saros-z70-vs-dreame-x50-ultra/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/contacts/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 7.4,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/bluetooth-le/",
+   "clicks": 0,
+   "impressions": 27,
+   "ctr": 0,
+   "position": 13.5,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/cloud-control/",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 42.9,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/contact-sensor/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 44.3,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/detection-zone/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 8.1,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/docking-station/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 8.1,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/dustbin/",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 8.9,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/homekit/",
+   "clicks": 0,
+   "impressions": 70,
+   "ctr": 0,
+   "position": 19.4,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/humanoid-robot/",
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 71.2,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/lever-smart-lock/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/lidar/",
+   "clicks": 0,
+   "impressions": 72,
+   "ctr": 0,
+   "position": 19.3,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/light-sensor/",
+   "clicks": 0,
+   "impressions": 16,
+   "ctr": 0,
+   "position": 10.8,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/local-automation/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 12.9,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/lock-biometrics/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/matter-bridge/",
+   "clicks": 0,
+   "impressions": 52,
+   "ctr": 0,
+   "position": 7.7,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/matter-over-thread/",
+   "clicks": 0,
+   "impressions": 55,
+   "ctr": 0,
+   "position": 7.9,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/matter/",
+   "clicks": 0,
+   "impressions": 25,
+   "ctr": 0,
+   "position": 23.1,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/mesh-network/",
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 31.6,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/no-go-zone/",
+   "clicks": 0,
+   "impressions": 16,
+   "ctr": 0,
+   "position": 15.1,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/poe/",
+   "clicks": 0,
+   "impressions": 22,
+   "ctr": 0,
+   "position": 59.3,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/quadruped-robot/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 29.2,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/robotic-arm/",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 12.5,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/roller-brush/",
+   "clicks": 0,
+   "impressions": 26,
+   "ctr": 0,
+   "position": 6.1,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/scene/",
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 20.4,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/scheduled-automation/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/slam/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 22.3,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/smart-home-hub/",
+   "clicks": 0,
+   "impressions": 46,
+   "ctr": 0,
+   "position": 15.2,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/smart-home-scenario/",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 47.9,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/smart-home-wifi/",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 8.4,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/smart-lock/",
+   "clicks": 0,
+   "impressions": 135,
+   "ctr": 0,
+   "position": 7.2,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/suction-pascal/",
+   "clicks": 0,
+   "impressions": 95,
+   "ctr": 0,
+   "position": 8.3,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/thread-border-router/",
+   "clicks": 0,
+   "impressions": 30,
+   "ctr": 0,
+   "position": 8.3,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/thread/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 8.8,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/threshold-crossing/",
+   "clicks": 0,
+   "impressions": 33,
+   "ctr": 0,
+   "position": 21.8,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/virtual-wall/",
+   "clicks": 0,
+   "impressions": 23,
+   "ctr": 0,
+   "position": 9.9,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/voice-assistant/",
+   "clicks": 0,
+   "impressions": 24,
+   "ctr": 0,
+   "position": 22.2,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/vslam/",
+   "clicks": 0,
+   "impressions": 123,
+   "ctr": 0,
+   "position": 6.7,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/wet-mopping/",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 7.9,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/glossary/zigbee/",
+   "clicks": 0,
+   "impressions": 28,
+   "ctr": 0,
+   "position": 38.1,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/how-to-order/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 2.7,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/news/aqara-camera-hub-g5-pro-poe-wifi/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 17.6,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/news/aqara-fp400-thread-zigbee-mmwave/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 18.4,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/news/aqara-panel-hub-s1-plus-wall-center/",
+   "clicks": 0,
+   "impressions": 25,
+   "ctr": 0,
+   "position": 8.6,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/news/aqara-smart-locks-u200-u300-thread/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 14,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/news/ecovacs-winbot-w3-omni-station/",
+   "clicks": 0,
+   "impressions": 28,
+   "ctr": 0,
+   "position": 12.1,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/news/roborock-saros-z70-omnigrip-arm/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 12.5,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/news/unitree-g1-serial-humanoid-platform/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 38,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/products/aqara-camera-hub-g5-pro/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 70.3,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/products/aqara-hub-m3/",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 30.2,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/products/aqara-panel-hub-s1-plus/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 43.4,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/products/aqara-smart-lock-u200/",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 26.1,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/products/dreame-x50-ultra-complete/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 6.3,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/products/roborock-qrevo-curv-2-flow/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23.5,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/products/roborock-saros-10/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 20.7,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/products/roborock-saros-z70/",
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 21.6,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/products/unitree-g1/",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 26.3,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/products/unitree-go2/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 31.8,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/scenarios/keyless-home/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/scenarios/pet-friendly-cleaning/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3.5,
+   "prev": null
+  },
+  {
+   "key": "https://alymp.ru/scenarios/smart-sunrise/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  }
+ ],
+ "pages90": [
+  {
+   "page": "https://alymp.ru/products/aqara-fp400/",
+   "clicks": 19,
+   "impressions": 209,
+   "ctr": 9.09,
+   "position": 5.4
+  },
+  {
+   "page": "https://alymp.ru/compatibility/",
+   "clicks": 3,
+   "impressions": 115,
+   "ctr": 2.61,
+   "position": 7.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/gyroscope-navigation/",
+   "clicks": 2,
+   "impressions": 45,
+   "ctr": 4.44,
+   "position": 8.8
+  },
+  {
+   "page": "https://alymp.ru/products/smart-sunrise-kit/",
+   "clicks": 2,
+   "impressions": 5,
+   "ctr": 40,
+   "position": 5.4
+  },
+  {
+   "page": "https://alymp.ru/blog/how-to-choose-robot-vacuum-2026-pets/",
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 20,
+   "position": 10.4
+  },
+  {
+   "page": "https://alymp.ru/catalog/",
+   "clicks": 1,
+   "impressions": 3,
+   "ctr": 33.33,
+   "position": 5.3
+  },
+  {
+   "page": "https://alymp.ru/compare/aqara-fp400-vs-fp2/",
+   "clicks": 1,
+   "impressions": 12,
+   "ctr": 8.33,
+   "position": 15.4
+  },
+  {
+   "page": "https://alymp.ru/compare/aqara-u200-vs-u300/",
+   "clicks": 1,
+   "impressions": 7,
+   "ctr": 14.29,
+   "position": 6.7
+  },
+  {
+   "page": "https://alymp.ru/compare/roborock-qrevo-curv-2-flow-vs-dreame-l50-ultra/",
+   "clicks": 1,
+   "impressions": 44,
+   "ctr": 2.27,
+   "position": 5.7
+  },
+  {
+   "page": "https://alymp.ru/glossary/apple-home-key/",
+   "clicks": 1,
+   "impressions": 65,
+   "ctr": 1.54,
+   "position": 14
+  },
+  {
+   "page": "https://alymp.ru/glossary/home-assistant/",
+   "clicks": 1,
+   "impressions": 254,
+   "ctr": 0.39,
+   "position": 40.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "clicks": 1,
+   "impressions": 381,
+   "ctr": 0.26,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/mmwave/",
+   "clicks": 1,
+   "impressions": 92,
+   "ctr": 1.09,
+   "position": 6.9
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "clicks": 1,
+   "impressions": 72,
+   "ctr": 1.39,
+   "position": 17.6
+  },
+  {
+   "page": "https://alymp.ru/glossary/presence-sensor/",
+   "clicks": 1,
+   "impressions": 53,
+   "ctr": 1.89,
+   "position": 16.1
+  },
+  {
+   "page": "https://alymp.ru/glossary/room-map/",
+   "clicks": 1,
+   "impressions": 43,
+   "ctr": 2.33,
+   "position": 9.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/wall-control-panel/",
+   "clicks": 1,
+   "impressions": 34,
+   "ctr": 2.94,
+   "position": 12.6
+  },
+  {
+   "page": "https://alymp.ru/news/dreame-x50-ultra-proleap-6cm/",
+   "clicks": 1,
+   "impressions": 20,
+   "ctr": 5,
+   "position": 10.4
+  },
+  {
+   "page": "https://alymp.ru/about/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 3.7
+  },
+  {
+   "page": "https://alymp.ru/blog/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 16.3
+  },
+  {
+   "page": "https://alymp.ru/blog/how-to-choose-smart-door-lock/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 15
+  },
+  {
+   "page": "https://alymp.ru/blog/how-to-choose-window-cleaning-robot-2026/",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 30.8
+  },
+  {
+   "page": "https://alymp.ru/blog/mmwave-presence-sensor-vs-pir/",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 5.3
+  },
+  {
+   "page": "https://alymp.ru/blog/robot-vacuum-with-self-emptying-station/",
+   "clicks": 0,
+   "impressions": 27,
+   "ctr": 0,
+   "position": 22.8
+  },
+  {
+   "page": "https://alymp.ru/blog/smart-home-alice-zigbee-matter-hub/",
+   "clicks": 0,
+   "impressions": 50,
+   "ctr": 0,
+   "position": 14.8
+  },
+  {
+   "page": "https://alymp.ru/blog/smart-home-from-scratch-first-devices/",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 25.6
+  },
+  {
+   "page": "https://alymp.ru/brands/dreame/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 41.8
+  },
+  {
+   "page": "https://alymp.ru/brands/figure-ai/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/brands/unitree/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 40.6
+  },
+  {
+   "page": "https://alymp.ru/catalog/cleaning-robots/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 15
+  },
+  {
+   "page": "https://alymp.ru/catalog/robots/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 31.3
+  },
+  {
+   "page": "https://alymp.ru/catalog/smart-home/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 19.5
+  },
+  {
+   "page": "https://alymp.ru/compare/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 5.3
+  },
+  {
+   "page": "https://alymp.ru/compare/dreame-l50-ultra-vs-x50-ultra/",
+   "clicks": 0,
+   "impressions": 144,
+   "ctr": 0,
+   "position": 6.2
+  },
+  {
+   "page": "https://alymp.ru/compare/roborock-saros-z70-vs-dreame-x50-ultra/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/contacts/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 7.4
+  },
+  {
+   "page": "https://alymp.ru/glossary/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "page": "https://alymp.ru/glossary/bluetooth-le/",
+   "clicks": 0,
+   "impressions": 27,
+   "ctr": 0,
+   "position": 13.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/cloud-control/",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 42.9
+  },
+  {
+   "page": "https://alymp.ru/glossary/contact-sensor/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 44.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/detection-zone/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 8.1
+  },
+  {
+   "page": "https://alymp.ru/glossary/docking-station/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 8.1
+  },
+  {
+   "page": "https://alymp.ru/glossary/dustbin/",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 8.9
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "clicks": 0,
+   "impressions": 70,
+   "ctr": 0,
+   "position": 19.4
+  },
+  {
+   "page": "https://alymp.ru/glossary/humanoid-robot/",
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 71.2
+  },
+  {
+   "page": "https://alymp.ru/glossary/lever-smart-lock/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "clicks": 0,
+   "impressions": 72,
+   "ctr": 0,
+   "position": 19.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/light-sensor/",
+   "clicks": 0,
+   "impressions": 16,
+   "ctr": 0,
+   "position": 10.8
+  },
+  {
+   "page": "https://alymp.ru/glossary/local-automation/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 12.9
+  },
+  {
+   "page": "https://alymp.ru/glossary/lock-biometrics/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter-bridge/",
+   "clicks": 0,
+   "impressions": 52,
+   "ctr": 0,
+   "position": 7.7
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter-over-thread/",
+   "clicks": 0,
+   "impressions": 55,
+   "ctr": 0,
+   "position": 7.9
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter/",
+   "clicks": 0,
+   "impressions": 25,
+   "ctr": 0,
+   "position": 23.1
+  },
+  {
+   "page": "https://alymp.ru/glossary/mesh-network/",
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 31.6
+  },
+  {
+   "page": "https://alymp.ru/glossary/no-go-zone/",
+   "clicks": 0,
+   "impressions": 16,
+   "ctr": 0,
+   "position": 15.1
+  },
+  {
+   "page": "https://alymp.ru/glossary/poe/",
+   "clicks": 0,
+   "impressions": 22,
+   "ctr": 0,
+   "position": 59.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/quadruped-robot/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 29.2
+  },
+  {
+   "page": "https://alymp.ru/glossary/robotic-arm/",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 12.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/roller-brush/",
+   "clicks": 0,
+   "impressions": 26,
+   "ctr": 0,
+   "position": 6.1
+  },
+  {
+   "page": "https://alymp.ru/glossary/scene/",
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 20.4
+  },
+  {
+   "page": "https://alymp.ru/glossary/scheduled-automation/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/slam/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 22.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-hub/",
+   "clicks": 0,
+   "impressions": 46,
+   "ctr": 0,
+   "position": 15.2
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-scenario/",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 47.9
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-wifi/",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 8.4
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-lock/",
+   "clicks": 0,
+   "impressions": 135,
+   "ctr": 0,
+   "position": 7.2
+  },
+  {
+   "page": "https://alymp.ru/glossary/suction-pascal/",
+   "clicks": 0,
+   "impressions": 95,
+   "ctr": 0,
+   "position": 8.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/thread-border-router/",
+   "clicks": 0,
+   "impressions": 30,
+   "ctr": 0,
+   "position": 8.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/thread/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 8.8
+  },
+  {
+   "page": "https://alymp.ru/glossary/threshold-crossing/",
+   "clicks": 0,
+   "impressions": 33,
+   "ctr": 0,
+   "position": 21.8
+  },
+  {
+   "page": "https://alymp.ru/glossary/virtual-wall/",
+   "clicks": 0,
+   "impressions": 23,
+   "ctr": 0,
+   "position": 9.9
+  },
+  {
+   "page": "https://alymp.ru/glossary/voice-assistant/",
+   "clicks": 0,
+   "impressions": 24,
+   "ctr": 0,
+   "position": 22.2
+  },
+  {
+   "page": "https://alymp.ru/glossary/vslam/",
+   "clicks": 0,
+   "impressions": 123,
+   "ctr": 0,
+   "position": 6.7
+  },
+  {
+   "page": "https://alymp.ru/glossary/wet-mopping/",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 7.9
+  },
+  {
+   "page": "https://alymp.ru/glossary/zigbee/",
+   "clicks": 0,
+   "impressions": 28,
+   "ctr": 0,
+   "position": 38.1
+  },
+  {
+   "page": "https://alymp.ru/how-to-order/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 2.7
+  },
+  {
+   "page": "https://alymp.ru/news/aqara-camera-hub-g5-pro-poe-wifi/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 17.6
+  },
+  {
+   "page": "https://alymp.ru/news/aqara-fp400-thread-zigbee-mmwave/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 18.4
+  },
+  {
+   "page": "https://alymp.ru/news/aqara-panel-hub-s1-plus-wall-center/",
+   "clicks": 0,
+   "impressions": 25,
+   "ctr": 0,
+   "position": 8.6
+  },
+  {
+   "page": "https://alymp.ru/news/aqara-smart-locks-u200-u300-thread/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "page": "https://alymp.ru/news/ecovacs-winbot-w3-omni-station/",
+   "clicks": 0,
+   "impressions": 28,
+   "ctr": 0,
+   "position": 12.1
+  },
+  {
+   "page": "https://alymp.ru/news/roborock-saros-z70-omnigrip-arm/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 12.5
+  },
+  {
+   "page": "https://alymp.ru/news/unitree-g1-serial-humanoid-platform/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 38
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-camera-hub-g5-pro/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 70.3
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-hub-m3/",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 30.2
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-panel-hub-s1-plus/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 43.4
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-smart-lock-u200/",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 26.1
+  },
+  {
+   "page": "https://alymp.ru/products/dreame-x50-ultra-complete/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 6.3
+  },
+  {
+   "page": "https://alymp.ru/products/roborock-qrevo-curv-2-flow/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23.5
+  },
+  {
+   "page": "https://alymp.ru/products/roborock-saros-10/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 20.7
+  },
+  {
+   "page": "https://alymp.ru/products/roborock-saros-z70/",
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 21.6
+  },
+  {
+   "page": "https://alymp.ru/products/unitree-g1/",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 26.3
+  },
+  {
+   "page": "https://alymp.ru/products/unitree-go2/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 31.8
+  },
+  {
+   "page": "https://alymp.ru/scenarios/keyless-home/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/scenarios/pet-friendly-cleaning/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3.5
+  },
+  {
+   "page": "https://alymp.ru/scenarios/smart-sunrise/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8
+  }
+ ],
+ "pagesLost": [],
+ "queries": [
+  {
+   "key": "aqara fp400 купить",
+   "clicks": 5,
+   "impressions": 32,
+   "ctr": 15.63,
+   "position": 2.1,
+   "prev": null
+  },
+  {
+   "key": "aqara spatial multi-sensor fp400",
+   "clicks": 3,
+   "impressions": 36,
+   "ctr": 8.33,
+   "position": 3.4,
+   "prev": null
+  },
+  {
+   "key": "роботы пылесосы совместимые с системой эпл хом",
+   "clicks": 3,
+   "impressions": 3,
+   "ctr": 100,
+   "position": 4,
+   "prev": null
+  },
+  {
+   "key": "aqara fp400",
+   "clicks": 2,
+   "impressions": 42,
+   "ctr": 4.76,
+   "position": 7.4,
+   "prev": null
+  },
+  {
+   "key": "датчик присутствия",
+   "clicks": 1,
+   "impressions": 16,
+   "ctr": 6.25,
+   "position": 21.3,
+   "prev": null
+  },
+  {
+   "key": "робот пылесос карта помещения",
+   "clicks": 1,
+   "impressions": 1,
+   "ctr": 100,
+   "position": 14,
+   "prev": null
+  },
+  {
+   "key": "\"slam, simultanious localization and mapping reprezinta o clasa de algoritmi\" or \"in timpul functionarii sunt indeplinite 3 functii: agentul trebuie sa\" or \"creeze o harta, sa isi cunoasca la orice moment de\"",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4,
+   "prev": null
+  },
+  {
+   "key": "agara fp400",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "alymp",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "apple home",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 10.4,
+   "prev": null
+  },
+  {
+   "key": "apple home functions",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 72,
+   "prev": null
+  },
+  {
+   "key": "apple home key",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 8.9,
+   "prev": null
+  },
+  {
+   "key": "apple home key express mode",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46,
+   "prev": null
+  },
+  {
+   "key": "apple homekit",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 25.3,
+   "prev": null
+  },
+  {
+   "key": "apple homekit key",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 24,
+   "prev": null
+  },
+  {
+   "key": "apple homekit устройства",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 30,
+   "prev": null
+  },
+  {
+   "key": "apple homev",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "apple умный дом",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 66.7,
+   "prev": null
+  },
+  {
+   "key": "aqara air quality monitor panel s1",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 39,
+   "prev": null
+  },
+  {
+   "key": "aqara fp 400",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1,
+   "prev": null
+  },
+  {
+   "key": "aqara fp2 mmwave",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 78,
+   "prev": null
+  },
+  {
+   "key": "aqara fp2 vs fp400",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 28,
+   "prev": null
+  },
+  {
+   "key": "aqara fp400 home assistant",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 8.7,
+   "prev": null
+  },
+  {
+   "key": "aqara fp400 vs fp2",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3,
+   "prev": null
+  },
+  {
+   "key": "aqara g5 pro",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20,
+   "prev": null
+  },
+  {
+   "key": "aqara hub zhwg11lm",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64,
+   "prev": null
+  },
+  {
+   "key": "aqara m3",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 30,
+   "prev": null
+  },
+  {
+   "key": "aqara panel hub",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "aqara presence sensor fp400",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2,
+   "prev": null
+  },
+  {
+   "key": "aqara s1 plus",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 18.9,
+   "prev": null
+  },
+  {
+   "key": "aqara smart lock u200 lite black",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 65,
+   "prev": null
+  },
+  {
+   "key": "aqara smart panel s1 plus",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 84,
+   "prev": null
+  },
+  {
+   "key": "aqara u200",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 36.7,
+   "prev": null
+  },
+  {
+   "key": "aquara fp400",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "assistant siri",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22,
+   "prev": null
+  },
+  {
+   "key": "biometric scanner",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "ble",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "bluetooth le",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "bluetooth le что это",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 10.7,
+   "prev": null
+  },
+  {
+   "key": "bluetoothle",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 33,
+   "prev": null
+  },
+  {
+   "key": "camera hub g5 pro",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "camera hub g5 pro poe",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 66,
+   "prev": null
+  },
+  {
+   "key": "dac vs motion sensor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1,
+   "prev": null
+  },
+  {
+   "key": "detection zone",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2,
+   "prev": null
+  },
+  {
+   "key": "door contact",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60,
+   "prev": null
+  },
+  {
+   "key": "dreame",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28,
+   "prev": null
+  },
+  {
+   "key": "dreame l50 ultra vs x50 ultra",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "dreame l50 vs x50",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "dreame l50 и x50 сравнение",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4,
+   "prev": null
+  },
+  {
+   "key": "dreame pro leap",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "dreame proleap",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4,
+   "prev": null
+  },
+  {
+   "key": "dreame x50 ultra complete vs l50 ultra",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "dreame x50 ultra vs dreame l50 pro ultra",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "dreame x50 ultra vs dreame l50 ultra",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "dreame x50 vs l50",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 3.7,
+   "prev": null
+  },
+  {
+   "key": "dreame что за бренд",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47,
+   "prev": null
+  },
+  {
+   "key": "ecovac w3 omni",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "ecovacs w3",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "ecovacs winbot w 3 omni",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "ecovacs winbot w3",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36,
+   "prev": null
+  },
+  {
+   "key": "ecovacs winbot w3 omni",
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 11.7,
+   "prev": null
+  },
+  {
+   "key": "ecovacs winbot w3 omni:",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "fp400",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 6.8,
+   "prev": null
+  },
+  {
+   "key": "fp400 aqara",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "garage door opener vs docking station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "genepro g1",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 95,
+   "prev": null
+  },
+  {
+   "key": "home assistance",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27,
+   "prev": null
+  },
+  {
+   "key": "home assistant",
+   "clicks": 0,
+   "impressions": 221,
+   "ctr": 0,
+   "position": 44,
+   "prev": null
+  },
+  {
+   "key": "home assistant что это",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 40,
+   "prev": null
+  },
+  {
+   "key": "home key",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 8.3,
+   "prev": null
+  },
+  {
+   "key": "home key iphone",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 70.7,
+   "prev": null
+  },
+  {
+   "key": "home kit",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "home kit это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "homekit",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 11.2,
+   "prev": null
+  },
+  {
+   "key": "homekit устройства",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 47,
+   "prev": null
+  },
+  {
+   "key": "homekit это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "human presence sensor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 56,
+   "prev": null
+  },
+  {
+   "key": "indice de protection",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "ios home",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20,
+   "prev": null
+  },
+  {
+   "key": "ip 24 степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2,
+   "prev": null
+  },
+  {
+   "key": "ip 40",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "ip 44 влагозащищенность",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "ip 64",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 90,
+   "prev": null
+  },
+  {
+   "key": "ip 66 расшифровка степень защиты",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 7.3,
+   "prev": null
+  },
+  {
+   "key": "ip 68 расшифровка степень защиты",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "ip rating",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "ip rating system",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1,
+   "prev": null
+  },
+  {
+   "key": "ip защита расшифровка таблица",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "ip класс защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "ip степени защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "ip степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "ip20 степень защиты расшифровка",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "ip21",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 8.7,
+   "prev": null
+  },
+  {
+   "key": "ip21 степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 100,
+   "prev": null
+  },
+  {
+   "key": "ip24",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "ip40",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "ip40 степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3,
+   "prev": null
+  },
+  {
+   "key": "ip40 степень защиты расшифровка",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "ip40 это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "ip41",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "ip50 степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4,
+   "prev": null
+  },
+  {
+   "key": "ip54 степень защиты расшифровка",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 12,
+   "prev": null
+  },
+  {
+   "key": "ip55",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "ip55 степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "ip55 это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "ip56 степень защиты расшифровка",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "ip6 степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "ip63 степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "ip64 степень защиты",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 71.3,
+   "prev": null
+  },
+  {
+   "key": "ip65",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9.5,
+   "prev": null
+  },
+  {
+   "key": "ip65 ip68",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "ip65 vs ipx4",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "ip66",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4,
+   "prev": null
+  },
+  {
+   "key": "ip66 защита",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "ip66 степень защиты расшифровка",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20,
+   "prev": null
+  },
+  {
+   "key": "ip68 степень защиты расшифровка",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "iphone home key",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60,
+   "prev": null
+  },
+  {
+   "key": "ipx rating chart",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 95,
+   "prev": null
+  },
+  {
+   "key": "ipx4 ipx5",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46,
+   "prev": null
+  },
+  {
+   "key": "ipx4 степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43,
+   "prev": null
+  },
+  {
+   "key": "l50 ultra и x50 ultra сравнение dreame",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4,
+   "prev": null
+  },
+  {
+   "key": "lidar",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 99,
+   "prev": null
+  },
+  {
+   "key": "lidar sensor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "lidar как работает",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18,
+   "prev": null
+  },
+  {
+   "key": "lidar что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22,
+   "prev": null
+  },
+  {
+   "key": "lidater",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 75,
+   "prev": null
+  },
+  {
+   "key": "light sensor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "local home automation",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "lyssensor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "m3 home assistant",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50,
+   "prev": null
+  },
+  {
+   "key": "matter",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 100,
+   "prev": null
+  },
+  {
+   "key": "matter balance online",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "matter bride online",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "matter bridge",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 8.3,
+   "prev": null
+  },
+  {
+   "key": "matter hose online",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "matter logo",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51,
+   "prev": null
+  },
+  {
+   "key": "matter over bridge",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "matter over thread",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 8.9,
+   "prev": null
+  },
+  {
+   "key": "matter over thread relais",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 33,
+   "prev": null
+  },
+  {
+   "key": "matter over thread что это",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 7.6,
+   "prev": null
+  },
+  {
+   "key": "matter sandbar online",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "matter thread",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "matter алиса",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "matter-over-thread",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "matter/thread",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "matterbridge",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "mesh network",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 77,
+   "prev": null
+  },
+  {
+   "key": "mesh networking",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 3.8,
+   "prev": null
+  },
+  {
+   "key": "mesh архитектура",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 23.5,
+   "prev": null
+  },
+  {
+   "key": "mesh сети",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38,
+   "prev": null
+  },
+  {
+   "key": "mesh сеть",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 81,
+   "prev": null
+  },
+  {
+   "key": "mesh сеть это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52,
+   "prev": null
+  },
+  {
+   "key": "millimeter wave sensor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2,
+   "prev": null
+  },
+  {
+   "key": "mm wave motion sensor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4,
+   "prev": null
+  },
+  {
+   "key": "mmwave",
+   "clicks": 0,
+   "impressions": 54,
+   "ctr": 0,
+   "position": 5.6,
+   "prev": null
+  },
+  {
+   "key": "mmwave radar",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "mmwave это",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 8.3,
+   "prev": null
+  },
+  {
+   "key": "mmwave-радар",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5,
+   "prev": null
+  },
+  {
+   "key": "movement sensor pir",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16,
+   "prev": null
+  },
+  {
+   "key": "o que é zigbee",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 57,
+   "prev": null
+  },
+  {
+   "key": "panel hub",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9.5,
+   "prev": null
+  },
+  {
+   "key": "passive infrared sensor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64,
+   "prev": null
+  },
+  {
+   "key": "pir alarm",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46,
+   "prev": null
+  },
+  {
+   "key": "pir detection alarm перевод на русский",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "pir motion sensor",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 48.5,
+   "prev": null
+  },
+  {
+   "key": "pir sensor",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 26,
+   "prev": null
+  },
+  {
+   "key": "pir senzor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "pir датчик",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 10.3,
+   "prev": null
+  },
+  {
+   "key": "pir датчик движения",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 23,
+   "prev": null
+  },
+  {
+   "key": "pir сенсор",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "poe o",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23,
+   "prev": null
+  },
+  {
+   "key": "poe wikipedia",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 69,
+   "prev": null
+  },
+  {
+   "key": "poe провод",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "poe стандарт",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 100,
+   "prev": null
+  },
+  {
+   "key": "poe что это",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 61.2,
+   "prev": null
+  },
+  {
+   "key": "poe это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 91,
+   "prev": null
+  },
+  {
+   "key": "presence detector",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "presence sensor",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9.3,
+   "prev": null
+  },
+  {
+   "key": "proleap dreame",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "protection level ip65",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 67,
+   "prev": null
+  },
+  {
+   "key": "quadruped robot",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 71.5,
+   "prev": null
+  },
+  {
+   "key": "roborock saros z70",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40,
+   "prev": null
+  },
+  {
+   "key": "roborock saros z70 robot vacuum and mop omnigrip",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58,
+   "prev": null
+  },
+  {
+   "key": "robot vacuum vs rain coat",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "roller brush",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5.5,
+   "prev": null
+  },
+  {
+   "key": "slam",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 98,
+   "prev": null
+  },
+  {
+   "key": "smart door knob",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "smart door locks",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "smart home hubs",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "smart home lock",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4,
+   "prev": null
+  },
+  {
+   "key": "smart home locks",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "smart home scenario​",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43,
+   "prev": null
+  },
+  {
+   "key": "smart home wifi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "smart lock",
+   "clicks": 0,
+   "impressions": 112,
+   "ctr": 0,
+   "position": 5.7,
+   "prev": null
+  },
+  {
+   "key": "smart lock apple home key",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "smart lock door",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "smart lock замок",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "smart lock это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "smart panel что это",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 22.3,
+   "prev": null
+  },
+  {
+   "key": "smart panel что это за приложение",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 15.5,
+   "prev": null
+  },
+  {
+   "key": "sp panel hub",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14,
+   "prev": null
+  },
+  {
+   "key": "spatial multi sensor fp400",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6.5,
+   "prev": null
+  },
+  {
+   "key": "thread border router",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 18.5,
+   "prev": null
+  },
+  {
+   "key": "thread border router.",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3,
+   "prev": null
+  },
+  {
+   "key": "thread matter",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "thread протокол",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "thread/matter",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "unitree",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 52.7,
+   "prev": null
+  },
+  {
+   "key": "unitree g1 basic",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 36,
+   "prev": null
+  },
+  {
+   "key": "unitree g1 edu",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 25,
+   "prev": null
+  },
+  {
+   "key": "unitree g1 ultimate",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14,
+   "prev": null
+  },
+  {
+   "key": "unitree robotics",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 45.5,
+   "prev": null
+  },
+  {
+   "key": "v-slam",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "vslam",
+   "clicks": 0,
+   "impressions": 22,
+   "ctr": 0,
+   "position": 7.1,
+   "prev": null
+  },
+  {
+   "key": "what is apple home for",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16,
+   "prev": null
+  },
+  {
+   "key": "wifi extender vs robot vacuum",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 3.6,
+   "prev": null
+  },
+  {
+   "key": "winbot w3",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23.5,
+   "prev": null
+  },
+  {
+   "key": "winbot w3 omni",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 8.8,
+   "prev": null
+  },
+  {
+   "key": "zig be",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 42,
+   "prev": null
+  },
+  {
+   "key": "zigbee",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 51.5,
+   "prev": null
+  },
+  {
+   "key": "zigbee features",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64,
+   "prev": null
+  },
+  {
+   "key": "zigbee protokoll",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 96,
+   "prev": null
+  },
+  {
+   "key": "zigbee модуль",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38,
+   "prev": null
+  },
+  {
+   "key": "zigbee устройства",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62,
+   "prev": null
+  },
+  {
+   "key": "алиса хаб",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15,
+   "prev": null
+  },
+  {
+   "key": "бионический робот собака unitree go2",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "выбор мойщика окон",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20,
+   "prev": null
+  },
+  {
+   "key": "выбрать робот мойщик окон для дома",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25,
+   "prev": null
+  },
+  {
+   "key": "гироскопический датчик",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "голосовой ассистент",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 39.8,
+   "prev": null
+  },
+  {
+   "key": "голосовой ассистент для звонков",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "голосовой умный дом",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25,
+   "prev": null
+  },
+  {
+   "key": "гуманоид",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 79,
+   "prev": null
+  },
+  {
+   "key": "гуманоїди",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 94,
+   "prev": null
+  },
+  {
+   "key": "гуманоїди це",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 100,
+   "prev": null
+  },
+  {
+   "key": "датчик lidar",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23.5,
+   "prev": null
+  },
+  {
+   "key": "датчик pir",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 18.7,
+   "prev": null
+  },
+  {
+   "key": "датчик движения pir",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 22.5,
+   "prev": null
+  },
+  {
+   "key": "датчик приближения гироскоп",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "датчик присутствия человека",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 15.3,
+   "prev": null
+  },
+  {
+   "key": "домашний голосовой секретарь",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16,
+   "prev": null
+  },
+  {
+   "key": "домашняя автоматизация",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 39,
+   "prev": null
+  },
+  {
+   "key": "доступ к настройкам ble что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "замок smart lock",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "замок смарт лок",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 31,
+   "prev": null
+  },
+  {
+   "key": "зигби",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 62,
+   "prev": null
+  },
+  {
+   "key": "интернет для умного дома",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5.5,
+   "prev": null
+  },
+  {
+   "key": "как выбрать мойщик окон",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23.5,
+   "prev": null
+  },
+  {
+   "key": "как построить карту для робота пылесоса",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25,
+   "prev": null
+  },
+  {
+   "key": "как правильно выбрать робот мойщик окон",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 30,
+   "prev": null
+  },
+  {
+   "key": "как работает mesh система",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18,
+   "prev": null
+  },
+  {
+   "key": "какие яндекс станции поддерживают matter",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 8.5,
+   "prev": null
+  },
+  {
+   "key": "какие яндекс станции поддерживают протокол matter",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "какой выбрать мойщик окон для дома",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28,
+   "prev": null
+  },
+  {
+   "key": "какой робот мойщик окон выбрать в 2026 году",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 17,
+   "prev": null
+  },
+  {
+   "key": "квадратный робот пылесос с влажной уборкой",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26,
+   "prev": null
+  },
+  {
+   "key": "квадрупед",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "класс влагозащиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "класс защиты",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 19.4,
+   "prev": null
+  },
+  {
+   "key": "класс защиты ip",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6.7,
+   "prev": null
+  },
+  {
+   "key": "класс защиты ip 40",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 4.3,
+   "prev": null
+  },
+  {
+   "key": "классификация ip защиты",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "классификация защиты ip",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "классы защиты ip",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5.5,
+   "prev": null
+  },
+  {
+   "key": "кто такой гуманоид",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 77,
+   "prev": null
+  },
+  {
+   "key": "ледар",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 78,
+   "prev": null
+  },
+  {
+   "key": "лидар",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 96,
+   "prev": null
+  },
+  {
+   "key": "лидар в роботе пылесосе это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "лидар для робота",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 14,
+   "prev": null
+  },
+  {
+   "key": "лидар на пылесосе",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "лидар робот пылесос",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12,
+   "prev": null
+  },
+  {
+   "key": "лидарами",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 86,
+   "prev": null
+  },
+  {
+   "key": "лидаром",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 17.7,
+   "prev": null
+  },
+  {
+   "key": "локальный центр управления умным домом",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15,
+   "prev": null
+  },
+  {
+   "key": "максимальная защита ip",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "максимальная степень защиты ip",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "манипулятор рука",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 13.7,
+   "prev": null
+  },
+  {
+   "key": "меш сеть",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 67,
+   "prev": null
+  },
+  {
+   "key": "миллиметровый радар",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "моющий робот пылесос со станцией самоочистки",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 17,
+   "prev": null
+  },
+  {
+   "key": "настройка сценариев умного дома",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 59.9,
+   "prev": null
+  },
+  {
+   "key": "облачное управление",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 37,
+   "prev": null
+  },
+  {
+   "key": "определение голосового помощника",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 93,
+   "prev": null
+  },
+  {
+   "key": "па это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 33,
+   "prev": null
+  },
+  {
+   "key": "панель умного дома",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 10.3,
+   "prev": null
+  },
+  {
+   "key": "панель управления умным домом",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 12.5,
+   "prev": null
+  },
+  {
+   "key": "пир датчик",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40,
+   "prev": null
+  },
+  {
+   "key": "пир датчик движения",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18,
+   "prev": null
+  },
+  {
+   "key": "пиродатчик",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37,
+   "prev": null
+  },
+  {
+   "key": "планшет сцены",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 19.5,
+   "prev": null
+  },
+  {
+   "key": "планшет сцены это",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 30.3,
+   "prev": null
+  },
+  {
+   "key": "пограничный маршрутизатор",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 8.7,
+   "prev": null
+  },
+  {
+   "key": "поее",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82,
+   "prev": null
+  },
+  {
+   "key": "поэ",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 32,
+   "prev": null
+  },
+  {
+   "key": "пылесос со станцией самоочистки",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16,
+   "prev": null
+  },
+  {
+   "key": "расшифровка ip",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 24,
+   "prev": null
+  },
+  {
+   "key": "роборок с рукой",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 45,
+   "prev": null
+  },
+  {
+   "key": "роборок сарос 10",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36,
+   "prev": null
+  },
+  {
+   "key": "робособака unitree",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5,
+   "prev": null
+  },
+  {
+   "key": "робот dreame",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27,
+   "prev": null
+  }
+ ],
+ "pageQueries": [
+  {
+   "page": "https://alymp.ru/products/aqara-fp400/",
+   "query": "aqara fp400 купить",
+   "clicks": 5,
+   "impressions": 32,
+   "ctr": 15.63,
+   "position": 2.1
+  },
+  {
+   "page": "https://alymp.ru/compatibility/",
+   "query": "роботы пылесосы совместимые с системой эпл хом",
+   "clicks": 3,
+   "impressions": 3,
+   "ctr": 100,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-fp400/",
+   "query": "aqara spatial multi-sensor fp400",
+   "clicks": 3,
+   "impressions": 36,
+   "ctr": 8.33,
+   "position": 3.4
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-fp400/",
+   "query": "aqara fp400",
+   "clicks": 2,
+   "impressions": 42,
+   "ctr": 4.76,
+   "position": 7.4
+  },
+  {
+   "page": "https://alymp.ru/glossary/presence-sensor/",
+   "query": "датчик присутствия",
+   "clicks": 1,
+   "impressions": 16,
+   "ctr": 6.25,
+   "position": 21.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/room-map/",
+   "query": "робот пылесос карта помещения",
+   "clicks": 1,
+   "impressions": 1,
+   "ctr": 100,
+   "position": 14
+  },
+  {
+   "page": "https://alymp.ru/about/",
+   "query": "alymp",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 2.5
+  },
+  {
+   "page": "https://alymp.ru/blog/",
+   "query": "alymp",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7.5
+  },
+  {
+   "page": "https://alymp.ru/blog/how-to-choose-window-cleaning-robot-2026/",
+   "query": "выбор мойщика окон",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "page": "https://alymp.ru/blog/how-to-choose-window-cleaning-robot-2026/",
+   "query": "выбрать робот мойщик окон для дома",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "page": "https://alymp.ru/blog/how-to-choose-window-cleaning-robot-2026/",
+   "query": "как выбрать мойщик окон",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23.5
+  },
+  {
+   "page": "https://alymp.ru/blog/how-to-choose-window-cleaning-robot-2026/",
+   "query": "как правильно выбрать робот мойщик окон",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "page": "https://alymp.ru/blog/how-to-choose-window-cleaning-robot-2026/",
+   "query": "какой выбрать мойщик окон для дома",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28
+  },
+  {
+   "page": "https://alymp.ru/blog/how-to-choose-window-cleaning-robot-2026/",
+   "query": "какой робот мойщик окон выбрать в 2026 году",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "page": "https://alymp.ru/blog/how-to-choose-window-cleaning-robot-2026/",
+   "query": "робот мойщик окон как выбрать для квартиры",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 68
+  },
+  {
+   "page": "https://alymp.ru/blog/mmwave-presence-sensor-vs-pir/",
+   "query": "mm wave motion sensor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/blog/robot-vacuum-with-self-emptying-station/",
+   "query": "моющий робот пылесос со станцией самоочистки",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "page": "https://alymp.ru/blog/robot-vacuum-with-self-emptying-station/",
+   "query": "пылесос со станцией самоочистки",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "page": "https://alymp.ru/blog/robot-vacuum-with-self-emptying-station/",
+   "query": "робот пылесос с контейнерами самоочистки",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "page": "https://alymp.ru/blog/robot-vacuum-with-self-emptying-station/",
+   "query": "робот пылесос с самоочисткой",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 83
+  },
+  {
+   "page": "https://alymp.ru/blog/robot-vacuum-with-self-emptying-station/",
+   "query": "робот пылесос с самоочисткой и влажной уборкой",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 13.7
+  },
+  {
+   "page": "https://alymp.ru/blog/robot-vacuum-with-self-emptying-station/",
+   "query": "робот пылесос с системой самоочистки",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 32
+  },
+  {
+   "page": "https://alymp.ru/blog/robot-vacuum-with-self-emptying-station/",
+   "query": "робот пылесос с функцией самоочистки",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "page": "https://alymp.ru/blog/robot-vacuum-with-self-emptying-station/",
+   "query": "робот пылесос со станцией самоочистки",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "page": "https://alymp.ru/blog/robot-vacuum-with-self-emptying-station/",
+   "query": "робот пылесос станция самоочистки с водой",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "page": "https://alymp.ru/blog/robot-vacuum-with-self-emptying-station/",
+   "query": "роботы пылесосы со станцией самоочистки",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/blog/smart-home-alice-zigbee-matter-hub/",
+   "query": "алиса хаб",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15
+  },
+  {
+   "page": "https://alymp.ru/blog/smart-home-alice-zigbee-matter-hub/",
+   "query": "хаб алиса",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 19.5
+  },
+  {
+   "page": "https://alymp.ru/blog/smart-home-alice-zigbee-matter-hub/",
+   "query": "хаб для алисы",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "page": "https://alymp.ru/blog/smart-home-alice-zigbee-matter-hub/",
+   "query": "хаб для умного дома с алисой",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "page": "https://alymp.ru/blog/smart-home-alice-zigbee-matter-hub/",
+   "query": "хаб умного дома",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 79
+  },
+  {
+   "page": "https://alymp.ru/blog/smart-home-alice-zigbee-matter-hub/",
+   "query": "хаб умного дома matter",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18
+  },
+  {
+   "page": "https://alymp.ru/blog/smart-home-from-scratch-first-devices/",
+   "query": "умный дом для квартиры",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 91
+  },
+  {
+   "page": "https://alymp.ru/blog/smart-home-from-scratch-first-devices/",
+   "query": "умный дом для частного дома",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 73.7
+  },
+  {
+   "page": "https://alymp.ru/brands/dreame/",
+   "query": "dreame",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28
+  },
+  {
+   "page": "https://alymp.ru/brands/dreame/",
+   "query": "dreame что за бренд",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47
+  },
+  {
+   "page": "https://alymp.ru/brands/dreame/",
+   "query": "робот dreame",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "page": "https://alymp.ru/brands/unitree/",
+   "query": "unitree",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 51.5
+  },
+  {
+   "page": "https://alymp.ru/brands/unitree/",
+   "query": "unitree robotics",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 45.5
+  },
+  {
+   "page": "https://alymp.ru/catalog/",
+   "query": "alymp",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/catalog/cleaning-robots/",
+   "query": "квадратный робот пылесос с влажной уборкой",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "page": "https://alymp.ru/catalog/robots/",
+   "query": "unitree",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 57
+  },
+  {
+   "page": "https://alymp.ru/catalog/smart-home/",
+   "query": "aqara hub zhwg11lm",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "page": "https://alymp.ru/compare/aqara-fp400-vs-fp2/",
+   "query": "aqara fp2 vs fp400",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 28
+  },
+  {
+   "page": "https://alymp.ru/compare/aqara-fp400-vs-fp2/",
+   "query": "aqara fp400 vs fp2",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "page": "https://alymp.ru/compare/dreame-l50-ultra-vs-x50-ultra/",
+   "query": "dreame l50 ultra vs x50 ultra",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/compare/dreame-l50-ultra-vs-x50-ultra/",
+   "query": "dreame l50 vs x50",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/compare/dreame-l50-ultra-vs-x50-ultra/",
+   "query": "dreame l50 и x50 сравнение",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/compare/dreame-l50-ultra-vs-x50-ultra/",
+   "query": "dreame x50 ultra complete vs l50 ultra",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/compare/dreame-l50-ultra-vs-x50-ultra/",
+   "query": "dreame x50 ultra vs dreame l50 pro ultra",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/compare/dreame-l50-ultra-vs-x50-ultra/",
+   "query": "dreame x50 ultra vs dreame l50 ultra",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/compare/dreame-l50-ultra-vs-x50-ultra/",
+   "query": "dreame x50 vs l50",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 3.7
+  },
+  {
+   "page": "https://alymp.ru/compare/dreame-l50-ultra-vs-x50-ultra/",
+   "query": "l50 ultra и x50 ultra сравнение dreame",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/compare/roborock-saros-z70-vs-dreame-x50-ultra/",
+   "query": "сравнение dreame x50 ultracomlete и roborock z70",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://alymp.ru/compatibility/",
+   "query": "alymp",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/compatibility/",
+   "query": "matter алиса",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/compatibility/",
+   "query": "какие яндекс станции поддерживают matter",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 8.5
+  },
+  {
+   "page": "https://alymp.ru/compatibility/",
+   "query": "какие яндекс станции поддерживают протокол matter",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/glossary/apple-home-key/",
+   "query": "apple home key",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 8.9
+  },
+  {
+   "page": "https://alymp.ru/glossary/apple-home-key/",
+   "query": "apple home key express mode",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46
+  },
+  {
+   "page": "https://alymp.ru/glossary/apple-home-key/",
+   "query": "apple homekit key",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 24
+  },
+  {
+   "page": "https://alymp.ru/glossary/apple-home-key/",
+   "query": "home key",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 8.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/apple-home-key/",
+   "query": "home key iphone",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 70.7
+  },
+  {
+   "page": "https://alymp.ru/glossary/apple-home-key/",
+   "query": "iphone home key",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "page": "https://alymp.ru/glossary/apple-home-key/",
+   "query": "smart lock apple home key",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/bluetooth-le/",
+   "query": "ble",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/bluetooth-le/",
+   "query": "bluetooth le",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://alymp.ru/glossary/bluetooth-le/",
+   "query": "bluetooth le что это",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 10.7
+  },
+  {
+   "page": "https://alymp.ru/glossary/bluetooth-le/",
+   "query": "bluetoothle",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 33
+  },
+  {
+   "page": "https://alymp.ru/glossary/bluetooth-le/",
+   "query": "доступ к настройкам ble что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/bluetooth-le/",
+   "query": "что такое ble",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 49.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/bluetooth-le/",
+   "query": "что такое bluetooth le",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "page": "https://alymp.ru/glossary/cloud-control/",
+   "query": "облачное управление",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 37
+  },
+  {
+   "page": "https://alymp.ru/glossary/cloud-control/",
+   "query": "управление облаками",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 78
+  },
+  {
+   "page": "https://alymp.ru/glossary/cloud-control/",
+   "query": "управление облаком",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "page": "https://alymp.ru/glossary/contact-sensor/",
+   "query": "door contact",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "page": "https://alymp.ru/glossary/detection-zone/",
+   "query": "detection zone",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "page": "https://alymp.ru/glossary/docking-station/",
+   "query": "garage door opener vs docking station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://alymp.ru/glossary/gyroscope-navigation/",
+   "query": "гироскопический датчик",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://alymp.ru/glossary/gyroscope-navigation/",
+   "query": "датчик приближения гироскоп",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/glossary/home-assistant/",
+   "query": "home assistance",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "page": "https://alymp.ru/glossary/home-assistant/",
+   "query": "home assistant",
+   "clicks": 0,
+   "impressions": 221,
+   "ctr": 0,
+   "position": 44
+  },
+  {
+   "page": "https://alymp.ru/glossary/home-assistant/",
+   "query": "home assistant что это",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 40
+  },
+  {
+   "page": "https://alymp.ru/glossary/home-assistant/",
+   "query": "рщьу зщктщ",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/home-assistant/",
+   "query": "хом асистент",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/home-assistant/",
+   "query": "хоум асист",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 61
+  },
+  {
+   "page": "https://alymp.ru/glossary/home-assistant/",
+   "query": "хоум асистент",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/glossary/home-assistant/",
+   "query": "хоум ассистент",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 10.7
+  },
+  {
+   "page": "https://alymp.ru/glossary/home-assistant/",
+   "query": "что такое home assistant",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "query": "apple home",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 10.4
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "query": "apple home functions",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 72
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "query": "apple homekit",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 25.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "query": "apple homekit устройства",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "query": "apple homev",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "query": "apple умный дом",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 66.7
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "query": "home kit",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "query": "home kit это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "query": "homekit",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 11.2
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "query": "homekit устройства",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 47
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "query": "homekit это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "query": "ios home",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "query": "what is apple home for",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "query": "умный дом apple",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "query": "умный дом эпл",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 37
+  },
+  {
+   "page": "https://alymp.ru/glossary/homekit/",
+   "query": "хоум кит",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/humanoid-robot/",
+   "query": "гуманоид",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 79
+  },
+  {
+   "page": "https://alymp.ru/glossary/humanoid-robot/",
+   "query": "гуманоїди",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 94
+  },
+  {
+   "page": "https://alymp.ru/glossary/humanoid-robot/",
+   "query": "гуманоїди це",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 100
+  },
+  {
+   "page": "https://alymp.ru/glossary/humanoid-robot/",
+   "query": "кто такой гуманоид",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 77
+  },
+  {
+   "page": "https://alymp.ru/glossary/humanoid-robot/",
+   "query": "робот гуманоид",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 72
+  },
+  {
+   "page": "https://alymp.ru/glossary/humanoid-robot/",
+   "query": "робот гуманоїд",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 93.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/humanoid-robot/",
+   "query": "робот человек",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 78
+  },
+  {
+   "page": "https://alymp.ru/glossary/humanoid-robot/",
+   "query": "роботы гуманоиды",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 80
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "indice de protection",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip 24 степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip 40",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip 44 влагозащищенность",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip 64",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 90
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip 66 расшифровка степень защиты",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 7.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip 68 расшифровка степень защиты",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip rating",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip rating system",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip защита расшифровка таблица",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip класс защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip степени защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip20 степень защиты расшифровка",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip21",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 8.7
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip21 степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 100
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip24",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip40",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip40 степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip40 степень защиты расшифровка",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip40 это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip41",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip50 степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip54 степень защиты расшифровка",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip55",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip55 степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip55 это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip56 степень защиты расшифровка",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip6 степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip63 степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip64 степень защиты",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 71.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip65",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip65 ip68",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip65 vs ipx4",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip66",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip66 защита",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip66 степень защиты расшифровка",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ip68 степень защиты расшифровка",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ipx rating chart",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 95
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ipx4 ipx5",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "ipx4 степень защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "protection level ip65",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 67
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "класс влагозащиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "класс защиты",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 19.4
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "класс защиты ip",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6.7
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "класс защиты ip 40",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 4.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "классификация ip защиты",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "классификация защиты ip",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "классы защиты ip",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "максимальная защита ip",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "максимальная степень защиты ip",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "расшифровка ip",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 24
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "самая высокая степень защиты ip",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "стандарт защиты ip",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "стандарты защиты ip",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степени ip",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степени влагозащиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степени влагозащиты ip",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степени защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степени защиты ip",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степени защиты от влаги и пыли ip",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень влагозащиты",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень защиты",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень защиты ip",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень защиты ip 20",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень защиты ip 40",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень защиты ip 40 что означает",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень защиты ip 44",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень защиты ip 66",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень защиты ip 67",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень защиты ip расшифровка",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень защиты ip40",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень защиты ip65 это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 97
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень защиты ip66",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень защиты ip66 расшифровка",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень защиты корпуса ip",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень защиты от воды",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "степень пылевлагозащиты",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "таблица ip защиты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "уровни влагозащиты ip",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "уровни защиты ip",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "что означает степень защиты ip",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/ip-rating/",
+   "query": "что такое класс защиты ip",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/glossary/lever-smart-lock/",
+   "query": "умный замок ручка",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "query": "lidar",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 99
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "query": "lidar sensor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "query": "lidar как работает",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "query": "lidar что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "query": "lidater",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 75
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "query": "датчик lidar",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "query": "ледар",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 78
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "query": "лидар",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 96
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "query": "лидар в роботе пылесосе это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "query": "лидар для робота",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "query": "лидар на пылесосе",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "query": "лидар робот пылесос",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "query": "лидарами",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 86
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "query": "лидаром",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 17.7
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "query": "что такое датчик лидар",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "page": "https://alymp.ru/glossary/lidar/",
+   "query": "что такое лидар в роботе пылесосе",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 9.2
+  },
+  {
+   "page": "https://alymp.ru/glossary/light-sensor/",
+   "query": "light sensor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/light-sensor/",
+   "query": "lyssensor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://alymp.ru/glossary/light-sensor/",
+   "query": "что означает lux на датчике движения",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/local-automation/",
+   "query": "local home automation",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://alymp.ru/glossary/local-automation/",
+   "query": "домашняя автоматизация",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 39
+  },
+  {
+   "page": "https://alymp.ru/glossary/local-automation/",
+   "query": "локальный центр управления умным домом",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15
+  },
+  {
+   "page": "https://alymp.ru/glossary/lock-biometrics/",
+   "query": "biometric scanner",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter-bridge/",
+   "query": "matter bride online",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter-bridge/",
+   "query": "matter bridge",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 8.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter-bridge/",
+   "query": "matter hose online",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter-bridge/",
+   "query": "matter over bridge",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter-bridge/",
+   "query": "matter sandbar online",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter-bridge/",
+   "query": "matterbridge",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter-bridge/",
+   "query": "хаб умного дома matter",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter-over-thread/",
+   "query": "matter over thread",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 8.9
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter-over-thread/",
+   "query": "matter over thread relais",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 33
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter-over-thread/",
+   "query": "matter over thread что это",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 7.6
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter-over-thread/",
+   "query": "matter-over-thread",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter-over-thread/",
+   "query": "matter/thread",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter-over-thread/",
+   "query": "thread matter",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter-over-thread/",
+   "query": "thread/matter",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter/",
+   "query": "matter",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 100
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter/",
+   "query": "matter balance online",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter/",
+   "query": "matter logo",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter/",
+   "query": "matter thread",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter/",
+   "query": "устройства matter",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter/",
+   "query": "что такое matter в алисе",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/matter/",
+   "query": "ьфееук",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/glossary/mesh-network/",
+   "query": "mesh network",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 77
+  },
+  {
+   "page": "https://alymp.ru/glossary/mesh-network/",
+   "query": "mesh networking",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 3.8
+  },
+  {
+   "page": "https://alymp.ru/glossary/mesh-network/",
+   "query": "mesh архитектура",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 23.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/mesh-network/",
+   "query": "mesh сети",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38
+  },
+  {
+   "page": "https://alymp.ru/glossary/mesh-network/",
+   "query": "mesh сеть",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 81
+  },
+  {
+   "page": "https://alymp.ru/glossary/mesh-network/",
+   "query": "mesh сеть это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
+  },
+  {
+   "page": "https://alymp.ru/glossary/mesh-network/",
+   "query": "как работает mesh система",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18
+  },
+  {
+   "page": "https://alymp.ru/glossary/mesh-network/",
+   "query": "меш сеть",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 67
+  },
+  {
+   "page": "https://alymp.ru/glossary/mmwave/",
+   "query": "millimeter wave sensor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "page": "https://alymp.ru/glossary/mmwave/",
+   "query": "mmwave",
+   "clicks": 0,
+   "impressions": 54,
+   "ctr": 0,
+   "position": 5.6
+  },
+  {
+   "page": "https://alymp.ru/glossary/mmwave/",
+   "query": "mmwave radar",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/glossary/mmwave/",
+   "query": "mmwave это",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 8.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/mmwave/",
+   "query": "mmwave-радар",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/mmwave/",
+   "query": "миллиметровый радар",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://alymp.ru/glossary/mmwave/",
+   "query": "что такое mmwave",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "query": "movement sensor pir",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "query": "passive infrared sensor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "query": "pir alarm",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "query": "pir detection alarm перевод на русский",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "query": "pir motion sensor",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 48.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "query": "pir sensor",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "query": "pir senzor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "query": "pir датчик",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 10.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "query": "pir датчик движения",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "query": "pir сенсор",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "query": "датчик pir",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 18.7
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "query": "датчик движения pir",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 22.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "query": "пир датчик",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "query": "пир датчик движения",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "query": "пиродатчик",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37
+  },
+  {
+   "page": "https://alymp.ru/glossary/pir-sensor/",
+   "query": "что такое pir датчик",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/poe/",
+   "query": "poe o",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "page": "https://alymp.ru/glossary/poe/",
+   "query": "poe wikipedia",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 69
+  },
+  {
+   "page": "https://alymp.ru/glossary/poe/",
+   "query": "poe провод",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/glossary/poe/",
+   "query": "poe стандарт",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 100
+  },
+  {
+   "page": "https://alymp.ru/glossary/poe/",
+   "query": "poe что это",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 61.2
+  },
+  {
+   "page": "https://alymp.ru/glossary/poe/",
+   "query": "poe это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 91
+  },
+  {
+   "page": "https://alymp.ru/glossary/poe/",
+   "query": "поее",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82
+  },
+  {
+   "page": "https://alymp.ru/glossary/poe/",
+   "query": "поэ",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 32
+  },
+  {
+   "page": "https://alymp.ru/glossary/presence-sensor/",
+   "query": "dac vs motion sensor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "page": "https://alymp.ru/glossary/presence-sensor/",
+   "query": "human presence sensor",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 56
+  },
+  {
+   "page": "https://alymp.ru/glossary/presence-sensor/",
+   "query": "presence detector",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/glossary/presence-sensor/",
+   "query": "presence sensor",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/presence-sensor/",
+   "query": "датчик присутствия человека",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 15.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/presence-sensor/",
+   "query": "умный датчик присутствия",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 11.7
+  },
+  {
+   "page": "https://alymp.ru/glossary/quadruped-robot/",
+   "query": "quadruped robot",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 71.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/quadruped-robot/",
+   "query": "квадрупед",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/quadruped-robot/",
+   "query": "робособака unitree",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/robotic-arm/",
+   "query": "манипулятор рука",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 13.7
+  },
+  {
+   "page": "https://alymp.ru/glossary/robotic-arm/",
+   "query": "робот манипулятор механическая рука",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/glossary/robotic-arm/",
+   "query": "робот рука",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://alymp.ru/glossary/robotic-arm/",
+   "query": "руки манипуляторы",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/glossary/roller-brush/",
+   "query": "roller brush",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/room-map/",
+   "query": "как построить карту для робота пылесоса",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "page": "https://alymp.ru/glossary/scene/",
+   "query": "планшет сцены",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 19.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/scene/",
+   "query": "планшет сцены это",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 30.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/slam/",
+   "query": "\"slam, simultanious localization and mapping reprezinta o clasa de algoritmi\" or \"in timpul functionarii sunt indeplinite 3 functii: agentul trebuie sa\" or \"creeze o harta, sa isi cunoasca la orice moment de\"",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/glossary/slam/",
+   "query": "slam",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 98
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-hub/",
+   "query": "smart home hubs",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-hub/",
+   "query": "умный хаб",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-hub/",
+   "query": "хаб для умного дома",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-hub/",
+   "query": "хаб для управления умным домом",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 12.8
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-hub/",
+   "query": "хаб умного дома",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 7.9
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-hub/",
+   "query": "хаб что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-hub/",
+   "query": "хаб что это такое простыми словами",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-hub/",
+   "query": "что такое хаб",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 72
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-scenario/",
+   "query": "smart home scenario​",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-scenario/",
+   "query": "настройка сценариев умного дома",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 59.9
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-wifi/",
+   "query": "smart home wifi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-wifi/",
+   "query": "wifi extender vs robot vacuum",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 3.6
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-wifi/",
+   "query": "интернет для умного дома",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-home-wifi/",
+   "query": "умный дом wi fi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 45
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-lock/",
+   "query": "smart door knob",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-lock/",
+   "query": "smart door locks",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-lock/",
+   "query": "smart home lock",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-lock/",
+   "query": "smart home locks",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-lock/",
+   "query": "smart lock",
+   "clicks": 0,
+   "impressions": 112,
+   "ctr": 0,
+   "position": 5.7
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-lock/",
+   "query": "smart lock door",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-lock/",
+   "query": "smart lock замок",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-lock/",
+   "query": "smart lock это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-lock/",
+   "query": "замок smart lock",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-lock/",
+   "query": "замок смарт лок",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 31
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-lock/",
+   "query": "смарт лок",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-lock/",
+   "query": "умный замок",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15
+  },
+  {
+   "page": "https://alymp.ru/glossary/smart-lock/",
+   "query": "умный замок smart lock",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "page": "https://alymp.ru/glossary/suction-pascal/",
+   "query": "па это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 33
+  },
+  {
+   "page": "https://alymp.ru/glossary/suction-pascal/",
+   "query": "что означает па",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38
+  },
+  {
+   "page": "https://alymp.ru/glossary/suction-pascal/",
+   "query": "что такое па в пылесосе",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 24
+  },
+  {
+   "page": "https://alymp.ru/glossary/thread-border-router/",
+   "query": "thread border router",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 18.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/thread-border-router/",
+   "query": "thread border router.",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "page": "https://alymp.ru/glossary/thread-border-router/",
+   "query": "пограничный маршрутизатор",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 8.7
+  },
+  {
+   "page": "https://alymp.ru/glossary/thread/",
+   "query": "thread протокол",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/threshold-crossing/",
+   "query": "робот пылесос преодолевает пороги",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 64.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/threshold-crossing/",
+   "query": "робот пылесос с преодолением порогов",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 22.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/threshold-crossing/",
+   "query": "робот пылесос с функцией преодоления порогов",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 33.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/voice-assistant/",
+   "query": "assistant siri",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "page": "https://alymp.ru/glossary/voice-assistant/",
+   "query": "голосовой ассистент",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 39.8
+  },
+  {
+   "page": "https://alymp.ru/glossary/voice-assistant/",
+   "query": "голосовой ассистент для звонков",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://alymp.ru/glossary/voice-assistant/",
+   "query": "голосовой умный дом",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "page": "https://alymp.ru/glossary/voice-assistant/",
+   "query": "домашний голосовой секретарь",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "page": "https://alymp.ru/glossary/voice-assistant/",
+   "query": "определение голосового помощника",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 93
+  },
+  {
+   "page": "https://alymp.ru/glossary/voice-assistant/",
+   "query": "умный голосовой помощник",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 20.7
+  },
+  {
+   "page": "https://alymp.ru/glossary/vslam/",
+   "query": "v-slam",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/glossary/vslam/",
+   "query": "vslam",
+   "clicks": 0,
+   "impressions": 22,
+   "ctr": 0,
+   "position": 7.1
+  },
+  {
+   "page": "https://alymp.ru/glossary/vslam/",
+   "query": "что такое slam в робототехнике",
+   "clicks": 0,
+   "impressions": 68,
+   "ctr": 0,
+   "position": 6.9
+  },
+  {
+   "page": "https://alymp.ru/glossary/wall-control-panel/",
+   "query": "smart panel что это",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 22.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/wall-control-panel/",
+   "query": "smart panel что это за приложение",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 15.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/wall-control-panel/",
+   "query": "панель умного дома",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 10.3
+  },
+  {
+   "page": "https://alymp.ru/glossary/wall-control-panel/",
+   "query": "панель управления умным домом",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 12.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/wall-control-panel/",
+   "query": "смарт панель что это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 19
+  },
+  {
+   "page": "https://alymp.ru/glossary/wall-control-panel/",
+   "query": "умная панель",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/wall-control-panel/",
+   "query": "что такое smart panel",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "page": "https://alymp.ru/glossary/wall-control-panel/",
+   "query": "что такое смарт панель",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "page": "https://alymp.ru/glossary/wet-mopping/",
+   "query": "robot vacuum vs rain coat",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/glossary/zigbee/",
+   "query": "o que é zigbee",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 57
+  },
+  {
+   "page": "https://alymp.ru/glossary/zigbee/",
+   "query": "zig be",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "page": "https://alymp.ru/glossary/zigbee/",
+   "query": "zigbee",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 51.5
+  },
+  {
+   "page": "https://alymp.ru/glossary/zigbee/",
+   "query": "zigbee features",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "page": "https://alymp.ru/glossary/zigbee/",
+   "query": "zigbee protokoll",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 96
+  },
+  {
+   "page": "https://alymp.ru/glossary/zigbee/",
+   "query": "zigbee модуль",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38
+  },
+  {
+   "page": "https://alymp.ru/glossary/zigbee/",
+   "query": "zigbee устройства",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "page": "https://alymp.ru/glossary/zigbee/",
+   "query": "зигби",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "page": "https://alymp.ru/glossary/zigbee/",
+   "query": "устройства зигби",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/news/aqara-camera-hub-g5-pro-poe-wifi/",
+   "query": "aqara g5 pro",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "page": "https://alymp.ru/news/aqara-camera-hub-g5-pro-poe-wifi/",
+   "query": "camera hub g5 pro",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/news/aqara-fp400-thread-zigbee-mmwave/",
+   "query": "aqara fp400",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "page": "https://alymp.ru/news/aqara-fp400-thread-zigbee-mmwave/",
+   "query": "fp400 aqara",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "page": "https://alymp.ru/news/aqara-panel-hub-s1-plus-wall-center/",
+   "query": "aqara panel hub",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/news/aqara-panel-hub-s1-plus-wall-center/",
+   "query": "aqara s1 plus",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 16.2
+  },
+  {
+   "page": "https://alymp.ru/news/aqara-panel-hub-s1-plus-wall-center/",
+   "query": "panel hub",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9.5
+  },
+  {
+   "page": "https://alymp.ru/news/aqara-panel-hub-s1-plus-wall-center/",
+   "query": "sp panel hub",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "page": "https://alymp.ru/news/dreame-x50-ultra-proleap-6cm/",
+   "query": "dreame pro leap",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://alymp.ru/news/dreame-x50-ultra-proleap-6cm/",
+   "query": "dreame proleap",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://alymp.ru/news/dreame-x50-ultra-proleap-6cm/",
+   "query": "proleap dreame",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/news/ecovacs-winbot-w3-omni-station/",
+   "query": "ecovac w3 omni",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/news/ecovacs-winbot-w3-omni-station/",
+   "query": "ecovacs w3",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/news/ecovacs-winbot-w3-omni-station/",
+   "query": "ecovacs winbot w 3 omni",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/news/ecovacs-winbot-w3-omni-station/",
+   "query": "ecovacs winbot w3",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "page": "https://alymp.ru/news/ecovacs-winbot-w3-omni-station/",
+   "query": "ecovacs winbot w3 omni",
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 11.7
+  },
+  {
+   "page": "https://alymp.ru/news/ecovacs-winbot-w3-omni-station/",
+   "query": "ecovacs winbot w3 omni:",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://alymp.ru/news/ecovacs-winbot-w3-omni-station/",
+   "query": "winbot w3",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23.5
+  },
+  {
+   "page": "https://alymp.ru/news/ecovacs-winbot-w3-omni-station/",
+   "query": "winbot w3 omni",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 8.8
+  },
+  {
+   "page": "https://alymp.ru/news/roborock-saros-z70-omnigrip-arm/",
+   "query": "робот пылесос с рукой манипулятором",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 19
+  },
+  {
+   "page": "https://alymp.ru/news/unitree-g1-serial-humanoid-platform/",
+   "query": "genepro g1",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 95
+  },
+  {
+   "page": "https://alymp.ru/news/unitree-g1-serial-humanoid-platform/",
+   "query": "unitree g1 basic",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 31
+  },
+  {
+   "page": "https://alymp.ru/news/unitree-g1-serial-humanoid-platform/",
+   "query": "unitree g1 edu",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "page": "https://alymp.ru/news/unitree-g1-serial-humanoid-platform/",
+   "query": "unitree g1 ultimate",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-camera-hub-g5-pro/",
+   "query": "camera hub g5 pro poe",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 66
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-fp400/",
+   "query": "agara fp400",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-fp400/",
+   "query": "aqara fp 400",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-fp400/",
+   "query": "aqara fp2 mmwave",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 78
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-fp400/",
+   "query": "aqara fp400 home assistant",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 8.7
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-fp400/",
+   "query": "aqara presence sensor fp400",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-fp400/",
+   "query": "aquara fp400",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-fp400/",
+   "query": "fp400",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 6.8
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-fp400/",
+   "query": "fp400 aqara",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-fp400/",
+   "query": "spatial multi sensor fp400",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6.5
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-fp400/",
+   "query": "сколько стоит",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-fp400/",
+   "query": "стоимость",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 5.8
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-fp400/",
+   "query": "цена",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-hub-m3/",
+   "query": "aqara m3",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-hub-m3/",
+   "query": "m3 home assistant",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-panel-hub-s1-plus/",
+   "query": "aqara air quality monitor panel s1",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 39
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-panel-hub-s1-plus/",
+   "query": "aqara s1 plus",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 35
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-panel-hub-s1-plus/",
+   "query": "aqara smart panel s1 plus",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 84
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-smart-lock-u200/",
+   "query": "aqara smart lock u200 lite black",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 65
+  },
+  {
+   "page": "https://alymp.ru/products/aqara-smart-lock-u200/",
+   "query": "aqara u200",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 36.7
+  },
+  {
+   "page": "https://alymp.ru/products/roborock-saros-10/",
+   "query": "роборок сарос 10",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "page": "https://alymp.ru/products/roborock-saros-z70/",
+   "query": "roborock saros z70",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40
+  },
+  {
+   "page": "https://alymp.ru/products/roborock-saros-z70/",
+   "query": "roborock saros z70 robot vacuum and mop omnigrip",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "page": "https://alymp.ru/products/roborock-saros-z70/",
+   "query": "роборок с рукой",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 45
+  },
+  {
+   "page": "https://alymp.ru/products/roborock-saros-z70/",
+   "query": "робот пылесос с манипулятором",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 31.5
+  },
+  {
+   "page": "https://alymp.ru/products/unitree-g1/",
+   "query": "unitree g1 basic",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 38.5
+  },
+  {
+   "page": "https://alymp.ru/products/unitree-g1/",
+   "query": "робот g1 купить",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "page": "https://alymp.ru/products/unitree-g1/",
+   "query": "робот гуманоид unitree g1",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 24
+  },
+  {
+   "page": "https://alymp.ru/products/unitree-go2/",
+   "query": "бионический робот собака unitree go2",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://alymp.ru/products/unitree-go2/",
+   "query": "робот unitree go2",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 54
+  },
+  {
+   "page": "https://alymp.ru/products/unitree-go2/",
+   "query": "робот собака unitree go2",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://alymp.ru/products/unitree-go2/",
+   "query": "робот собака с лидаром",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  }
+ ],
+ "devices": [
+  {
+   "device": "DESKTOP",
+   "clicks": 20,
+   "impressions": 1176,
+   "ctr": 1.7,
+   "position": 19.4
+  },
+  {
+   "device": "MOBILE",
+   "clicks": 19,
+   "impressions": 1747,
+   "ctr": 1.09,
+   "position": 12.1
+  },
+  {
+   "device": "TABLET",
+   "clicks": 1,
+   "impressions": 55,
+   "ctr": 1.82,
+   "position": 23.3
+  }
+ ],
+ "countries": [
+  {
+   "country": "rus",
+   "clicks": 38,
+   "impressions": 2327,
+   "ctr": 1.63,
+   "position": 13.8
+  },
+  {
+   "country": "deu",
+   "clicks": 1,
+   "impressions": 58,
+   "ctr": 1.72,
+   "position": 11.3
+  },
+  {
+   "country": "usa",
+   "clicks": 1,
+   "impressions": 26,
+   "ctr": 3.85,
+   "position": 8.1
+  },
+  {
+   "country": "are",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 16.5
+  },
+  {
+   "country": "arm",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "country": "atg",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "country": "aut",
+   "clicks": 0,
+   "impressions": 17,
+   "ctr": 0,
+   "position": 7.1
+  },
+  {
+   "country": "aze",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "country": "bel",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "country": "bgd",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "country": "bhr",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "country": "bih",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "country": "blr",
+   "clicks": 0,
+   "impressions": 206,
+   "ctr": 0,
+   "position": 24.7
+  },
+  {
+   "country": "bol",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 83
+  },
+  {
+   "country": "bra",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 48.8
+  }
+ ],
+ "searchAppearance": [
+  {
+   "type": "PRODUCT_SNIPPETS",
+   "clicks": 0,
+   "impressions": 39,
+   "ctr": 0,
+   "position": 27
+  }
+ ],
+ "sitemaps": [
+  {
+   "path": "http://alymp.ru/sitemap.xml",
+   "lastSubmitted": "2026-12-08T07:01:20.880Z",
+   "lastDownloaded": "2026-12-26T05:18:10.967Z",
+   "isPending": false,
+   "errors": "0",
+   "warnings": "0",
+   "contents": [
+    {
+     "type": "web",
+     "submitted": "177",
+     "indexed": "0"
+    }
+   ]
+  }
+ ],
+ "sitemapUrls": 177,
+ "pagesWithImpressions": 96,
+ "bySection": {
+  "/": {
+   "urls": 1,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 0
+  },
+  "/catalog/": {
+   "urls": 7,
+   "withImpressions": 4,
+   "clicks": 1,
+   "impressions": 13
+  },
+  "/products/": {
+   "urls": 41,
+   "withImpressions": 12,
+   "clicks": 21,
+   "impressions": 287
+  },
+  "/compatibility/": {
+   "urls": 1,
+   "withImpressions": 1,
+   "clicks": 3,
+   "impressions": 115
+  },
+  "/compare/": {
+   "urls": 10,
+   "withImpressions": 6,
+   "clicks": 3,
+   "impressions": 217
+  },
+  "/brands/": {
+   "urls": 16,
+   "withImpressions": 3,
+   "clicks": 0,
+   "impressions": 11
+  },
+  "/glossary/": {
+   "urls": 51,
+   "withImpressions": 48,
+   "clicks": 10,
+   "impressions": 2117
+  },
+  "/how-to-order/": {
+   "urls": 1,
+   "withImpressions": 1,
+   "clicks": 0,
+   "impressions": 6
+  },
+  "/selector/": {
+   "urls": 1,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 0
+  },
+  "/scenarios/": {
+   "urls": 7,
+   "withImpressions": 3,
+   "clicks": 0,
+   "impressions": 5
+  },
+  "/about/": {
+   "urls": 1,
+   "withImpressions": 1,
+   "clicks": 0,
+   "impressions": 3
+  },
+  "/contacts/": {
+   "urls": 1,
+   "withImpressions": 1,
+   "clicks": 0,
+   "impressions": 5
+  },
+  "/blog/": {
+   "urls": 28,
+   "withImpressions": 8,
+   "clicks": 1,
+   "impressions": 127
+  },
+  "/news/": {
+   "urls": 11,
+   "withImpressions": 8,
+   "clicks": 1,
+   "impressions": 94
+  }
+ },
+ "coverage": {
+  "Страница отправлена и проиндексирована": 31,
+  "Страница просканирована, но пока не проиндексирована": 1,
+  "URL неизвестен Google": 10,
+  "Обнаружена, не проиндексирована": 18
+ },
+ "inspections": [
+  {
+   "url": "https://alymp.ru/products/aqara-fp400/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T07:15:39Z",
+   "googleCanonical": "https://alymp.ru/products/aqara-fp400/",
+   "userCanonical": "https://alymp.ru/products/aqara-fp400/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Описания товара",
+    "Строки навигации"
+   ],
+   "richVerdict": "FAIL"
+  },
+  {
+   "url": "https://alymp.ru/compatibility/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-19T01:48:45Z",
+   "googleCanonical": "https://alymp.ru/compatibility/",
+   "userCanonical": "https://alymp.ru/compatibility/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Наборы данных"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/glossary/gyroscope-navigation/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T05:14:20Z",
+   "googleCanonical": "https://alymp.ru/glossary/gyroscope-navigation/",
+   "userCanonical": "https://alymp.ru/glossary/gyroscope-navigation/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/products/smart-sunrise-kit/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T07:24:54Z",
+   "googleCanonical": "https://alymp.ru/products/smart-sunrise-kit/",
+   "userCanonical": "https://alymp.ru/products/smart-sunrise-kit/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Описания товара",
+    "Строки навигации"
+   ],
+   "richVerdict": "FAIL"
+  },
+  {
+   "url": "https://alymp.ru/blog/how-to-choose-robot-vacuum-2026-pets/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T05:22:27Z",
+   "googleCanonical": "https://alymp.ru/blog/how-to-choose-robot-vacuum-2026-pets/",
+   "userCanonical": "https://alymp.ru/blog/how-to-choose-robot-vacuum-2026-pets/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/catalog/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T03:09:42Z",
+   "googleCanonical": "https://alymp.ru/catalog/",
+   "userCanonical": "https://alymp.ru/catalog/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/compare/aqara-fp400-vs-fp2/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T05:30:30Z",
+   "googleCanonical": "https://alymp.ru/compare/aqara-fp400-vs-fp2/",
+   "userCanonical": "https://alymp.ru/compare/aqara-fp400-vs-fp2/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/compare/aqara-u200-vs-u300/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T06:26:42Z",
+   "googleCanonical": "https://alymp.ru/compare/aqara-u200-vs-u300/",
+   "userCanonical": "https://alymp.ru/compare/aqara-u200-vs-u300/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/compare/roborock-qrevo-curv-2-flow-vs-dreame-l50-ultra/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-16T15:45:01Z",
+   "googleCanonical": "https://alymp.ru/compare/roborock-qrevo-curv-2-flow-vs-dreame-l50-ultra/",
+   "userCanonical": "https://alymp.ru/compare/roborock-qrevo-curv-2-flow-vs-dreame-l50-ultra/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/glossary/apple-home-key/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T03:56:56Z",
+   "googleCanonical": "https://alymp.ru/glossary/apple-home-key/",
+   "userCanonical": "https://alymp.ru/glossary/apple-home-key/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/glossary/home-assistant/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T03:51:49Z",
+   "googleCanonical": "https://alymp.ru/glossary/home-assistant/",
+   "userCanonical": "https://alymp.ru/glossary/home-assistant/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/glossary/ip-rating/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T04:14:34Z",
+   "googleCanonical": "https://alymp.ru/glossary/ip-rating/",
+   "userCanonical": "https://alymp.ru/glossary/ip-rating/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/glossary/mmwave/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T04:46:02Z",
+   "googleCanonical": "https://alymp.ru/glossary/mmwave/",
+   "userCanonical": "https://alymp.ru/glossary/mmwave/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/glossary/pir-sensor/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T03:40:33Z",
+   "googleCanonical": "https://alymp.ru/glossary/pir-sensor/",
+   "userCanonical": "https://alymp.ru/glossary/pir-sensor/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/glossary/presence-sensor/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T03:44:42Z",
+   "googleCanonical": "https://alymp.ru/glossary/presence-sensor/",
+   "userCanonical": "https://alymp.ru/glossary/presence-sensor/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/glossary/room-map/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T17:41:51Z",
+   "googleCanonical": "https://alymp.ru/glossary/room-map/",
+   "userCanonical": "https://alymp.ru/glossary/room-map/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/glossary/wall-control-panel/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T03:07:16Z",
+   "googleCanonical": "https://alymp.ru/glossary/wall-control-panel/",
+   "userCanonical": "https://alymp.ru/glossary/wall-control-panel/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/news/dreame-x50-ultra-proleap-6cm/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-22T23:34:59Z",
+   "googleCanonical": "https://alymp.ru/news/dreame-x50-ultra-proleap-6cm/",
+   "userCanonical": "https://alymp.ru/news/dreame-x50-ultra-proleap-6cm/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/about/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T04:28:09Z",
+   "googleCanonical": "https://alymp.ru/about/",
+   "userCanonical": "https://alymp.ru/about/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/blog/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T04:34:33Z",
+   "googleCanonical": "https://alymp.ru/blog/",
+   "userCanonical": "https://alymp.ru/blog/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/blog/how-to-choose-smart-door-lock/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T05:26:22Z",
+   "googleCanonical": "https://alymp.ru/blog/how-to-choose-smart-door-lock/",
+   "userCanonical": "https://alymp.ru/blog/how-to-choose-smart-door-lock/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/blog/how-to-choose-window-cleaning-robot-2026/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T05:38:35Z",
+   "googleCanonical": "https://alymp.ru/blog/how-to-choose-window-cleaning-robot-2026/",
+   "userCanonical": "https://alymp.ru/blog/how-to-choose-window-cleaning-robot-2026/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/blog/mmwave-presence-sensor-vs-pir/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-10T00:50:38Z",
+   "googleCanonical": "https://alymp.ru/blog/mmwave-presence-sensor-vs-pir/",
+   "userCanonical": "https://alymp.ru/blog/mmwave-presence-sensor-vs-pir/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/blog/robot-vacuum-with-self-emptying-station/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T05:18:48Z",
+   "googleCanonical": "https://alymp.ru/blog/robot-vacuum-with-self-emptying-station/",
+   "userCanonical": "https://alymp.ru/blog/robot-vacuum-with-self-emptying-station/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Страница просканирована, но пока не проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-05T12:46:59Z",
+   "googleCanonical": "https://alymp.ru/",
+   "userCanonical": "https://alymp.ru/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/catalog/pet-robots/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/products/aqara-ceiling-light-t1m/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/compare/roborock-saros-10-vs-saros-z70/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/brands/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T03:11:09Z",
+   "googleCanonical": "https://alymp.ru/brands/",
+   "userCanonical": "https://alymp.ru/brands/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/glossary/posture-detection/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/selector/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/scenarios/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T11:30:05Z",
+   "googleCanonical": "https://alymp.ru/scenarios/",
+   "userCanonical": "https://alymp.ru/scenarios/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/blog/smart-home-network-handover/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/news/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-26T04:28:54Z",
+   "googleCanonical": "https://alymp.ru/news/",
+   "userCanonical": "https://alymp.ru/news/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/catalog/ar-vr/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/products/aqara-curtain-driver-e1/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/compare/meta-quest-3-vs-meta-quest-3s/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/brands/roborock/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/glossary/self-emptying-station/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/scenarios/cleaning-while-away/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T16:02:48Z",
+   "googleCanonical": "https://alymp.ru/scenarios/cleaning-while-away/",
+   "userCanonical": "https://alymp.ru/scenarios/cleaning-while-away/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/blog/presence-lights-manual-override/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/news/matter-1-4-standard-update/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-27T06:59:22Z",
+   "googleCanonical": "https://alymp.ru/news/matter-1-4-standard-update/",
+   "userCanonical": "https://alymp.ru/news/matter-1-4-standard-update/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/catalog/monitors/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/products/aqara-doorbell-camera-hub-g410/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/compare/pico-4-ultra-vs-meta-quest-3/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/brands/aqara/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/glossary/degrees-of-freedom/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/scenarios/night-presence-light/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T13:27:18Z",
+   "googleCanonical": "https://alymp.ru/scenarios/night-presence-light/",
+   "userCanonical": "https://alymp.ru/scenarios/night-presence-light/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/blog/apple-home-vacuum-check/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/news/roborock-qrevo-curv-2-flow-roller/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/products/aqara-smart-lock-u300/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/compare/arzopa-z3fc-vs-arzopa-z1fc/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/brands/karingbee/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/scenarios/perimeter-control/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T13:26:50Z",
+   "googleCanonical": "https://alymp.ru/scenarios/perimeter-control/",
+   "userCanonical": "https://alymp.ru/scenarios/perimeter-control/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://alymp.ru/blog/fp400-presence-test/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/products/aqara-valve-controller-t1/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/brands/petkit/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/blog/fp400-room-placement/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/products/arzopa-a1m/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://alymp.ru/brands/ecovacs/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  }
+ ]
+}

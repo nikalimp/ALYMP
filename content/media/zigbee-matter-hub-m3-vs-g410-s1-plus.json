@@ -1,0 +1,39 @@
+{
+  "cover": {
+    "layout": "type",
+    "title": "Какой хаб Zigbee и Matter выбрать",
+    "kicker": "alymp.ru · smart-home",
+    "accent": "4 хаба"
+  },
+  "graphics": [
+    {
+      "name": "info-1",
+      "type": "steps",
+      "kicker": "Алгоритм подбора контроллера",
+      "title": "Три хаба Aqara поднимают сеть Thread, а панель S1 Plus — только Zigbee",
+      "subtitle": "Распределение ролей между Hub M3, звонком G410, панелью S1 Plus и уличной камерой G5 Pro",
+      "data": [
+        {
+          "title": "Центр квартиры и PoE — Aqara Hub M3",
+          "text": "Zigbee 3.0, Thread Border Router, Matter Controller и питание по витой паре PoE 48 В / 0,27 А."
+        },
+        {
+          "title": "Старт от входной двери — Doorbell G410",
+          "text": "Комнатный блок звонка работает как полноценный хаб Zigbee, Thread и Matter плюс видео 2K 4:3."
+        },
+        {
+          "title": "Экран вместо выключателя — Panel Hub S1 Plus",
+          "text": "Дисплей 1440 × 720, реле до 8 А (200–240 В) и хаб Zigbee 3.0 с Matter Bridge без модуля Thread."
+        },
+        {
+          "title": "Фасад и двор до −30 °C — Camera Hub G5 Pro",
+          "text": "Камера Quad HD 2688 × 1520 (f/1.0) со встроенным хабом Zigbee и Thread в версиях PoE и Wi-Fi."
+        }
+      ],
+      "source": "Источник: официальные спецификации Aqara (Hub M3, G410, S1 Plus, G5 Pro)"
+    }
+  ],
+  "telegram": {
+    "text": "<b>Четыре устройства Aqara умеют работать как Zigbee-хаб и мост Matter, но сеть Thread поднимают только три из них.</b> Разбираем, чем отличаются контроллер Hub M3, звонок G410, панель S1 Plus и камера G5 Pro.\n\n— <b>Aqara Hub M3</b> — базовый проводной центр: Zigbee 3.0, Thread Border Router, Matter Controller, Wi-Fi 2,4/5 ГГц и питание по витой паре PoE (48 В, 0,27 А).\n— <b>Doorbell Camera Hub G410</b> прячет радиомодули Zigbee, Thread и Matter в комнатный блок звонка (USB-C 5 В / 1 А), а снаружи даёт камеру 2K формата 4:3 с радаром mmWave и записью на microSD до 512 ГБ.\n— <b>Panel Hub S1 Plus</b> встаёт в подрозетник 200–240 В с нулём, коммутирует нагрузку до 8 А и работает Zigbee-хабом с экраном 1440 × 720, но радиомодуля Thread в ней нет — для замков U200/U300 понадобится внешний маршрутизатор.\n— <b>Camera Hub G5 Pro</b> выносит хаб Zigbee и Thread и камеру 2688 × 1520 на улицу (от −30 до +50 °C, есть версия с PoE).\n\nПолная таблица протоколов и схема связки двух хабов в одной квартире — в статье на сайте."
+  }
+}

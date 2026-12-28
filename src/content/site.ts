@@ -69,6 +69,10 @@ export const site = {
   person: null as null | { name: string; jobTitle: string; description: string; sameAs: string[] },
 
   metrikaId: 114661158, // номер счётчика Яндекс Метрики; 0 — счётчик не подключается (на боевом домене npm run check этого не пропустит)
+  metrikaGoals: {
+    lead: "lead",
+    quizDone: "quiz_done",
+  },
   darkTheme: false, // база светлая (DESIGN.md); тёмная тема сайта — P1
 
   // Функции включаются и выключаются флагами, а не удалением кода (стандарт §1.9):

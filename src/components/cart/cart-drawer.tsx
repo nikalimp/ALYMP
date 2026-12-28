@@ -5,6 +5,7 @@ import { Minus, Plus, ShoppingBag, Trash2, X } from "lucide-react";
 import { useCart } from "./cart-context";
 import type { CatalogItemSummary } from "../search-modal";
 import { site } from "@/content/site";
+import { reachGoal } from "@/lib/metrika";
 
 const fmt = (n: number) => n.toLocaleString("ru-RU").replace(/\u00A0/g, " ");
 
@@ -83,7 +84,7 @@ export function CartDrawer({ catalog = [] }: { catalog?: CatalogItemSummary[] })
       if (!r.ok) throw new Error(String(r.status));
       setState("sent");
       clear();
-      (window as unknown as { ym?: (...a: unknown[]) => void }).ym?.(site.metrikaId, "reachGoal", "lead");
+      reachGoal(site.metrikaGoals.lead, { source: "cart", page: window.location.pathname });
     } catch {
       setState("error");
     }
@@ -142,6 +143,7 @@ export function CartDrawer({ catalog = [] }: { catalog?: CatalogItemSummary[] })
                   href={`${site.contacts.telegram}?text=${encodeURIComponent(orderText)}`}
                   target="_blank"
                   rel="noopener"
+                  onClick={() => reachGoal(site.metrikaGoals.lead, { source: "cart_telegram", page: window.location.pathname })}
                   className="inline-flex min-h-11 items-center rounded-full bg-primary px-6 text-sm font-semibold text-primary-foreground"
                 >
                   Отправить в Telegram

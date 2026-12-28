@@ -3,6 +3,7 @@
 // Обработчик /api/lead.php — стандарт NikitOS (запись в общий leads.jsonl + Telegram + почта).
 import { useEffect, useState } from "react";
 import { site } from "@/content/site";
+import { reachGoal } from "@/lib/metrika";
 
 export function OrderForm({ product, slug = "", variants, b2b }: { product: string; slug?: string; variants: string[]; b2b: boolean }) {
   const [org, setOrg] = useState(false);
@@ -46,7 +47,7 @@ export function OrderForm({ product, slug = "", variants, b2b }: { product: stri
       });
       if (!r.ok) throw new Error(String(r.status));
       setState("sent");
-      (window as unknown as { ym?: (...a: unknown[]) => void }).ym?.(site.metrikaId, "reachGoal", "lead");
+      reachGoal(site.metrikaGoals.lead, { source: "order_form", offer: slug || product, page: window.location.pathname });
     } catch {
       setState("error");
     }
@@ -59,7 +60,7 @@ export function OrderForm({ product, slug = "", variants, b2b }: { product: stri
         <p className="text-lg">{state === "error" ? "Не удалось отправить заявку." : "Почти готово."} Отправьте этот текст в Telegram — менеджер ответит и подтвердит цену до оплаты.</p>
         <pre className="whitespace-pre-wrap bg-muted p-4 font-mono text-sm">{text}</pre>
         <div className="flex flex-wrap gap-2.5">
-          <a href={`${site.contacts.telegram}?text=${encodeURIComponent(text)}`} target="_blank" rel="noopener" className="inline-flex min-h-11 items-center rounded-full bg-primary px-6 font-semibold text-primary-foreground">Отправить в Telegram</a>
+          <a href={`${site.contacts.telegram}?text=${encodeURIComponent(text)}`} target="_blank" rel="noopener" onClick={() => reachGoal(site.metrikaGoals.lead, { source: "order_form_telegram", offer: slug || product, page: window.location.pathname })} className="inline-flex min-h-11 items-center rounded-full bg-primary px-6 font-semibold text-primary-foreground">Отправить в Telegram</a>
           {site.contacts.phone && <a href={`tel:${site.contacts.phone}`} className="inline-flex min-h-11 items-center rounded-full border border-border-strong px-6 font-semibold">{site.contacts.phoneDisplay}</a>}
         </div>
       </div>

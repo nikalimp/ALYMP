@@ -25,35 +25,9 @@ export const metadata: Metadata = {
   verification: { yandex: "ad72c0627040b5d9" },
 };
 
-// Команды Метрики сразу попадают в очередь. Сетевой скрипт загружается после первого кадра.
-const metrikaScript = (id: number) => `
-  (function () {
-    const ym = window.ym = window.ym || function () {
-      (ym.a = ym.a || []).push(arguments);
-    };
-    ym.l = Date.now();
-    ym(${id}, "init", {
-      ssr: true, webvisor: true, clickmap: true, referrer: document.referrer,
-      url: location.href, accurateTrackBounce: true, trackLinks: true
-    });
-    const src = "https://mc.yandex.ru/metrika/tag.js?id=${id}";
-    function load() {
-      if (Array.from(document.scripts).some((script) => script.src === src)) return;
-      const script = document.createElement("script");
-      script.async = true;
-      script.src = src;
-      document.head.appendChild(script);
-    }
-    function afterLoad() {
-      if (window.requestIdleCallback) window.requestIdleCallback(load, { timeout: 1500 });
-      else setTimeout(load, 0);
-    }
-    if (document.readyState === "complete") afterLoad();
-    else window.addEventListener("load", afterLoad, { once: true });
-    window.addEventListener("pointerdown", load, { once: true, passive: true });
-    window.addEventListener("keydown", load, { once: true });
-  })();
-`;
+// Отложенная загрузка Метрики (стандарт стартера, exp-007): не тормозит LCP/PageSpeed на мобильных; Вебвизор включается только на десктопе.
+const metrikaScript = (id: number) =>
+  `(function(){var loaded=false;function load(){if(loaded)return;loaded=true;['scroll','click','touchstart','mousemove','keydown'].forEach(function(e){window.removeEventListener(e,load,{capture:true})});(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=${id}','ym');ym(${id},'init',{ssr:true,webvisor:window.innerWidth>=768,clickmap:true,referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});}['scroll','click','touchstart','mousemove','keydown'].forEach(function(e){window.addEventListener(e,load,{capture:true,passive:true,once:true})});if(document.readyState==='complete')setTimeout(load,2500);else window.addEventListener('load',function(){setTimeout(load,2500)},{once:true});})();`;
 
 const themeScript = `(function(){try{var t=localStorage.getItem('theme');var d=t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches;if(d)document.documentElement.classList.add('dark')}catch(e){}})()`;
 

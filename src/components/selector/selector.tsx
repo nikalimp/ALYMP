@@ -1,9 +1,11 @@
 "use client";
 // Подбор комплекта: 4 вопроса → связка из реальных товаров каталога (content/products/*.json).
 // Правила прозрачные и записаны ниже; цены — ориентиры из карточек товаров, позиции без ориентира — «по запросу».
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { Check, Minus } from "lucide-react";
 import { useCart } from "@/components/cart/cart-context";
+import { site } from "@/content/site";
+import { reachGoal } from "@/lib/metrika";
 import { cn } from "@/lib/utils";
 
 export type SelectorProduct = {
@@ -49,6 +51,7 @@ const state: Record<string, string> = { yes: "работает", "via-hub": "ч�
 export function Selector({ products }: { products: SelectorProduct[] }) {
   const [a, setA] = useState<Partial<Answers>>({});
   const [added, setAdded] = useState(false);
+  const quizDoneSent = useRef(false);
   const { addItem, openCart } = useCart();
   const done = Q.every((q) => a[q.key]);
   const kit = useMemo(() => {
@@ -72,7 +75,22 @@ export function Selector({ products }: { products: SelectorProduct[] }) {
                 const on = a[q.key] === o.v;
                 return (
                   <label key={o.v} className={cn("inline-flex min-h-11 cursor-pointer items-center rounded-full border px-5 text-sm font-semibold transition-colors duration-200 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-ring", on ? "border-foreground bg-foreground text-background" : "border-border-strong hover:border-foreground")}>
-                    <input type="radio" name={q.key} value={o.v} checked={on} onChange={() => { setA((x) => ({ ...x, [q.key]: o.v })); setAdded(false); }} className="sr-only" />
+                    <input
+                      type="radio"
+                      name={q.key}
+                      value={o.v}
+                      checked={on}
+                      onChange={() => {
+                        const next = { ...a, [q.key]: o.v as never };
+                        setA(next);
+                        setAdded(false);
+                        if (!quizDoneSent.current && Q.every((item) => next[item.key])) {
+                          quizDoneSent.current = true;
+                          reachGoal(site.metrikaGoals.quizDone, { source: "selector", page: window.location.pathname });
+                        }
+                      }}
+                      className="sr-only"
+                    />
                     {o.label}
                   </label>
                 );

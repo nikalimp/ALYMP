@@ -91,7 +91,7 @@ author: "Редакция ALYMP"
 | Нужны трекеры тела той же платформы | PICO 4 Ultra |
 | Первый шлем при ограниченном бюджете | сравнить с Quest 3S |
 
-![Выбор шлема по сценарию: ПК, автономные игры и комната](/blog/pico-4-ultra-vs-meta-quest-3-guide/info-1.png)
+![Сравнение характеристик PICO 4 Ultra и Meta* Quest 3](/blog/pico-4-ultra-vs-meta-quest-3-guide/info-1.png)
 
 ## Частые вопросы
 

@@ -25,5 +25,6 @@
   "out_dir": "out",
   "app_path": "",
   "rsync_exclude": "api/config.php api/leads/",
+  "rsync_checksum": true,
   "manual_script": "scripts/deploy-site.sh"
 }

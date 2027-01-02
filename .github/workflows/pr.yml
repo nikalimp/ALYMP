@@ -1,20 +1,28 @@
-# PR агента: проверка → автослияние → тест → проверка теста → прод тем же коммитом → проверка прода.
-# Стандарт — «Публикация — стандарт» §4 и «Тест и прод параллельно». deploy-kit 2.0.0.
-# Любой PR из claude/* с зелёным check сливается сам (апрува Ника нет) и сразу выкладывается этим же запуском:
-# слияние токеном GITHUB_TOKEN не запускает deploy.yml. Адреса и папки целей — publish.json → targets.
-# Нет targets.prod (до запуска на домене) — job prod пропускается сам. Ошибка → Telegram Нику (NOTIFY_*), прод не трогается.
-# Значения with у test и prod — те же, что в deploy.yml.
+# PR агента: проверка → автослияние → прод тем же проверенным артефактом → проверка прода.
+# Тестового поддомена у ALYMP нет — решение Ника 25.11.2026 (specs/decisions.md).
+# Любой PR из claude/* с зелёным check сливается сам и сразу выкладывается этим же запуском.
+# Откат — только через revert PR. Адреса и папки целей — publish.json → targets.
 name: PR
 on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
-concurrency: { group: "pr-${{ github.event.pull_request.number }}", cancel-in-progress: true }
+  workflow_dispatch:
+    inputs:
+      queue_pr:
+        description: "Номер PR из очереди"
+        required: true
+        type: string
+concurrency:
+  group: "pr-${{ github.event.pull_request.number || inputs.queue_pr }}"
+  cancel-in-progress: false
 jobs:
   pr:
     permissions: { contents: write, pull-requests: write }
     uses: nikalimp/deploy-kit/.github/workflows/pr.yml@main
     with:
       site_dir: "."
+      checked_prod_url: "https://alymp.ru"
+      check_command: "npm run check"
   prod:
     needs: pr
     if: needs.pr.outputs.merged == 'true'
@@ -23,8 +31,12 @@ jobs:
     uses: nikalimp/deploy-kit/.github/workflows/site.yml@main
     with:
       target: prod
-      ref: main
+      ref: ${{ needs.pr.outputs.merge_sha }}
+      checked_head: ${{ needs.pr.outputs.head_sha }}
+      checked_prod_url: "https://alymp.ru"
       adapter: ssh-ftp
       site_dir: "."
       out_dir: out
+      app_path: ""
+      rsync_exclude: "api/config.php api/leads/"
     secrets: inherit
